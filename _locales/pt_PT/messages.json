@@ -1,0 +1,1234 @@
+{
+  "extName": {
+    "message": "Itsa Tab Switcher"
+  },
+  "extDesc": {
+    "message": "Percorre os separadores de uma janela do Chrome com um temporizador, com transições e horário. Para paredes NOC, átrios e quiosques."
+  },
+  "optionsTitle": {
+    "message": "Opções avançadas - Itsa Tab Switcher"
+  },
+  "seconds": {
+    "message": "Segundos"
+  },
+  "oneSecondMore": {
+    "message": "Mais um segundo"
+  },
+  "oneSecondLess": {
+    "message": "Menos um segundo"
+  },
+  "transition": {
+    "message": "Transição"
+  },
+  "transitionLength": {
+    "message": "Duração da transição"
+  },
+  "halfSecondMore": {
+    "message": "Mais meio segundo"
+  },
+  "halfSecondLess": {
+    "message": "Menos meio segundo"
+  },
+  "keepAwake": {
+    "message": "Manter o ecrã ligado"
+  },
+  "fullscreenOnStart": {
+    "message": "Ecrã inteiro ao iniciar"
+  },
+  "hideCursor": {
+    "message": "Ocultar o cursor"
+  },
+  "whiteImageBg": {
+    "message": "Fundo branco atrás de imagens e vídeos."
+  },
+  "whiteImageBgDefault": {
+    "message": "(a predefinição é preto)"
+  },
+  "imageBg": {
+    "message": "Cor de fundo"
+  },
+  "bgCustom": {
+    "message": "Personalizada"
+  },
+  "bgCustomCode": {
+    "message": "Código da cor"
+  },
+  "bgCustomInvalid": {
+    "message": "Escreva uma cor como #3a7d8c."
+  },
+  "bg_black": {
+    "message": "Preto"
+  },
+  "bg_charcoal": {
+    "message": "Carvão"
+  },
+  "bg_dark_gray": {
+    "message": "Cinzento-escuro"
+  },
+  "bg_gray": {
+    "message": "Cinzento"
+  },
+  "bg_light_gray": {
+    "message": "Cinzento-claro"
+  },
+  "bg_white": {
+    "message": "Branco"
+  },
+  "bg_navy": {
+    "message": "Azul-marinho"
+  },
+  "bg_dark_blue": {
+    "message": "Azul-escuro"
+  },
+  "bg_teal": {
+    "message": "Verde-azulado"
+  },
+  "bg_forest": {
+    "message": "Verde-floresta"
+  },
+  "bg_olive": {
+    "message": "Oliva"
+  },
+  "bg_brown": {
+    "message": "Castanho"
+  },
+  "bg_red": {
+    "message": "Vermelho"
+  },
+  "bg_maroon": {
+    "message": "Bordeaux"
+  },
+  "bg_plum": {
+    "message": "Ameixa"
+  },
+  "bg_sky": {
+    "message": "Azul-céu"
+  },
+  "bg_mint": {
+    "message": "Menta"
+  },
+  "bg_sage": {
+    "message": "Sálvia"
+  },
+  "bg_sand": {
+    "message": "Areia"
+  },
+  "bg_cream": {
+    "message": "Creme"
+  },
+  "bg_peach": {
+    "message": "Pêssego"
+  },
+  "bg_rose": {
+    "message": "Rosa"
+  },
+  "bg_lavender": {
+    "message": "Lavanda"
+  },
+  "bg_steel": {
+    "message": "Azul-aço"
+  },
+  "requiresFullscreen": {
+    "message": "(requer ecrã inteiro)"
+  },
+  "start": {
+    "message": "Iniciar"
+  },
+  "stop": {
+    "message": "Parar"
+  },
+  "advancedOptions": {
+    "message": "Opções avançadas"
+  },
+  "switching": {
+    "message": "Mudança"
+  },
+  "helpSwitching": {
+    "message": "Ajuda: Mudança"
+  },
+  "secondsOnEach": {
+    "message": "Segundos em cada separador"
+  },
+  "defaultSeconds": {
+    "message": "Segundos predefinidos"
+  },
+  "helpTransition": {
+    "message": "Ajuda: Transição"
+  },
+  "helpImageBg": {
+    "message": "Ajuda: Cor de fundo"
+  },
+  "fx_none": {
+    "message": "Nenhum"
+  },
+  "fx_random": {
+    "message": "Aleatório"
+  },
+  "fx_barn_doors": {
+    "message": "Portas"
+  },
+  "fx_blinds": {
+    "message": "Estores"
+  },
+  "fx_blur_fade": {
+    "message": "Desfoque e desvanecimento"
+  },
+  "fx_clock": {
+    "message": "Relógio"
+  },
+  "fx_cube": {
+    "message": "Cubo"
+  },
+  "fx_diamonds": {
+    "message": "Losangos"
+  },
+  "fx_dissolve": {
+    "message": "Dissolver"
+  },
+  "fx_door": {
+    "message": "Porta"
+  },
+  "fx_fade_black": {
+    "message": "Desvanecer pelo preto"
+  },
+  "fx_fade_white": {
+    "message": "Desvanecer pelo branco"
+  },
+  "fx_fall": {
+    "message": "Queda"
+  },
+  "fx_flip": {
+    "message": "Virar"
+  },
+  "fx_iris": {
+    "message": "Íris"
+  },
+  "fx_pinch_whirl": {
+    "message": "Beliscar e girar"
+  },
+  "fx_push_left": {
+    "message": "Empurrar para a esquerda"
+  },
+  "fx_push_right": {
+    "message": "Empurrar para a direita"
+  },
+  "fx_push_up": {
+    "message": "Empurrar para cima"
+  },
+  "fx_shutters": {
+    "message": "Portadas"
+  },
+  "fx_slide_left": {
+    "message": "Deslizar para a esquerda"
+  },
+  "fx_slide_right": {
+    "message": "Deslizar para a direita"
+  },
+  "fx_slide_up": {
+    "message": "Deslizar para cima"
+  },
+  "fx_slow_zoom": {
+    "message": "Zoom lento"
+  },
+  "fx_split": {
+    "message": "Divisão"
+  },
+  "fx_squares": {
+    "message": "Quadrados"
+  },
+  "fx_swipe_down": {
+    "message": "Varrimento para baixo"
+  },
+  "fx_swipe_left": {
+    "message": "Varrimento para a esquerda"
+  },
+  "fx_swipe_right": {
+    "message": "Varrimento para a direita"
+  },
+  "fx_swipe_up": {
+    "message": "Varrimento para cima"
+  },
+  "fx_zoom_in": {
+    "message": "Aproximar"
+  },
+  "fx_zoom_out": {
+    "message": "Afastar"
+  },
+  "reloadLeave": {
+    "message": "Recarregar cada separador depois de o deixar"
+  },
+  "reloadHintOn": {
+    "message": "(mantém as páginas atualizadas)"
+  },
+  "reloadHintOff": {
+    "message": "(ativado por predefinição com transições)"
+  },
+  "resistMouse": {
+    "message": "Resistir ao rato"
+  },
+  "helpResist": {
+    "message": "Ajuda: Resistir ao rato"
+  },
+  "randomHeading": {
+    "message": "O aleatório escolhe entre"
+  },
+  "randomAtLeast": {
+    "message": "(pelo menos um)"
+  },
+  "helpRandom": {
+    "message": "Ajuda: O aleatório escolhe entre"
+  },
+  "poolAll": {
+    "message": "Todos"
+  },
+  "poolNone": {
+    "message": "Nenhum"
+  },
+  "display": {
+    "message": "Ecrã"
+  },
+  "helpDisplay": {
+    "message": "Ajuda: Ecrã"
+  },
+  "startOnStartup": {
+    "message": "Iniciar ao abrir o navegador"
+  },
+  "muteWindow": {
+    "message": "Silenciar a janela"
+  },
+  "tabs": {
+    "message": "Separadores"
+  },
+  "helpTabs": {
+    "message": "Ajuda: Separadores"
+  },
+  "tabHintOpen": {
+    "message": "Estas são as páginas abertas agora. Arraste os pontos, ou faça duplo clique num número, para mudar a ordem. Um tempo em branco usa os segundos acima. Alterar esta lista guarda-a, e a mudança passa a usar só estas páginas. Faça duplo clique num endereço para o mudar."
+  },
+  "tabHintSaved": {
+    "message": "A mudança usa só estas páginas, nesta ordem. Arraste os pontos, ou faça duplo clique num número, para mudar a ordem. Fechar um separador tira essa página. Um tempo em branco usa os segundos acima. Faça duplo clique num endereço para o mudar."
+  },
+  "tabPageOf": {
+    "message": "$PAGE$ de $COUNT$",
+    "placeholders": {
+      "page": {
+        "content": "$1"
+      },
+      "count": {
+        "content": "$2"
+      }
+    }
+  },
+  "tabPagePrev": {
+    "message": "Anterior"
+  },
+  "tabPageNext": {
+    "message": "Seguinte"
+  },
+  "consentTitle": {
+    "message": "Guardar estes endereços de página neste computador?"
+  },
+  "consentBody": {
+    "message": "Para abrir estas páginas outra vez quando o Chrome reinicia ou é atualizado, o Itsa Tab Switcher guarda cada endereço desta lista."
+  },
+  "consentNoQuery": {
+    "message": "Sem a parte depois do ponto de interrogação"
+  },
+  "consentStays": {
+    "message": "Fica neste computador e nunca é enviado para lado nenhum"
+  },
+  "consentClear": {
+    "message": "Usar todos os separadores abertos limpa a lista no ecrã. Eliminar, em Predefinições, remove uma configuração guardada. Remover a extensão apaga as duas"
+  },
+  "consentFile": {
+    "message": "Guardar em ficheiro transfere uma cópia. A extensão não envia esse ficheiro, e removê-la não o apaga"
+  },
+  "allow": {
+    "message": "Permitir"
+  },
+  "cancel": {
+    "message": "Cancelar"
+  },
+  "pageAddress": {
+    "message": "Endereço da página"
+  },
+  "add": {
+    "message": "Adicionar"
+  },
+  "addImage": {
+    "message": "Adicionar imagem"
+  },
+  "useEveryTab": {
+    "message": "Usar todos os separadores abertos"
+  },
+  "hoursTitle": {
+    "message": "Horário de funcionamento"
+  },
+  "helpHours": {
+    "message": "Ajuda: Horário de funcionamento"
+  },
+  "hoursOnly": {
+    "message": "Funcionar só no horário definido"
+  },
+  "hoursHint": {
+    "message": "A hora de fim tem de ser depois da de início. As duas às 00:00 significam o dia todo. Para passar da meia-noite, termine um dia às 00:00 e comece o seguinte às 00:00."
+  },
+  "hoursOrder": {
+    "message": "A hora de fim tem de ser depois da de início. Para o dia todo, ponha as duas às 00:00. Para passar da meia-noite, termine este dia às 00:00 e comece o seguinte às 00:00."
+  },
+  "endLater": {
+    "message": "O fim tem de ser depois do início. Para o dia todo, ponha as duas às 00:00."
+  },
+  "allDay": {
+    "message": "O dia todo"
+  },
+  "untilMidnight": {
+    "message": "Até à meia-noite"
+  },
+  "hoursTo": {
+    "message": "até"
+  },
+  "dayFrom": {
+    "message": "$NAME$ de",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "dayTo": {
+    "message": "$NAME$ até",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "minutesLater": {
+    "message": "$LABEL$: 15 minutos mais tarde",
+    "placeholders": {
+      "label": {
+        "content": "$1"
+      }
+    }
+  },
+  "minutesEarlier": {
+    "message": "$LABEL$: 15 minutos mais cedo",
+    "placeholders": {
+      "label": {
+        "content": "$1"
+      }
+    }
+  },
+  "presets": {
+    "message": "Predefinições"
+  },
+  "helpPresets": {
+    "message": "Ajuda: Predefinições"
+  },
+  "presetsHint": {
+    "message": "Guarde todas as definições desta página com um nome e carregue-as depois. As predefinições ficam neste computador. Guardar em ficheiro transfere a predefinição escolhida, ou o nome escrito, como ficheiro YAML. Carregar de ficheiro aplica-a e adiciona-a à lista."
+  },
+  "presetNamePh": {
+    "message": "Nome da predefinição"
+  },
+  "presetName": {
+    "message": "Nome da predefinição"
+  },
+  "savePreset": {
+    "message": "Guardar predefinição"
+  },
+  "savedPresets": {
+    "message": "Predefinições guardadas"
+  },
+  "load": {
+    "message": "Carregar"
+  },
+  "delete": {
+    "message": "Eliminar"
+  },
+  "saveToFile": {
+    "message": "Guardar em ficheiro"
+  },
+  "loadFromFile": {
+    "message": "Carregar de ficheiro"
+  },
+  "about": {
+    "message": "Acerca de"
+  },
+  "aboutBody": {
+    "message": "As transições destinam-se a páginas que ficam paradas, como painéis e sinalética. Uma página que se anima, ou que muda ao recarregar, pode piscar. Com uma transição escolhida, cada separador recarrega depois de o deixar. Mover o rato ou premir uma tecla pausa a mudança durante 3 segundos."
+  },
+  "guideTitle": {
+    "message": "Como usar o Itsa Tab Switcher"
+  },
+  "guideTocTitle": {
+    "message": "Conteúdo"
+  },
+  "guideQuickTitle": {
+    "message": "Guia de início rápido"
+  },
+  "guideStartingTitle": {
+    "message": "Quando começa"
+  },
+  "guideLead": {
+    "message": "O Itsa Tab Switcher mostra as páginas de uma janela do Chrome, uma a seguir à outra. Use-o para uma parede de painéis, um átrio ou uma sala de pausa, ou um menu simples de imagens."
+  },
+  "guideStartTitle": {
+    "message": "Pô-lo a funcionar"
+  },
+  "guideStep1": {
+    "message": "Abra as páginas que este ecrã deve mostrar e inicie sessão em cada uma."
+  },
+  "guideStep2": {
+    "message": "Clique no ícone do Itsa Tab Switcher."
+  },
+  "guideStep3": {
+    "message": "Defina *Segundos*. 10 é um bom começo."
+  },
+  "guideStep4": {
+    "message": "Ative *Manter o ecrã ligado* para o ecrã não adormecer."
+  },
+  "guideStep5": {
+    "message": "Para uma parede ou um átrio, ative também *Ecrã inteiro ao iniciar* e *Ocultar o cursor*."
+  },
+  "guideStep6": {
+    "message": "Clique em *Iniciar*. O ícone mostra ON a verde. Clique outra vez no ícone e em *Parar* quando terminar. Na primeira vez que clicar em *Iniciar*, uma nota curta explica o acesso que o Chrome pede a seguir. Escolha *Continuar* e depois *Permitir* no Chrome."
+  },
+  "guideAccess": {
+    "message": "Sem este acesso, o Itsa Tab Switcher não consegue alternar os separadores. Se escolher *Agora não* ou recusar no Chrome, nada começa, e o próximo *Iniciar* volta a pedir. A extensão usa este acesso apenas nas páginas da janela que alterna, e nada sai deste computador."
+  },
+  "guidePause": {
+    "message": "Mova o rato ou prima uma tecla e o ecrã pausa 3 segundos, para alguém poder usar o computador. Enquanto interagir com o computador, continua em pausa. Quando terminar, deixe o rato e o teclado em paz, e depois continua na página que estava."
+  },
+  "guideControls": {
+    "message": "Enquanto o ecrã está em pausa, o canto inferior direito mostra Anterior, Seguinte, Pausa e Reproduzir. Pausa mantém esta página até Reproduzir. Anterior e Seguinte saltam uma página, sem animação, e continuam em pausa."
+  },
+  "guideTransition": {
+    "message": "*Transição* é a animação entre páginas. As transições são mais indicadas para páginas estáticas, painéis, imagens e vídeos. Se tiver páginas com conteúdo dinâmico, deixe em *Nenhum* para um corte direto."
+  },
+  "guidePagesTitle": {
+    "message": "Escolher as páginas"
+  },
+  "guidePagesBody": {
+    "message": "Até mudar a lista, os primeiros 60 separadores da janela têm a sua vez. Abra *Opções avançadas*, a ligação por baixo de *Iniciar*, quando o ecrã deve mostrar uma lista fixa."
+  },
+  "guidePagesEdit": {
+    "message": "Adicione uma página, retire uma arraste uma linha, ou faça duplo clique no número dela e escreva um novo lugar. Deixe o tempo em branco para usar *Segundos*. Escreva um número para essa página ficar um tempo diferente. Faça duplo clique num endereço para o mudar."
+  },
+  "guidePagesAllow": {
+    "message": "Na primeira vez que guarda o endereço de uma página, escolha *Permitir*. A lista fica neste computador."
+  },
+  "guidePictures": {
+    "message": "O botão de imagem ao lado de *Adicionar* adiciona uma ou mais imagens (JPEG, PNG, GIF ou WebP) ou vídeos (MP4, MOV ou WebM). Cada ficheiro fica na própria linha. Uma imagem grande encolhe para caber no ecrã. Uma pequena mantém o seu tamanho. Um vídeo começa do início e não se repete."
+  },
+  "guideReload": {
+    "message": "Para um painel que deve manter-se atualizado, ative *Recarregar cada separador depois de o deixar*."
+  },
+  "guideLeaveTitle": {
+    "message": "Deixá-lo a funcionar"
+  },
+  "guideStartup": {
+    "message": "*Iniciar ao abrir o navegador*, em *Opções avançadas*, volta a iniciar o ecrã quando o Chrome abre. Guarde uma predefinição quando o ecrã estiver como quer. É isso que o arranque usa."
+  },
+  "guideHours": {
+    "message": "*Funcionar só no horário definido* põe o ecrã a preto fora dessas horas e trá-lo de volta quando as horas começam."
+  },
+  "guideSound": {
+    "message": "*Silenciar a janela* se uma página tiver som. O altifalante de uma linha silencia só essa página. Uma imagem não tem altifalante, porque é silenciosa. Um vídeo mantém um."
+  },
+  "guideResist": {
+    "message": "Se alguém puder chegar ao ecrã, active *Resistir ao rato* para um toque não o pausar."
+  },
+  "guideFailed": {
+    "message": "Se uma página não carregar, por exemplo porque a rede falhou, o ecrã ignora-a e mostra a seguinte. Volta a tentar essa página de vez em quando e repõe-a assim que carregar. Uma página ignorada fica assinalada na lista em *Opções avançadas*."
+  },
+  "guideStartingPass": {
+    "message": "Ao clicar em *Iniciar* com uma *Transição* diferente de *Nenhum*, o ecrã mostra cada página uma vez e volta à página em que começou. O canto da página diz «A preparar...» enquanto o faz. Depois as páginas começam a revezar-se. Com *Nenhum*, revezam-se de imediato."
+  },
+  "guideStartingStill": {
+    "message": "*Transição* é para páginas que ficam paradas, como painéis e menus. Uma página que se move, ou que fica diferente depois de recarregar, pode piscar. Qualquer transição diferente de *Nenhum* recarrega uma página depois de a deixar. *Nenhum* deixa a página quieta, salvo se *Recarregar cada separador depois de o deixar* estiver ligado."
+  },
+  "guideAdvOwn": {
+    "message": "A página *Opções avançadas* nunca tem a sua vez, por isso pode deixá-la aberta e mudar as definições quando precisar."
+  },
+  "guideAdvSwitch": {
+    "message": "*Mudança* é quanto tempo cada página fica e como é a mudança para a seguinte."
+  },
+  "guideAdvSeconds": {
+    "message": "*Segundos em cada separador* é o tempo de cada página. Uma linha em *Separadores* pode dar a uma página o seu próprio tempo."
+  },
+  "guideAdvTransition": {
+    "message": "*Transição* é a animação entre as páginas. *Nenhum* é um corte direto. *Aleatório* usa os efeitos que marca em *O aleatório escolhe entre*. Marque pelo menos um. O ? ao lado de *Transição* pode reproduzir uma pré-visualização."
+  },
+  "guideAdvLength": {
+    "message": "*Duração da transição* é quanto tempo essa animação demora. O campo fica cinzento enquanto *Nenhum* está selecionado."
+  },
+  "guideAdvReload": {
+    "message": "*Recarregar cada separador depois de o deixar* atualiza uma página depois de o ecrã seguir, para um painel se manter atualizado. Com uma transição selecionada, as páginas já se atualizam assim."
+  },
+  "guideAdvResist": {
+    "message": "*Resistir ao rato* é para um ecrã ao alcance das pessoas. Um toque não pausa o ecrã. Premir uma tecla ainda pausa."
+  },
+  "guideAdvDisplay": {
+    "message": "*Ecrã* é o que o ecrã faz enquanto está a funcionar. As mesmas caixas estão no menu do ícone, exceto *Iniciar ao abrir o navegador* e *Silenciar a janela*, que só estão aqui."
+  },
+  "guideAdvAwake": {
+    "message": "*Manter o ecrã ligado* impede o ecrã de adormecer."
+  },
+  "guideAdvFull": {
+    "message": "*Ecrã inteiro ao iniciar* enche o ecrã quando prime *Iniciar* e quando o ecrã começa com o Chrome. Se sair do ecrã inteiro enquanto o ecrã está em pausa, *Reproduzir* volta a pô-lo."
+  },
+  "guideAdvStartup": {
+    "message": "*Iniciar ao abrir o navegador* inicia o ecrã quando o Chrome abre. Usa a predefinição que guardou ou carregou por último. Guarde a predefinição outra vez depois de mudar alguma coisa."
+  },
+  "guideAdvCursor": {
+    "message": "*Ocultar o cursor* esconde o ponteiro até alguém mover o rato ou premir uma tecla. Só funciona em ecrã inteiro."
+  },
+  "guideAdvWhite": {
+    "message": "*Cor de fundo* é a cor atrás de uma imagem ou vídeo, e os espaços das transições Flip e Cube. O botão mostra a cor atual; clique nele para mudar a cor. Uma cor personalizada pode ser escrita, como #3a7d8c. Preto é a predefinição."
+  },
+  "guideAdvMute": {
+    "message": "*Silenciar a janela* silencia todas as páginas enquanto o ecrã funciona. *Parar* devolve o som. Uma página que silenciou continua em silêncio."
+  },
+  "guideAdvTabs": {
+    "message": "*Separadores* é a lista de páginas que o ecrã mostra."
+  },
+  "guideAdvTabsList": {
+    "message": "Até mudar a lista, os primeiros 60 separadores abertos têm a sua vez. Adicione uma página, retire uma arraste uma linha, ou faça duplo clique no número dela e escreva um novo lugar, e a lista fica guardada. Na primeira vez, escolha *Permitir*. A lista fica neste computador. O endereço guardado deixa de fora tudo o que vem a seguir a um ponto de interrogação. Faça duplo clique num endereço para o mudar."
+  },
+  "guideAdvTabsTime": {
+    "message": "Deixe o tempo de uma linha em branco para usar os segundos de cima. Escreva um número para essa página ficar um tempo diferente."
+  },
+  "guideAdvTabsImage": {
+    "message": "O botão de imagem ao lado de *Adicionar* adiciona uma ou mais imagens (JPEG, PNG, GIF ou WebP) ou vídeos (MP4, MOV ou WebM). Cada ficheiro fica na própria linha. Uma imagem grande encolhe para caber. Uma pequena mantém o seu tamanho. Um vídeo começa do início e não se repete. O botão de imagem nessa linha, ou o ao lado de *Adicionar*, copia um ficheiro que escolha para o lugar dele. O botão de imagem numa linha de imagem ou vídeo substitui esse ficheiro, mesmo que esteja a funcionar."
+  },
+  "guideAdvTabsSound": {
+    "message": "O altifalante de uma linha silencia essa página. *Silenciar a janela* mostra todas as linhas como silenciadas. Ligar uma linha outra vez desliga *Silenciar a janela* e deixa as outras linhas silenciadas. Uma imagem não tem controlo de áudio, porque é silenciosa."
+  },
+  "guideAdvTabsReset": {
+    "message": "*Usar todos os separadores abertos* limpa a lista e volta ao que estiver aberto. Não apaga as predefinições."
+  },
+  "guideAdvHours": {
+    "message": "Use *Horário de funcionamento* quando o ecrã só deve funcionar parte do dia."
+  },
+  "guideAdvHoursOn": {
+    "message": "Marque *Funcionar só no horário definido*. Cada dia tem o seu próprio interruptor e o seu próprio início e fim. Fora dessas horas o ecrã fica preto até as horas começarem. O ecrã mantém-se ligado, pronto quando as horas começam. Quando o horário começa, cada separador é recarregado e a troca é retomada."
+  },
+  "guideAdvHoursWork": {
+    "message": "Mova o rato ou prima uma tecla e a página volta, para o computador poder ser usado. Ao fim de um minuto sem tocar em nada, o ecrã fica preto outra vez. Com *Resistir ao rato* ativo, um toque não basta."
+  },
+  "guideAdvHoursMidnight": {
+    "message": "A hora de fim tem de ser depois da de início. As duas às 00:00 significam o dia todo. Para passar da meia-noite, termine um dia às 00:00 e comece o seguinte às 00:00."
+  },
+  "guideAdvPresets": {
+    "message": "Uma predefinição é esta página guardada com um nome: os tempos, a transição, as caixas do ecrã, o horário e a lista de páginas. O silenciamento de cada linha também fica guardado."
+  },
+  "guideAdvPresetsUse": {
+    "message": "Escreva um nome e escolha *Guardar predefinição*. *Carregar* repõe essa configuração. *Eliminar* remove-a e deixa o que está no ecrã como está."
+  },
+  "guideAdvPresetsStartup": {
+    "message": "A predefinição que guardou ou carregou por último é a que *Iniciar ao abrir o navegador* usa."
+  },
+  "guideAdvPresetsNone": {
+    "message": "Escolha *Nenhum* e depois *Carregar* para limpar a predefinição usada no arranque."
+  },
+  "guideAdvPresetsFile": {
+    "message": "*Guardar em ficheiro* transfere uma cópia que pode levar para outro computador. *Carregar de ficheiro* repõe essa cópia. Escolha as imagens e os vídeos outra vez lá. Os inícios de sessão não vão junto."
+  },
+  "guideLimitsTitle": {
+    "message": "Limites"
+  },
+  "guideLimitsImagesTitle": {
+    "message": "Imagens"
+  },
+  "guideLimitsTabs": {
+    "message": "A lista tem até 60 separadores ou páginas. Imagens e vídeos contam para essas 60. Se uma adição passasse de 60, nada dela entra na lista. Sem uma lista guardada, o ecrã usa os primeiros 60 separadores da janela. O tempo de uma linha pode ir de 1 a 3600 segundos, que é uma hora. O tempo de cada página usa o mesmo intervalo."
+  },
+  "guideLimitsImages": {
+    "message": "Uma imagem é um ficheiro JPEG, PNG, GIF ou WebP, até 30 MB. Um ficheiro maior, vazio ou de outro tipo não é adicionado. Dois ficheiros com o mesmo nome são uma linha."
+  },
+  "guideLimitsVideo": {
+    "message": "Um vídeo é um ficheiro MP4, MOV ou WebM. Tem de ter 1 minuto ou menos, 400 MB ou menos, e não ser maior do que 4K. MKV e AVI não são aceites, porque o Chrome não consegue reproduzi-los."
+  },
+  "guideLimitsVideoTime": {
+    "message": "Os segundos de uma linha de vídeo começam na duração do clipe, arredondada para o segundo inteiro seguinte, e nunca passam de 60. Pode baixar esse número. Não pode subi-lo acima da duração do clipe."
+  },
+  "guideLimitsTransitionsTitle": {
+    "message": "Transições"
+  },
+  "guideLimitsTransitions": {
+    "message": "As transições funcionam melhor em painéis, imagens, vídeo e páginas estáticas. Uma página pesada cujo conteúdo continua a mudar pode piscar. Escolha *Nenhum* para esses tipos de página."
+  },
+  "guideBackToTop": {
+    "message": "Voltar ao topo"
+  },
+  "preview": {
+    "message": "Pré-visualização"
+  },
+  "transitionPreview": {
+    "message": "Pré-visualização da transição"
+  },
+  "previewFrame": {
+    "message": "Pré-visualização da transição"
+  },
+  "previewSelect": {
+    "message": "Transição a pré-visualizar"
+  },
+  "play": {
+    "message": "Reproduzir"
+  },
+  "previewLength": {
+    "message": "Reproduz na duração da transição definida em Mudança."
+  },
+  "close": {
+    "message": "Fechar"
+  },
+  "page1": {
+    "message": "Página 1"
+  },
+  "page2": {
+    "message": "Página 2"
+  },
+  "image": {
+    "message": "Imagem"
+  },
+  "video": {
+    "message": "Vídeo"
+  },
+  "secondsOnTitle": {
+    "message": "Segundos em $TITLE$",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "zoomEach": {
+    "message": "Definir um zoom para cada página."
+  },
+  "secUnit": {
+    "message": "s"
+  },
+  "remove": {
+    "message": "Remover"
+  },
+  "removeName": {
+    "message": "Remover $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "muteName": {
+    "message": "Silenciar $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "unmuteName": {
+    "message": "Tirar o silêncio de $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "orderPlace": {
+    "message": "Posição de $TITLE$. Faça duplo clique para escrever um novo lugar.",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "moveTitle": {
+    "message": "Mover $TITLE$. Arraste, ou use as setas para cima e para baixo.",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "noPresets": {
+    "message": "Ainda não há predefinições"
+  },
+  "namePreset": {
+    "message": "Dê um nome à predefinição."
+  },
+  "updatedName": {
+    "message": "Atualizado: $NAME$.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "savedName": {
+    "message": "Guardado: $NAME$.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "loadedName": {
+    "message": "Carregado: $NAME$.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "loadedNone": {
+    "message": "O arranque vai usar as definições que já estão neste computador."
+  },
+  "savedFile": {
+    "message": "Guardado: $NAME$.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "nameBeforeFile": {
+    "message": "Dê um nome à predefinição, ou escolha uma, antes de guardar um ficheiro."
+  },
+  "fileTooLarge": {
+    "message": "Esse ficheiro é demasiado grande."
+  },
+  "fileNotConfig": {
+    "message": "Esse ficheiro não é uma configuração."
+  },
+  "imported": {
+    "message": "Importado"
+  },
+  "loadedReplaced": {
+    "message": "Carregado: $NAME$. Substituiu a predefinição com esse nome.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "loadedListed": {
+    "message": "Carregado: $NAME$. Está na lista de predefinições.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "deletedName": {
+    "message": "Eliminado: $NAME$.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "tabsListFailed": {
+    "message": "O Chrome não conseguiu listar os separadores desta janela."
+  },
+  "tabFailed": {
+    "message": "Página com falha. Nova tentativa na próxima passagem."
+  },
+  "noPagesOpen": {
+    "message": "Não há páginas abertas nesta janela."
+  },
+  "noPagesListed": {
+    "message": "Não há páginas na lista. Adicione uma abaixo."
+  },
+  "pickerFailed": {
+    "message": "O Chrome não conseguiu abrir o seletor de ficheiros."
+  },
+  "fileUnreadable": {
+    "message": "Não foi possível ler $NAME$.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "thatFile": {
+    "message": "Esse ficheiro"
+  },
+  "imageRejected": {
+    "message": "$NAME$: $PROBLEM$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "problem": {
+        "content": "$2"
+      }
+    }
+  },
+  "imageType": {
+    "message": "Use uma imagem JPEG, PNG, GIF ou WebP."
+  },
+  "skippedOne": {
+    "message": "Mais 1 foi ignorado."
+  },
+  "skippedMany": {
+    "message": "Mais $COUNT$ foram ignorados.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "imagesFailed": {
+    "message": "O Chrome não conseguiu abrir essas imagens."
+  },
+  "copyFailed": {
+    "message": "O Chrome não conseguiu guardar uma cópia dele."
+  },
+  "listAddDenied": {
+    "message": "Isso ultrapassaria $COUNT$ páginas, por isso não foi adicionado.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "listShows": {
+    "message": "A lista mostra as primeiras $COUNT$ páginas.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "enterAddress": {
+    "message": "Escreva um endereço web, como example.com."
+  },
+  "chooseImage": {
+    "message": "Escolha um ficheiro de imagem."
+  },
+  "fileEmpty": {
+    "message": "Esse ficheiro está vazio."
+  },
+  "imageTooBig": {
+    "message": "Essa imagem ultrapassa 30 MB."
+  },
+  "addMedia": {
+    "message": "Adicionar imagem ou vídeo"
+  },
+  "mediaType": {
+    "message": "Use uma imagem JPEG, PNG, GIF ou WebP, ou um vídeo MP4, MOV ou WebM."
+  },
+  "videoTooBig": {
+    "message": "Esse vídeo ultrapassa 400 MB."
+  },
+  "videoTooLong": {
+    "message": "Esse vídeo tem mais de 1 minuto."
+  },
+  "videoTooLarge": {
+    "message": "Esse vídeo é maior do que 4K."
+  },
+  "videoCantPlay": {
+    "message": "O Chrome não consegue reproduzir esse vídeo. Guarde-o como MP4 e tente novamente."
+  },
+  "slideMissing": {
+    "message": "Este diapositivo não tem imagem."
+  },
+  "slideAgain": {
+    "message": "Adicione este ficheiro outra vez em Opções avançadas."
+  },
+  "paused": {
+    "message": "Em pausa"
+  },
+  "controlPrev": {
+    "message": "Página anterior"
+  },
+  "controlNext": {
+    "message": "Página seguinte"
+  },
+  "controlHold": {
+    "message": "Pausa"
+  },
+  "controlPlay": {
+    "message": "Reproduzir"
+  },
+  "working": {
+    "message": "A preparar..."
+  },
+  "helpSwitchingIntro": {
+    "message": "Durante quanto tempo cada separador fica no ecrã e como fica a mudança entre separadores."
+  },
+  "helpSwitchingSeconds": {
+    "message": "De 1 a 3600. Mover o rato ou premir uma tecla pausa a mudança durante 3 segundos. Depois, o tempo completo recomeça no separador atual."
+  },
+  "helpSwitchingTransition": {
+    "message": "Nenhum é um corte instantâneo. Qualquer outra opção anima a mudança. As transições funcionam melhor em painéis, imagens, vídeo e páginas estáticas. Uma página pesada cujo conteúdo continua a mudar pode piscar. Escolha Nenhum para esse tipo de página. Nas páginas do próprio Chrome, como o novo separador, a mudança é sempre um corte."
+  },
+  "helpSwitchingLength": {
+    "message": "De 1 a 10 segundos, em passos de 0,5. A cinzento enquanto Nenhum está escolhido."
+  },
+  "helpSwitchingReload": {
+    "message": "Recarrega em segundo plano o separador que acabou de deixar, para estar atualizado quando voltar. Com uma transição isto acontece sempre, porque um separador oculto mostraria por um instante o último fotograma da transição."
+  },
+  "helpTransitionIntro": {
+    "message": "Como fica a mudança de um separador para o seguinte."
+  },
+  "helpTransitionNone": {
+    "message": "Um corte instantâneo, sem animação. A pré-visualização abaixo começa no efeito escolhido, ou em Portas quando Nenhum ou Aleatório está escolhido."
+  },
+  "helpPopupNone": {
+    "message": "Um corte instantâneo, sem animação."
+  },
+  "helpResistIntro": {
+    "message": "Para ecrãs ao alcance das pessoas, como um átrio ou um balcão."
+  },
+  "helpResistWhatTitle": {
+    "message": "O que faz"
+  },
+  "helpResistWhat": {
+    "message": "Normalmente, qualquer movimento do rato pausa a mudança durante 3 segundos. Com isto ligado, são precisos vários movimentos em 2 segundos, por isso um toque ou uma mão que passa não faz nada."
+  },
+  "helpResistChangeTitle": {
+    "message": "Alterar alguma coisa"
+  },
+  "helpResistChange": {
+    "message": "Mova o rato de forma contínua por um momento. A mudança pausa e continua em pausa enquanto continuar. Depois, use a página como habitualmente."
+  },
+  "helpResistCursorTitle": {
+    "message": "Cursor oculto"
+  },
+  "helpResistCursor": {
+    "message": "Com Ocultar o cursor ligado, um único toque deixa o ponteiro oculto. Volta quando a pausa começa."
+  },
+  "helpRandomIntro": {
+    "message": "Que efeitos o Aleatório pode escolher. Esta lista só aparece enquanto Aleatório está escolhido."
+  },
+  "helpRandomHowTitle": {
+    "message": "Como escolhe"
+  },
+  "helpRandomHow": {
+    "message": "Cada efeito marcado pode ser reproduzido até duas vezes antes de todos os marcados terem sido reproduzidos uma vez. Depois começa uma nova ronda. O mesmo efeito não se repete de seguida quando há outra opção."
+  },
+  "helpRandomOneTitle": {
+    "message": "Pelo menos um"
+  },
+  "helpRandomOne": {
+    "message": "O Aleatório precisa de um efeito, por isso a última caixa não pode ser desmarcada. Nenhum deixa marcada só Portas, a menos que um efeito já seja o único marcado."
+  },
+  "helpDisplayIntro": {
+    "message": "Como o ecrã se comporta durante a mudança."
+  },
+  "helpDisplayAwake": {
+    "message": "Impede que o ecrã adormeça enquanto a mudança está ligada."
+  },
+  "helpDisplayFull": {
+    "message": "Põe a janela em ecrã inteiro ao premir Iniciar, ou quando Iniciar ao abrir o navegador a inicia. Se sair do ecrã inteiro enquanto o ecrã está em pausa, Reproduzir volta a pô-lo."
+  },
+  "helpDisplayStartup": {
+    "message": "Quando o Chrome abre, a mudança começa na janela com foco. A predefinição guardada ou carregada por último é aplicada primeiro. Sem predefinição, começa com as definições que já estão neste computador. Útil para ecrãs de átrio e de NOC que reiniciam por atualizações."
+  },
+  "helpDisplayCursor": {
+    "message": "Oculta o ponteiro na página durante a mudança, até mover o rato ou premir uma tecla. Funciona só numa janela em ecrã inteiro."
+  },
+  "helpDisplayWhite": {
+    "message": "A cor atrás de uma imagem ou vídeo, e os espaços das transições Flip e Cube. Uma cor personalizada pode ser escrita, como #3a7d8c. Preto é a predefinição. Uma janela e o ecrã inteiro usam a mesma cor."
+  },
+  "helpPopupImageBg": {
+    "message": "A cor atrás de uma imagem ou vídeo, e os espaços das transições Flip e Cube."
+  },
+  "helpDisplayMute": {
+    "message": "Silencia todos os separadores da janela em mudança enquanto a mudança está ligada, incluindo os abertos depois. Parar tira o silêncio dos separadores que esta definição silenciou. Um separador que silenciou continua em silêncio."
+  },
+  "helpTabsIntro": {
+    "message": "Escolha as páginas que este ecrã mostra e durante quanto tempo cada uma fica."
+  },
+  "helpTabsListTitle": {
+    "message": "A lista"
+  },
+  "helpTabsList": {
+    "message": "Começa como as páginas abertas agora. A mudança continua a usar todos os separadores da janela até alterar a lista. Depois usa só estas páginas, nesta ordem, e abre as que forem fechadas enquanto a mudança está ligada."
+  },
+  "helpTabsOrderTitle": {
+    "message": "Ordem"
+  },
+  "helpTabsOrder": {
+    "message": "Arraste os pontos à esquerda de uma linha para mover essa página para cima ou para baixo. Com os pontos selecionados, as setas para cima e para baixo também a movem. A mudança segue esta ordem, de cima para baixo, e depois recomeça. Os separadores do navegador passam a coincidir. Faça duplo clique no número, ou selecione-o e prima Enter, para escrever um novo lugar."
+  },
+  "helpTabsTimeTitle": {
+    "message": "Tempo"
+  },
+  "helpTabsTime": {
+    "message": "Um tempo em branco usa os segundos acima. Escreva um número para deixar essa página por outro tempo. Páginas com o mesmo endereço partilham uma linha."
+  },
+  "zoomFor": {
+    "message": "Zoom de $TITLE$, $PERCENT$",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      },
+      "percent": {
+        "content": "$2"
+      }
+    }
+  },
+  "zoomDefault": {
+    "message": "Usar a predefinição"
+  },
+  "zoomNote": {
+    "message": "Aplica-se apenas enquanto esta janela está a alternar. O zoom do Chrome para o site não muda."
+  },
+  "zoomMedia": {
+    "message": "As imagens e os vídeos ajustam-se ao ecrã."
+  },
+  "helpTabsZoomTitle": {
+    "message": "Zoom"
+  },
+  "helpTabsZoom": {
+    "message": "Selecione \"Definir um zoom para cada página\" para o zoom de cada página. 100% deixa o zoom do Chrome. Duas páginas do mesmo site podem ter tamanhos diferentes. (O Chrome não faz isto sozinho) O zoom do Chrome para o site não muda."
+  },
+  "guideZoom": {
+    "message": "Marque *Definir um zoom para cada página* para mostrar um botão de zoom em cada linha. Desmarcar mantém os tamanhos guardados e usa o zoom do Chrome até voltar a marcar. O botão de zoom de uma linha define o tamanho da página enquanto alterna. 100% deixa a página no zoom do Chrome. Duas páginas do mesmo site podem ter tamanhos diferentes. Parar repõe cada página. Uma imagem ou um vídeo não tem botão de zoom, porque são ajustados ao ecrã."
+  },
+  "helpTabsAddTitle": {
+    "message": "Adicionar e remover"
+  },
+  "helpTabsAdd": {
+    "message": "Adicionar recebe um endereço web. Faça duplo clique no endereço de uma linha para o mudar. O botão da imagem adiciona imagens (JPEG, PNG, GIF ou WebP, até 30 MB) ou vídeos (MP4, MOV ou WebM, até 1 minuto, 400 MB e 4K). Uma cópia fica neste computador. O mesmo nome de ficheiro é uma linha, e o último escolhido é o que aparece. Remover tira essa linha e fecha o separador. O botão de imagem numa linha de imagem ou vídeo substitui esse ficheiro, mesmo que esteja a funcionar."
+  },
+  "helpTabsImageTitle": {
+    "message": "Como uma imagem é mostrada"
+  },
+  "helpTabsImage": {
+    "message": "Uma imagem maior que a janela é reduzida até caber, em ecrã inteiro ou não. Uma imagem mais pequena fica no próprio tamanho, centrada. Uma imagem larga tem cor de fundo acima e abaixo. Uma imagem alta tem cor de fundo nos lados."
+  },
+  "helpTabsSavedTitle": {
+    "message": "O que é guardado"
+  },
+  "helpTabsSaved": {
+    "message": "A primeira alteração que inclui um endereço web pergunta antes de guardar esse endereço. Os endereços e os nomes de ficheiro de imagem ficam neste computador e nunca são enviados para lado nenhum. Remover a extensão apaga-os. Não apaga o ficheiro de imagem. Remover a extensão também apaga as cópias das imagens e dos vídeos."
+  },
+  "helpHoursIntro": {
+    "message": "Funcionar só em horários definidos, como o horário de um ecrã de átrio."
+  },
+  "helpHoursOutsideTitle": {
+    "message": "Fora do horário"
+  },
+  "helpHoursOutside": {
+    "message": "O ecrã desvanece para preto e a mudança para. O Chrome não consegue desligar um monitor, por isso mostra preto."
+  },
+  "helpHoursDayTitle": {
+    "message": "Cada dia"
+  },
+  "helpHoursDay": {
+    "message": "Cada dia tem o próprio interruptor e horários, como um sábado curto e um domingo fechado. Um dia desligado continua desligado."
+  },
+  "helpHoursMidnightTitle": {
+    "message": "Depois da meia-noite"
+  },
+  "helpHoursMidnight": {
+    "message": "A hora de fim tem de ser depois da de início. 00:00 como fim significa até à meia-noite, e o dia seguinte começa às 00:00 para continuar. As duas horas às 00:00 significam esse dia inteiro. Das 08:00 às 08:00 não é um período."
+  },
+  "helpHoursWorkTitle": {
+    "message": "Trabalhar no computador"
+  },
+  "helpHoursWork": {
+    "message": "Mova o rato ou prima uma tecla e a página volta. Com Resistir ao rato ligado, é preciso um movimento contínuo, não um único toque. A mudança continua desligada. Ao fim de 60 segundos sem nada, o ecrã volta ao preto."
+  },
+  "helpHoursBeginTitle": {
+    "message": "Quando o horário começa"
+  },
+  "helpHoursBegin": {
+    "message": "Cada separador recarrega, o ecrã volta e a mudança continua."
+  },
+  "helpPresetsIntro": {
+    "message": "Guarde uma cópia com nome de todas as definições desta página."
+  },
+  "helpPresetsSavedTitle": {
+    "message": "O que é guardado"
+  },
+  "helpPresetsSaved": {
+    "message": "Os segundos, a transição e a duração, a lista do Aleatório, Ecrã, Horário de funcionamento e a lista guardada de Separadores com os tempos. Não recorda se a mudança está ligada nem em que janela corre. O silenciamento e o zoom de cada linha também ficam guardados."
+  },
+  "helpPresetsActionsTitle": {
+    "message": "Guardar, carregar, eliminar"
+  },
+  "helpPresetsActions": {
+    "message": "Guardar predefinição guarda as definições como estão agora. Guardar o mesmo nome substitui essa predefinição. Carregar aplica-a. Eliminar remove a predefinição e deixa as definições atuais como estão. Escolha Nenhum e depois Carregar para limpar a predefinição usada no arranque."
+  },
+  "helpPresetsFileTitle": {
+    "message": "Ficheiros de predefinições"
+  },
+  "helpPresetsFile": {
+    "message": "Guardar em ficheiro transfere estas definições como um ficheiro YAML com o nome da predefinição escrita ou escolhida. Carregar de ficheiro lê um ficheiro que escolhe, aplica-o e guarda-o na lista de predefinições com o nome do ficheiro, para continuar lá depois de reiniciar. Uma predefinição sem nome usa o nome do ficheiro. Uma predefinição com o mesmo nome é substituída. Um ficheiro que já guardou fica onde o pôs quando a extensão é removida. Um ficheiro com endereços de página pergunta antes de guardar o primeiro endereço."
+  },
+  "helpPresetsWhereTitle": {
+    "message": "Onde fica"
+  },
+  "helpPresetsWhere": {
+    "message": "As predefinições ficam neste computador e nunca são enviadas para lado nenhum. A última que guardou ou carregou é a que Iniciar ao abrir o navegador usa. Uma predefinição com endereços de página pergunta antes de guardar o primeiro endereço, da mesma forma que Separadores."
+  },
+  "missingTitle": {
+    "message": "Alguns ficheiros já não estão neste computador"
+  },
+  "missingIntro": {
+    "message": "A predefinição vai carregar-se mesmo assim. O ecrã salta estes ficheiros até os adicionar outra vez."
+  },
+  "missingProceed": {
+    "message": "Continuar"
+  },
+  "tabFileMissing": {
+    "message": "Em falta. Saltado até o adicionar outra vez."
+  },
+  "guideAdvPresetsMissing": {
+    "message": "Se uma imagem ou um vídeo dessa predefinição já não estiver neste computador, Carregar lista os nomes dos ficheiros. Continuar carrega a predefinição. A linha fica marcada, e o ecrã salta esse ficheiro até o adicionar outra vez. O botão de imagem nessa linha, ou o ao lado de *Adicionar*, copia um ficheiro que escolha para o lugar dele."
+  },
+  "guideLimitsHealTitle": {
+    "message": "Autocorreção"
+  },
+  "guideLimitsHealPages": {
+    "message": "Uma página que não carrega é saltada, e a linha fica marcada. O ecrã tenta de novo e mostra a página quando ela carrega."
+  },
+  "guideLimitsHealFiles": {
+    "message": "Uma imagem ou um vídeo é copiado quando o adiciona, e o ecrã continua a usar essa cópia. Apagar o original enquanto a apresentação decorre não a altera. Se a cópia em cache faltar, o diapositivo é saltado e a linha fica marcada. Use o botão de imagem nessa linha, ou o ao lado de *Adicionar*, para restaurar uma imagem ou um vídeo danificado."
+  },
+  "guideLimitsUpgradeTitle": {
+    "message": "Quando mudar de ferramenta"
+  },
+  "guideLimitsUpgrade": {
+    "message": "Esta extensão corre uma janela do Chrome num computador. Não gere um conjunto de ecrãs a partir de um sítio, não guarda registos e não envia alertas. Serve para uma parede de painéis, um átrio ou uma sala de pausa, e um menu simples de imagens: as páginas ficam com a sessão iniciada nessa máquina, as imagens ficam nesse computador, e o horário e uma predefinição chegam para esse ecrã. Ecrãs que precisem de monitorização remota e registo, ou de gestão centralizada, precisam de outra ferramenta."
+  },
+  "replaceFile": {
+    "message": "Substituir $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "editAddress": {
+    "message": "Faça duplo clique para mudar este endereço."
+  },
+  "addressOnList": {
+    "message": "Esse endereço já está na lista."
+  },
+  "usingEvery": {
+    "message": "A usar todos os separadores abertos. Nada é guardado."
+  },
+  "accessTitle": {
+    "message": "Só mais um passo"
+  },
+  "accessWhy": {
+    "message": "Para adicionar transições e pausar quando mexer o rato, o Chrome precisa da sua permissão. Clique em Permitir no ecrã seguinte."
+  },
+  "accessPrivate": {
+    "message": "Nada sai do seu computador."
+  },
+  "accessContinue": {
+    "message": "Continuar"
+  },
+  "accessLater": {
+    "message": "Agora não"
+  }
+}

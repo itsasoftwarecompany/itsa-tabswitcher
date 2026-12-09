@@ -1,0 +1,1234 @@
+{
+  "extName": {
+    "message": "Itsa Tab Switcher"
+  },
+  "extDesc": {
+    "message": "Parcurge filele unei ferestre Chrome după un cronometru, cu tranziții și program. Pentru pereți NOC, holuri și chioșcuri."
+  },
+  "optionsTitle": {
+    "message": "Opțiuni avansate - Itsa Tab Switcher"
+  },
+  "seconds": {
+    "message": "Secunde"
+  },
+  "oneSecondMore": {
+    "message": "Încă o secundă"
+  },
+  "oneSecondLess": {
+    "message": "O secundă mai puțin"
+  },
+  "transition": {
+    "message": "Tranziție"
+  },
+  "transitionLength": {
+    "message": "Durata tranziției"
+  },
+  "halfSecondMore": {
+    "message": "Încă o jumătate de secundă"
+  },
+  "halfSecondLess": {
+    "message": "O jumătate de secundă mai puțin"
+  },
+  "keepAwake": {
+    "message": "Ține ecranul activ"
+  },
+  "fullscreenOnStart": {
+    "message": "Ecran complet la pornire"
+  },
+  "hideCursor": {
+    "message": "Ascunde cursorul"
+  },
+  "whiteImageBg": {
+    "message": "Fundal alb în spatele imaginilor și videoclipurilor."
+  },
+  "whiteImageBgDefault": {
+    "message": "(implicit este negru)"
+  },
+  "imageBg": {
+    "message": "Culoare de fundal"
+  },
+  "bgCustom": {
+    "message": "Proprie"
+  },
+  "bgCustomCode": {
+    "message": "Cod de culoare"
+  },
+  "bgCustomInvalid": {
+    "message": "Scrieți o culoare ca #3a7d8c."
+  },
+  "bg_black": {
+    "message": "Negru"
+  },
+  "bg_charcoal": {
+    "message": "Cărbune"
+  },
+  "bg_dark_gray": {
+    "message": "Gri închis"
+  },
+  "bg_gray": {
+    "message": "Gri"
+  },
+  "bg_light_gray": {
+    "message": "Gri deschis"
+  },
+  "bg_white": {
+    "message": "Alb"
+  },
+  "bg_navy": {
+    "message": "Bleumarin"
+  },
+  "bg_dark_blue": {
+    "message": "Albastru închis"
+  },
+  "bg_teal": {
+    "message": "Verde-albăstrui"
+  },
+  "bg_forest": {
+    "message": "Verde pădure"
+  },
+  "bg_olive": {
+    "message": "Măsliniu"
+  },
+  "bg_brown": {
+    "message": "Maro"
+  },
+  "bg_red": {
+    "message": "Roșu"
+  },
+  "bg_maroon": {
+    "message": "Bordo"
+  },
+  "bg_plum": {
+    "message": "Prună"
+  },
+  "bg_sky": {
+    "message": "Albastru cer"
+  },
+  "bg_mint": {
+    "message": "Mentă"
+  },
+  "bg_sage": {
+    "message": "Salvie"
+  },
+  "bg_sand": {
+    "message": "Nisip"
+  },
+  "bg_cream": {
+    "message": "Crem"
+  },
+  "bg_peach": {
+    "message": "Piersică"
+  },
+  "bg_rose": {
+    "message": "Roz"
+  },
+  "bg_lavender": {
+    "message": "Lavandă"
+  },
+  "bg_steel": {
+    "message": "Albastru oțel"
+  },
+  "requiresFullscreen": {
+    "message": "(necesită ecran complet)"
+  },
+  "start": {
+    "message": "Pornește"
+  },
+  "stop": {
+    "message": "Oprește"
+  },
+  "advancedOptions": {
+    "message": "Opțiuni avansate"
+  },
+  "switching": {
+    "message": "Comutare"
+  },
+  "helpSwitching": {
+    "message": "Ajutor: Comutare"
+  },
+  "secondsOnEach": {
+    "message": "Secunde pe fiecare filă"
+  },
+  "defaultSeconds": {
+    "message": "Secunde implicite"
+  },
+  "helpTransition": {
+    "message": "Ajutor: Tranziție"
+  },
+  "helpImageBg": {
+    "message": "Ajutor: Culoare de fundal"
+  },
+  "fx_none": {
+    "message": "Niciunul"
+  },
+  "fx_random": {
+    "message": "Aleatoriu"
+  },
+  "fx_barn_doors": {
+    "message": "Uși"
+  },
+  "fx_blinds": {
+    "message": "Jaluzele"
+  },
+  "fx_blur_fade": {
+    "message": "Estompare și dispariție"
+  },
+  "fx_clock": {
+    "message": "Ceas"
+  },
+  "fx_cube": {
+    "message": "Cub"
+  },
+  "fx_diamonds": {
+    "message": "Romburi"
+  },
+  "fx_dissolve": {
+    "message": "Dizolvare"
+  },
+  "fx_door": {
+    "message": "Ușă"
+  },
+  "fx_fade_black": {
+    "message": "Dispariție prin negru"
+  },
+  "fx_fade_white": {
+    "message": "Dispariție prin alb"
+  },
+  "fx_fall": {
+    "message": "Cădere"
+  },
+  "fx_flip": {
+    "message": "Răsturnare"
+  },
+  "fx_iris": {
+    "message": "Iris"
+  },
+  "fx_pinch_whirl": {
+    "message": "Ciupire și vârtej"
+  },
+  "fx_push_left": {
+    "message": "Împingere la stânga"
+  },
+  "fx_push_right": {
+    "message": "Împingere la dreapta"
+  },
+  "fx_push_up": {
+    "message": "Împingere în sus"
+  },
+  "fx_shutters": {
+    "message": "Obloane"
+  },
+  "fx_slide_left": {
+    "message": "Glisare la stânga"
+  },
+  "fx_slide_right": {
+    "message": "Glisare la dreapta"
+  },
+  "fx_slide_up": {
+    "message": "Glisare în sus"
+  },
+  "fx_slow_zoom": {
+    "message": "Zoom lent"
+  },
+  "fx_split": {
+    "message": "Împărțire"
+  },
+  "fx_squares": {
+    "message": "Pătrate"
+  },
+  "fx_swipe_down": {
+    "message": "Trecere în jos"
+  },
+  "fx_swipe_left": {
+    "message": "Trecere la stânga"
+  },
+  "fx_swipe_right": {
+    "message": "Trecere la dreapta"
+  },
+  "fx_swipe_up": {
+    "message": "Trecere în sus"
+  },
+  "fx_zoom_in": {
+    "message": "Apropiere"
+  },
+  "fx_zoom_out": {
+    "message": "Depărtare"
+  },
+  "reloadLeave": {
+    "message": "Reîncarcă fiecare filă după ce o părăsești"
+  },
+  "reloadHintOn": {
+    "message": "(ține paginile la zi)"
+  },
+  "reloadHintOff": {
+    "message": "(activ implicit cu tranziții)"
+  },
+  "resistMouse": {
+    "message": "Rezistă la mouse"
+  },
+  "helpResist": {
+    "message": "Ajutor: Rezistă la mouse"
+  },
+  "randomHeading": {
+    "message": "Aleatoriul alege din"
+  },
+  "randomAtLeast": {
+    "message": "(cel puțin unul)"
+  },
+  "helpRandom": {
+    "message": "Ajutor: Aleatoriul alege din"
+  },
+  "poolAll": {
+    "message": "Toate"
+  },
+  "poolNone": {
+    "message": "Niciuna"
+  },
+  "display": {
+    "message": "Afișaj"
+  },
+  "helpDisplay": {
+    "message": "Ajutor: Afișaj"
+  },
+  "startOnStartup": {
+    "message": "Pornește la deschiderea browserului"
+  },
+  "muteWindow": {
+    "message": "Oprește sunetul ferestrei"
+  },
+  "tabs": {
+    "message": "File"
+  },
+  "helpTabs": {
+    "message": "Ajutor: File"
+  },
+  "tabHintOpen": {
+    "message": "Acestea sunt paginile web deschise acum. Trage punctele, sau dă dublu clic pe un număr, pentru a schimba ordinea. Un timp gol folosește secundele de mai sus. Schimbarea listei o salvează, iar comutarea folosește doar aceste pagini. Dă dublu clic pe o adresă ca să o schimbi."
+  },
+  "tabHintSaved": {
+    "message": "Comutarea folosește doar aceste pagini, în această ordine. Trage punctele, sau dă dublu clic pe un număr, pentru a schimba ordinea. Închiderea unei file scoate pagina aceea. Un timp gol folosește secundele de mai sus. Dă dublu clic pe o adresă ca să o schimbi."
+  },
+  "tabPageOf": {
+    "message": "$PAGE$ din $COUNT$",
+    "placeholders": {
+      "page": {
+        "content": "$1"
+      },
+      "count": {
+        "content": "$2"
+      }
+    }
+  },
+  "tabPagePrev": {
+    "message": "Anterioară"
+  },
+  "tabPageNext": {
+    "message": "Următoarea"
+  },
+  "consentTitle": {
+    "message": "Salvezi aceste adrese de pagină pe acest computer?"
+  },
+  "consentBody": {
+    "message": "Pentru a deschide din nou aceste pagini după ce Chrome repornește sau se actualizează, Itsa Tab Switcher salvează fiecare adresă din această listă."
+  },
+  "consentNoQuery": {
+    "message": "Fără partea de după semnul întrebării"
+  },
+  "consentStays": {
+    "message": "Rămâne pe acest computer și nu este trimis nicăieri"
+  },
+  "consentClear": {
+    "message": "Folosește toate filele deschise golește lista de pe ecran. Șterge, la Predefiniții, elimină o configurație salvată. Eliminarea extensiei le șterge pe amândouă"
+  },
+  "consentFile": {
+    "message": "Salvează în fișier descarcă o copie. Extensia nu trimite fișierul, iar eliminarea ei nu îl șterge"
+  },
+  "allow": {
+    "message": "Permite"
+  },
+  "cancel": {
+    "message": "Anulează"
+  },
+  "pageAddress": {
+    "message": "Adresa paginii"
+  },
+  "add": {
+    "message": "Adaugă"
+  },
+  "addImage": {
+    "message": "Adaugă imagine"
+  },
+  "useEveryTab": {
+    "message": "Folosește toate filele deschise"
+  },
+  "hoursTitle": {
+    "message": "Program de funcționare"
+  },
+  "helpHours": {
+    "message": "Ajutor: Program de funcționare"
+  },
+  "hoursOnly": {
+    "message": "Rulează doar în orele setate"
+  },
+  "hoursHint": {
+    "message": "Ora de sfârșit trebuie să fie după cea de început. Ambele la 00:00 înseamnă toată ziua. Ca să treci de miezul nopții, termină o zi la 00:00 și începe următoarea la 00:00."
+  },
+  "hoursOrder": {
+    "message": "Ora de sfârșit trebuie să fie după cea de început. Pentru toată ziua, pune-le pe ambele la 00:00. Ca să treci de miezul nopții, termină această zi la 00:00 și începe următoarea la 00:00."
+  },
+  "endLater": {
+    "message": "Sfârșitul trebuie să fie după început. Pentru toată ziua, pune-le pe ambele la 00:00."
+  },
+  "allDay": {
+    "message": "Toată ziua"
+  },
+  "untilMidnight": {
+    "message": "Până la miezul nopții"
+  },
+  "hoursTo": {
+    "message": "până la"
+  },
+  "dayFrom": {
+    "message": "$NAME$ de la",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "dayTo": {
+    "message": "$NAME$ până la",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "minutesLater": {
+    "message": "$LABEL$: 15 minute mai târziu",
+    "placeholders": {
+      "label": {
+        "content": "$1"
+      }
+    }
+  },
+  "minutesEarlier": {
+    "message": "$LABEL$: 15 minute mai devreme",
+    "placeholders": {
+      "label": {
+        "content": "$1"
+      }
+    }
+  },
+  "presets": {
+    "message": "Predefiniții"
+  },
+  "helpPresets": {
+    "message": "Ajutor: Predefiniții"
+  },
+  "presetsHint": {
+    "message": "Salvează toate setările din această pagină sub un nume, apoi încarcă-le mai târziu. Predefinițiile rămân pe acest computer. Salvează în fișier descarcă predefiniția aleasă, sau numele scris, ca fișier YAML. Încarcă din fișier o aplică și o adaugă în listă."
+  },
+  "presetNamePh": {
+    "message": "Numele predefiniției"
+  },
+  "presetName": {
+    "message": "Numele predefiniției"
+  },
+  "savePreset": {
+    "message": "Salvează predefiniția"
+  },
+  "savedPresets": {
+    "message": "Predefiniții salvate"
+  },
+  "load": {
+    "message": "Încarcă"
+  },
+  "delete": {
+    "message": "Șterge"
+  },
+  "saveToFile": {
+    "message": "Salvează în fișier"
+  },
+  "loadFromFile": {
+    "message": "Încarcă din fișier"
+  },
+  "about": {
+    "message": "Despre"
+  },
+  "aboutBody": {
+    "message": "Tranzițiile sunt pentru pagini care stau pe loc, cum ar fi tablourile de bord și afișajul. O pagină care se animă, sau care arată altfel după reîncărcare, poate pâlpâi. Cu o tranziție aleasă, fiecare filă se reîncarcă după ce o părăsești. Mutarea mouse-ului sau apăsarea unei taste întrerupe comutarea 3 secunde."
+  },
+  "guideTitle": {
+    "message": "Cum se folosește Itsa Tab Switcher"
+  },
+  "guideTocTitle": {
+    "message": "Cuprins"
+  },
+  "guideQuickTitle": {
+    "message": "Ghid rapid"
+  },
+  "guideStartingTitle": {
+    "message": "Când pornește"
+  },
+  "guideLead": {
+    "message": "Itsa Tab Switcher arată paginile dintr-o fereastră Chrome, una după alta. Folosește-l pentru un perete de tablouri de bord, un hol sau o sală de pauză, sau un meniu simplu de imagini."
+  },
+  "guideStartTitle": {
+    "message": "Pornește-l"
+  },
+  "guideStep1": {
+    "message": "Deschide paginile pe care trebuie să le arate acest ecran și conectează-te la fiecare."
+  },
+  "guideStep2": {
+    "message": "Fă clic pe pictograma Itsa Tab Switcher."
+  },
+  "guideStep3": {
+    "message": "Setează *Secunde*. 10 este un început bun."
+  },
+  "guideStep4": {
+    "message": "Activează *Ține ecranul activ* ca ecranul să nu adoarmă."
+  },
+  "guideStep5": {
+    "message": "Pentru un perete sau un hol, activează și *Ecran complet la pornire* și *Ascunde cursorul*."
+  },
+  "guideStep6": {
+    "message": "Fă clic pe *Pornește*. Pictograma arată ON verde. Fă clic din nou pe pictogramă și pe *Oprește* când ai terminat. Prima dată când faci clic pe *Pornește*, o notă scurtă explică accesul pe care Chrome îl cere imediat după. Alege *Continuă*, apoi *Permite* în Chrome."
+  },
+  "guideAccess": {
+    "message": "Fără acest acces, Itsa Tab Switcher nu poate schimba filele. Dacă alegi *Nu acum* sau refuzi în Chrome, nu pornește nimic, iar următorul *Pornește* cere din nou. Extensia folosește acest acces doar pe paginile din fereastra care se schimbă și nimic nu pleacă de pe acest computer."
+  },
+  "guidePause": {
+    "message": "Mișcă mouse-ul sau apasă o tastă și ecranul se oprește 3 secunde, ca cineva să poată folosi computerul. Cât timp folosești computerul, rămâne oprit. Când ai terminat, lasă mouse-ul și tastatura în pace, și apoi continuă pe pagina care era afișată."
+  },
+  "guideControls": {
+    "message": "Cât timp ecranul este în pauză, dreapta jos arată Anterioară, Următoare, Pauză și Redare. Pauză ține această pagină până la Redare. Anterioară și Următoare sar o pagină, fără animație, și rămân în pauză."
+  },
+  "guideTransition": {
+    "message": "*Tranziție* este animația dintre pagini. Tranzițiile merg cel mai bine cu pagini statice, tablouri de bord, imagini și videoclipuri. Dacă ai pagini cu conținut dinamic, lasă *Niciunul* pentru o tăiere directă."
+  },
+  "guidePagesTitle": {
+    "message": "Alege paginile"
+  },
+  "guidePagesBody": {
+    "message": "Până schimbi lista, primele 60 de file din fereastră își iau rândul. Deschide *Opțiuni avansate*, legătura de sub *Pornește*, când ecranul trebuie să arate o listă fixă."
+  },
+  "guidePagesEdit": {
+    "message": "Adaugă o pagină, scoate una trage un rând, sau dă dublu clic pe numărul lui și scrie un loc nou. Lasă timpul gol ca să folosești *Secunde*. Scrie un număr ca pagina să rămână un alt timp. Dă dublu clic pe o adresă ca să o schimbi."
+  },
+  "guidePagesAllow": {
+    "message": "Prima dată când salvezi adresa unei pagini, alege *Permite*. Lista rămâne pe acest computer."
+  },
+  "guidePictures": {
+    "message": "Butonul de imagine de lângă *Adaugă* adaugă una sau mai multe imagini (JPEG, PNG, GIF sau WebP) sau videoclipuri (MP4, MOV sau WebM). Fiecare fișier are rândul lui. O imagine mare se micșorează ca să încapă pe ecran. Una mică rămâne la dimensiunea ei. Un videoclip pornește de la început și nu se repetă."
+  },
+  "guideReload": {
+    "message": "Pentru un tablou de bord care trebuie să rămână la zi, activează *Reîncarcă fiecare filă după ce o părăsești*."
+  },
+  "guideLeaveTitle": {
+    "message": "Lasă-l să meargă"
+  },
+  "guideStartup": {
+    "message": "*Pornește la deschiderea browserului*, în *Opțiuni avansate*, pornește ecranul din nou când se deschide Chrome. Salvează o predefiniție când ecranul este cum îl vrei. Pe aceea o folosește pornirea."
+  },
+  "guideHours": {
+    "message": "*Rulează doar în orele setate* face ecranul negru în afara acelor ore și îl aduce înapoi când orele încep."
+  },
+  "guideSound": {
+    "message": "*Oprește sunetul ferestrei* dacă o pagină are sunet. Difuzorul unui rând oprește doar acea pagină. O imagine nu are difuzor, pentru că e tăcută. Un videoclip păstrează unul."
+  },
+  "guideResist": {
+    "message": "Dacă cineva poate ajunge la ecran, activează *Rezistă la mouse* ca o lovitură să nu îl oprească."
+  },
+  "guideFailed": {
+    "message": "Dacă o pagină nu se încarcă, de exemplu pentru că rețeaua nu funcționează, ecranul o sare și arată următoarea. Încearcă din nou pagina din când în când și o readuce imediat ce se încarcă. O pagină sărită este marcată în lista de la *Opțiuni avansate*."
+  },
+  "guideStartingPass": {
+    "message": "Când apeși *Pornește* cu o *Tranziție* alta decât *Niciunul*, ecranul arată fiecare pagină o dată și se întoarce la pagina de la care ai pornit. Colțul paginii spune „Se pregătește...” cât timp face asta. Apoi paginile încep să își ia rândul. Cu *Niciunul*, încep imediat."
+  },
+  "guideStartingStill": {
+    "message": "*Tranziție* este pentru pagini care stau pe loc, cum ar fi tablourile de bord și meniurile. O pagină care se mișcă, sau care arată altfel după reîncărcare, poate pâlpâi. Orice tranziție alta decât *Niciunul* reîncarcă o pagină după ce o părăsești. *Niciunul* lasă pagina în pace, dacă *Reîncarcă fiecare filă după ce o părăsești* nu este activ."
+  },
+  "guideAdvOwn": {
+    "message": "Pagina *Opțiuni avansate* nu își ia niciodată rândul, așa că o poți lăsa deschisă și schimba setările când ai nevoie."
+  },
+  "guideAdvSwitch": {
+    "message": "*Comutare* este cât stă fiecare pagină și cum arată trecerea la următoarea."
+  },
+  "guideAdvSeconds": {
+    "message": "*Secunde pe fiecare filă* este timpul pentru fiecare pagină. Un rând la *File* poate da unei pagini timpul ei."
+  },
+  "guideAdvTransition": {
+    "message": "*Tranziție* este animația dintre pagini. *Niciunul* este o tăiere directă. *Aleatoriu* folosește efectele pe care le bifezi la *Aleatoriul alege din*. Bifează cel puțin unul. ? de lângă *Tranziție* poate reda o previzualizare."
+  },
+  "guideAdvLength": {
+    "message": "*Durata tranziției* este cât durează animația. Câmpul rămâne gri cât timp este ales *Niciunul*."
+  },
+  "guideAdvReload": {
+    "message": "*Reîncarcă fiecare filă după ce o părăsești* reîmprospătează o pagină după ce ecranul trece mai departe, ca un tablou de bord să rămână la zi. Cu o tranziție aleasă, paginile se reîmprospătează deja așa."
+  },
+  "guideAdvResist": {
+    "message": "*Rezistă la mouse* este pentru un ecran la care oamenii pot ajunge. O lovitură nu oprește ecranul. Apăsarea unei taste o face în continuare."
+  },
+  "guideAdvDisplay": {
+    "message": "*Afișaj* este ce face ecranul cât timp merge. Aceleași casete sunt în meniul pictogramei, în afară de *Pornește la deschiderea browserului* și *Oprește sunetul ferestrei*, care sunt doar aici."
+  },
+  "guideAdvAwake": {
+    "message": "*Ține ecranul activ* împiedică ecranul să adoarmă."
+  },
+  "guideAdvFull": {
+    "message": "*Ecran complet la pornire* umple ecranul când apeși *Pornește* și când ecranul pornește odată cu Chrome. Dacă ieși din ecranul complet cât ecranul este în pauză, *Redă* îl pune la loc."
+  },
+  "guideAdvStartup": {
+    "message": "*Pornește la deschiderea browserului* pornește ecranul când se deschide Chrome. Folosește predefiniția pe care ai salvat-o sau încărcat-o ultima dată. Salvează predefiniția din nou după ce schimbi ceva."
+  },
+  "guideAdvCursor": {
+    "message": "*Ascunde cursorul* ascunde indicatorul până când cineva mișcă mouse-ul sau apasă o tastă. Funcționează doar pe ecran complet."
+  },
+  "guideAdvWhite": {
+    "message": "*Culoare de fundal* este culoarea din spatele unei imagini sau al unui videoclip, și golurile din tranzițiile Flip și Cube. Butonul arată culoarea curentă; apasă pe el ca să schimbi culoarea. O culoare proprie poate fi scrisă, cum ar fi #3a7d8c. Negrul este implicit."
+  },
+  "guideAdvMute": {
+    "message": "*Oprește sunetul ferestrei* oprește sunetul tuturor paginilor cât timp ecranul merge. *Oprește* aduce sunetul înapoi. O pagină pe care ai oprit-o tu rămâne fără sunet."
+  },
+  "guideAdvTabs": {
+    "message": "*File* este lista paginilor pe care le arată ecranul."
+  },
+  "guideAdvTabsList": {
+    "message": "Până schimbi lista, primele 60 de file deschise își iau rândul. Adaugă o pagină, scoate una trage un rând, sau dă dublu clic pe numărul lui și scrie un loc nou, și lista se salvează. Prima dată, alege *Permite*. Lista rămâne pe acest computer. Adresa salvată lasă deoparte tot ce urmează după un semn de întrebare. Dă dublu clic pe o adresă ca să o schimbi."
+  },
+  "guideAdvTabsTime": {
+    "message": "Lasă gol timpul unui rând ca să folosești secundele de sus. Scrie un număr ca pagina să rămână un alt timp."
+  },
+  "guideAdvTabsImage": {
+    "message": "Butonul de imagine de lângă *Adaugă* adaugă una sau mai multe imagini (JPEG, PNG, GIF sau WebP) sau videoclipuri (MP4, MOV sau WebM). Fiecare fișier are rândul lui. O imagine mare se micșorează ca să încapă. Una mică rămâne la dimensiunea ei. Un videoclip pornește de la început și nu se repetă. Butonul de imagine de pe rând, sau cel de lângă *Adaugă*, copiază un fișier pe care îl alegi în locul lui. Butonul de imagine de pe un rând de imagine sau videoclip înlocuiește acel fișier, chiar dacă funcționează."
+  },
+  "guideAdvTabsSound": {
+    "message": "Difuzorul unui rând oprește acea pagină. *Oprește sunetul ferestrei* arată toate rândurile ca oprite. Pornirea unui rând oprește *Oprește sunetul ferestrei* și lasă celelalte rânduri fără sunet. O imagine nu are control audio, pentru că e tăcută."
+  },
+  "guideAdvTabsReset": {
+    "message": "*Folosește toate filele deschise* șterge lista și revine la ce este deschis. Nu șterge predefinițiile."
+  },
+  "guideAdvHours": {
+    "message": "Folosește *Program de funcționare* când ecranul trebuie să meargă doar o parte din zi."
+  },
+  "guideAdvHoursOn": {
+    "message": "Bifează *Rulează doar în orele setate*. Fiecare zi are propriul comutator și propriul început și sfârșit. În afara acelor ore ecranul devine negru până încep orele. Ecranul rămâne treaz, gata când orele încep. Când încep orele, fiecare filă se reîncarcă și schimbarea continuă."
+  },
+  "guideAdvHoursWork": {
+    "message": "Mișcă mouse-ul sau apasă o tastă și pagina revine, ca să se poată folosi computerul. După un minut fără atingere, ecranul devine iar negru. Cu *Rezistă la mouse* activat, un singur impuls nu ajunge."
+  },
+  "guideAdvHoursMidnight": {
+    "message": "Ora de sfârșit trebuie să fie după cea de început. Ambele la 00:00 înseamnă toată ziua. Ca să treci de miezul nopții, termină o zi la 00:00 și începe următoarea la 00:00."
+  },
+  "guideAdvPresets": {
+    "message": "O predefiniție este această pagină salvată sub un nume: timpii, tranziția, casetele de afișaj, orele și lista de pagini. Dezactivarea sunetului fiecărui rând se salvează și ea."
+  },
+  "guideAdvPresetsUse": {
+    "message": "Scrie un nume și alege *Salvează predefiniția*. *Încarcă* pune înapoi acea configurație. *Șterge* o scoate și lasă ce este pe ecran așa cum este."
+  },
+  "guideAdvPresetsStartup": {
+    "message": "Predefiniția pe care ai salvat-o sau încărcat-o ultima dată este cea pe care o folosește *Pornește la deschiderea browserului*."
+  },
+  "guideAdvPresetsNone": {
+    "message": "Alege *Niciunul* și apoi *Încarcă* pentru a șterge predefiniția folosită la pornire."
+  },
+  "guideAdvPresetsFile": {
+    "message": "*Salvează în fișier* descarcă o copie pe care o poți duce pe alt computer. *Încarcă din fișier* pune înapoi acea copie. Alege imaginile și videoclipurile din nou acolo. Autentificările nu vin odată cu ea."
+  },
+  "guideLimitsTitle": {
+    "message": "Limite"
+  },
+  "guideLimitsImagesTitle": {
+    "message": "Imagini"
+  },
+  "guideLimitsTabs": {
+    "message": "Lista ține până la 60 de file sau pagini. Imaginile și videoclipurile se numără în cele 60. Dacă o adăugare ar trece de 60, nimic din ea nu intră în listă. Fără o listă salvată, ecranul folosește primele 60 de file din fereastră. Timpul unui rând poate fi de la 1 la 3600 de secunde, adică o oră. Timpul fiecărei pagini folosește aceeași plajă."
+  },
+  "guideLimitsImages": {
+    "message": "O imagine este un fișier JPEG, PNG, GIF sau WebP, de până la 30 MB. Un fișier mai mare, gol sau de alt tip nu este adăugat. Două fișiere cu același nume sunt un rând."
+  },
+  "guideLimitsVideo": {
+    "message": "Un videoclip este un fișier MP4, MOV sau WebM. Trebuie să dureze 1 minut sau mai puțin, să aibă 400 MB sau mai puțin și să nu fie mai mare de 4K. MKV și AVI nu sunt acceptate, deoarece Chrome nu le poate reda."
+  },
+  "guideLimitsVideoTime": {
+    "message": "Secundele unui rând video pornesc de la durata clipului, rotunjită în sus la secunda întreagă următoare, și nu trec niciodată de 60. Poți coborî numărul. Nu îl poți ridica peste durata clipului."
+  },
+  "guideLimitsTransitionsTitle": {
+    "message": "Tranziții"
+  },
+  "guideLimitsTransitions": {
+    "message": "Tranzițiile merg cel mai bine pentru tablouri de bord, imagini, video și pagini web statice. O pagină web grea, al cărei conținut se schimbă mereu, poate clipi. Alege *Niciunul* pentru aceste tipuri de pagini."
+  },
+  "guideBackToTop": {
+    "message": "Înapoi sus"
+  },
+  "preview": {
+    "message": "Previzualizare"
+  },
+  "transitionPreview": {
+    "message": "Previzualizarea tranziției"
+  },
+  "previewFrame": {
+    "message": "Previzualizarea tranziției"
+  },
+  "previewSelect": {
+    "message": "Tranziția de previzualizat"
+  },
+  "play": {
+    "message": "Redă"
+  },
+  "previewLength": {
+    "message": "Rulează cu durata tranziției setată la Comutare."
+  },
+  "close": {
+    "message": "Închide"
+  },
+  "page1": {
+    "message": "Pagina 1"
+  },
+  "page2": {
+    "message": "Pagina 2"
+  },
+  "image": {
+    "message": "Imagine"
+  },
+  "video": {
+    "message": "Video"
+  },
+  "secondsOnTitle": {
+    "message": "Secunde pentru $TITLE$",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "zoomEach": {
+    "message": "Setează un zoom pentru fiecare pagină."
+  },
+  "secUnit": {
+    "message": "s"
+  },
+  "remove": {
+    "message": "Elimină"
+  },
+  "removeName": {
+    "message": "Elimină $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "muteName": {
+    "message": "Oprește sunetul $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "unmuteName": {
+    "message": "Reia sunetul $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "orderPlace": {
+    "message": "Poziția pentru $TITLE$. Dă dublu clic ca să scrii un loc nou.",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "moveTitle": {
+    "message": "Mută $TITLE$. Trage, sau folosește săgețile sus și jos.",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "noPresets": {
+    "message": "Nicio predefiniție încă"
+  },
+  "namePreset": {
+    "message": "Denumește predefiniția."
+  },
+  "updatedName": {
+    "message": "Actualizat: $NAME$.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "savedName": {
+    "message": "Salvat: $NAME$.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "loadedName": {
+    "message": "Încărcat: $NAME$.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "loadedNone": {
+    "message": "Pornirea va folosi setările care sunt deja pe acest calculator."
+  },
+  "savedFile": {
+    "message": "Salvat: $NAME$.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "nameBeforeFile": {
+    "message": "Denumește predefiniția, sau alege una, înainte de a salva un fișier."
+  },
+  "fileTooLarge": {
+    "message": "Fișierul este prea mare."
+  },
+  "fileNotConfig": {
+    "message": "Fișierul nu este o configurație."
+  },
+  "imported": {
+    "message": "Importat"
+  },
+  "loadedReplaced": {
+    "message": "Încărcat: $NAME$. A înlocuit predefiniția cu acest nume.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "loadedListed": {
+    "message": "Încărcat: $NAME$. Este în lista de predefiniții.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "deletedName": {
+    "message": "Șters: $NAME$.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "tabsListFailed": {
+    "message": "Chrome nu a putut lista filele din această fereastră."
+  },
+  "tabFailed": {
+    "message": "Pagina e stricată. Se încearcă din nou la următoarea tură."
+  },
+  "noPagesOpen": {
+    "message": "Nu există pagini web deschise în această fereastră."
+  },
+  "noPagesListed": {
+    "message": "Nu există pagini în listă. Adaugă una mai jos."
+  },
+  "pickerFailed": {
+    "message": "Chrome nu a putut deschide selectorul de fișiere."
+  },
+  "fileUnreadable": {
+    "message": "$NAME$ nu a putut fi citit.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "thatFile": {
+    "message": "Fișierul"
+  },
+  "imageRejected": {
+    "message": "$NAME$: $PROBLEM$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "problem": {
+        "content": "$2"
+      }
+    }
+  },
+  "imageType": {
+    "message": "Folosește o imagine JPEG, PNG, GIF sau WebP."
+  },
+  "skippedOne": {
+    "message": "Încă 1 a fost omis."
+  },
+  "skippedMany": {
+    "message": "Încă $COUNT$ au fost omise.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "imagesFailed": {
+    "message": "Chrome nu a putut deschide acele imagini."
+  },
+  "copyFailed": {
+    "message": "Chrome nu a putut păstra o copie a lui."
+  },
+  "listAddDenied": {
+    "message": "Ar depăși $COUNT$ de pagini, așa că nu a fost adăugat.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "listShows": {
+    "message": "Lista arată primele $COUNT$ pagini.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "enterAddress": {
+    "message": "Introdu o adresă web, cum ar fi example.com."
+  },
+  "chooseImage": {
+    "message": "Alege un fișier imagine."
+  },
+  "fileEmpty": {
+    "message": "Fișierul este gol."
+  },
+  "imageTooBig": {
+    "message": "Imaginea depășește 30 MB."
+  },
+  "addMedia": {
+    "message": "Adaugă imagine sau video"
+  },
+  "mediaType": {
+    "message": "Folosește o imagine JPEG, PNG, GIF sau WebP, sau un video MP4, MOV sau WebM."
+  },
+  "videoTooBig": {
+    "message": "Videoclipul depășește 400 MB."
+  },
+  "videoTooLong": {
+    "message": "Videoclipul durează mai mult de 1 minut."
+  },
+  "videoTooLarge": {
+    "message": "Videoclipul este mai mare decât 4K."
+  },
+  "videoCantPlay": {
+    "message": "Chrome nu poate reda acest videoclip. Salvează-l ca MP4 și încearcă din nou."
+  },
+  "slideMissing": {
+    "message": "Acest diapozitiv nu are imagine."
+  },
+  "slideAgain": {
+    "message": "Adaugă din nou acest fișier în Opțiuni avansate."
+  },
+  "paused": {
+    "message": "În pauză"
+  },
+  "controlPrev": {
+    "message": "Pagina anterioară"
+  },
+  "controlNext": {
+    "message": "Pagina următoare"
+  },
+  "controlHold": {
+    "message": "Pauză"
+  },
+  "controlPlay": {
+    "message": "Redare"
+  },
+  "working": {
+    "message": "Se pregătește..."
+  },
+  "helpSwitchingIntro": {
+    "message": "Cât rămâne fiecare filă pe ecran și cum arată trecerea de la o filă la alta."
+  },
+  "helpSwitchingSeconds": {
+    "message": "De la 1 la 3600. Mutarea mouse-ului sau apăsarea unei taste întrerupe comutarea 3 secunde. Apoi timpul complet reîncepe pe fila curentă."
+  },
+  "helpSwitchingTransition": {
+    "message": "Niciunul este o tăiere instantanee. Orice altă alegere animă trecerea. Tranzițiile merg cel mai bine pentru tablouri de bord, imagini, video și pagini web statice. O pagină web grea, al cărei conținut se schimbă mereu, poate clipi. Alegeți Niciunul pentru acest tip de pagină. Pe paginile proprii ale Chrome, cum este fila nouă, trecerea este mereu o tăiere."
+  },
+  "helpSwitchingLength": {
+    "message": "De la 1 la 10 secunde, în pași de 0,5. Estompat cât timp este ales Niciunul."
+  },
+  "helpSwitchingReload": {
+    "message": "Reîncarcă în fundal fila pe care tocmai ai părăsit-o, ca să fie la zi când revine. Cu o tranziție acest lucru se întâmplă mereu, pentru că o filă ascunsă ar arăta o clipă ultimul cadru al tranziției."
+  },
+  "helpTransitionIntro": {
+    "message": "Cum arată trecerea de la o filă la următoarea."
+  },
+  "helpTransitionNone": {
+    "message": "O tăiere instantanee, fără animație. Previzualizarea de mai jos începe pe efectul ales, sau pe Uși când este ales Niciunul sau Aleatoriu."
+  },
+  "helpPopupNone": {
+    "message": "O tăiere instantanee, fără animație."
+  },
+  "helpResistIntro": {
+    "message": "Pentru ecrane la care oamenii pot ajunge, cum ar fi un hol sau un tejghea."
+  },
+  "helpResistWhatTitle": {
+    "message": "Ce face"
+  },
+  "helpResistWhat": {
+    "message": "De obicei, orice mișcare a mouse-ului întrerupe comutarea 3 secunde. Cu aceasta pornită, sunt necesare mai multe mișcări în 2 secunde, așa că o lovitură sau o mână care trece nu face nimic."
+  },
+  "helpResistChangeTitle": {
+    "message": "Schimbarea a ceva"
+  },
+  "helpResistChange": {
+    "message": "Mișcă mouse-ul continuu o clipă. Comutarea se întrerupe și rămâne întreruptă cât timp continui. Apoi folosește pagina ca de obicei."
+  },
+  "helpResistCursorTitle": {
+    "message": "Cursor ascuns"
+  },
+  "helpResistCursor": {
+    "message": "Cu Ascunde cursorul pornit, o singură lovitură lasă indicatorul ascuns. Revine când începe pauza."
+  },
+  "helpRandomIntro": {
+    "message": "Ce efecte poate alege Aleatoriu. Lista apare doar cât timp este ales Aleatoriu."
+  },
+  "helpRandomHowTitle": {
+    "message": "Cum alege"
+  },
+  "helpRandomHow": {
+    "message": "Fiecare efect bifat poate rula de până la două ori înainte ca toate efectele bifate să fi rulat o dată. Apoi începe o rundă nouă. Același efect nu rulează de două ori la rând când există altă alegere."
+  },
+  "helpRandomOneTitle": {
+    "message": "Cel puțin unul"
+  },
+  "helpRandomOne": {
+    "message": "Aleatoriu are nevoie de un efect, așa că ultima casetă nu poate fi debifată. Niciuna lasă bifate doar Ușile, dacă un efect nu este deja singurul bifat."
+  },
+  "helpDisplayIntro": {
+    "message": "Cum se comportă ecranul în timpul comutării."
+  },
+  "helpDisplayAwake": {
+    "message": "Împiedică ecranul să adoarmă cât timp comutarea este pornită."
+  },
+  "helpDisplayFull": {
+    "message": "Pune fereastra pe ecran complet când apeși Pornește, sau când o pornește Pornește la deschiderea browserului. Dacă ieși din ecranul complet cât ecranul este în pauză, Redă îl pune la loc."
+  },
+  "helpDisplayStartup": {
+    "message": "Când Chrome se deschide, comutarea pornește în fereastra activă. Predefiniția salvată sau încărcată ultima dată se aplică întâi. Fără predefiniție, pornește cu setările deja existente pe acest computer. Util pentru ecrane de hol și de NOC care repornesc pentru actualizări."
+  },
+  "helpDisplayCursor": {
+    "message": "Ascunde indicatorul pe pagină în timpul comutării, până muți mouse-ul sau apeși o tastă. Funcționează doar într-o fereastră pe ecran complet."
+  },
+  "helpDisplayWhite": {
+    "message": "Culoarea din spatele unei imagini sau al unui videoclip, și golurile din tranzițiile Flip și Cube. O culoare proprie poate fi scrisă, cum ar fi #3a7d8c. Negrul este implicit. O fereastră și ecranul complet folosesc aceeași culoare."
+  },
+  "helpPopupImageBg": {
+    "message": "Culoarea din spatele unei imagini sau al unui videoclip, și golurile din tranzițiile Flip și Cube."
+  },
+  "helpDisplayMute": {
+    "message": "Oprește sunetul fiecărei file din fereastra care comută, cât timp comutarea este pornită, inclusiv filele deschise mai târziu. Oprește reia sunetul filelor pe care le-a oprit această setare. O filă pe care ai oprit-o tu rămâne fără sunet."
+  },
+  "helpTabsIntro": {
+    "message": "Alege paginile pe care le arată acest ecran și cât rămâne fiecare."
+  },
+  "helpTabsListTitle": {
+    "message": "Lista"
+  },
+  "helpTabsList": {
+    "message": "Începe ca paginile web deschise acum. Comutarea continuă să folosească fiecare filă din fereastră până schimbi lista. După aceea folosește doar aceste pagini, în această ordine, și deschide pe cele închise cât timp comutarea este pornită."
+  },
+  "helpTabsOrderTitle": {
+    "message": "Ordine"
+  },
+  "helpTabsOrder": {
+    "message": "Trage punctele din stânga unui rând ca să muți pagina în sus sau în jos. Cu punctele selectate, săgețile sus și jos o mută și ele. Comutarea urmează această ordine, de sus în jos, apoi o ia de la capăt. Filele din browser se mută la fel. Dă dublu clic pe număr, sau selectează-l și apasă Enter, ca să scrii un loc nou."
+  },
+  "helpTabsTimeTitle": {
+    "message": "Timp"
+  },
+  "helpTabsTime": {
+    "message": "Un timp gol folosește secundele de mai sus. Scrie un număr ca pagina să rămână alt timp. Paginile cu aceeași adresă împart un rând."
+  },
+  "zoomFor": {
+    "message": "Zoom pentru $TITLE$, $PERCENT$",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      },
+      "percent": {
+        "content": "$2"
+      }
+    }
+  },
+  "zoomDefault": {
+    "message": "Folosește implicit"
+  },
+  "zoomNote": {
+    "message": "Se aplică doar cât timp această fereastră comută. Zoomul Chrome pentru site nu se schimbă."
+  },
+  "zoomMedia": {
+    "message": "Imaginile și videoclipurile sunt potrivite pe ecran."
+  },
+  "helpTabsZoomTitle": {
+    "message": "Zoom"
+  },
+  "helpTabsZoom": {
+    "message": "Selectați „Setează un zoom pentru fiecare pagină” pentru zoom pe fiecare pagină. 100% o lasă la zoomul Chrome. Două pagini de pe același site pot avea mărimi diferite. (Chrome nu poate face asta singur) Zoomul Chrome pentru site nu se schimbă."
+  },
+  "guideZoom": {
+    "message": "Bifați *Setează un zoom pentru fiecare pagină* pentru a afișa un buton de zoom pe fiecare rând. Debifarea păstrează dimensiunile salvate și folosește zoomul Chrome până bifați din nou. Butonul de zoom de pe un rând stabilește cât de mare apare pagina în timpul comutării. 100% lasă pagina la zoomul Chrome. Două pagini de pe același site pot avea mărimi diferite. Oprirea readuce fiecare pagină. O imagine sau un videoclip nu are buton de zoom, pentru că sunt potrivite pe ecran."
+  },
+  "helpTabsAddTitle": {
+    "message": "Adăugare și eliminare"
+  },
+  "helpTabsAdd": {
+    "message": "Adaugă primește o adresă web. Dă dublu clic pe adresa unui rând ca să o schimbi. Butonul cu imaginea adaugă imagini (JPEG, PNG, GIF sau WebP, până la 30 MB) sau videoclipuri (MP4, MOV sau WebM, până la 1 minut, 400 MB și 4K). O copie rămâne pe acest computer. Același nume de fișier este un rând, iar ultimul ales este cel afișat. Elimină scoate rândul și închide fila. Butonul de imagine de pe un rând de imagine sau videoclip înlocuiește acel fișier, chiar dacă funcționează."
+  },
+  "helpTabsImageTitle": {
+    "message": "Cum este arătată o imagine"
+  },
+  "helpTabsImage": {
+    "message": "O imagine mai mare decât fereastra este micșorată până încape, pe ecran complet sau nu. O imagine mai mică rămâne la dimensiunea ei, centrată. O imagine lată are culoare de fundal deasupra și dedesubt. O imagine înaltă are culoare de fundal pe margini."
+  },
+  "helpTabsSavedTitle": {
+    "message": "Ce se salvează"
+  },
+  "helpTabsSaved": {
+    "message": "Prima schimbare care include o adresă web întreabă înainte de a salva adresa. Adresele și numele fișierelor imagine rămân pe acest computer și nu sunt trimise nicăieri. Eliminarea extensiei le șterge. Nu șterge fișierul imagine. Eliminarea extensiei șterge și copiile imaginilor și videoclipurilor."
+  },
+  "helpHoursIntro": {
+    "message": "Rulează doar în orele setate, cum ar fi programul unui ecran de hol."
+  },
+  "helpHoursOutsideTitle": {
+    "message": "În afara orelor"
+  },
+  "helpHoursOutside": {
+    "message": "Ecranul trece în negru și comutarea se oprește. Chrome nu poate opri un monitor, așa că arată negru."
+  },
+  "helpHoursDayTitle": {
+    "message": "Fiecare zi"
+  },
+  "helpHoursDay": {
+    "message": "Fiecare zi are propriul comutator și propriile ore, cum ar fi o sâmbătă scurtă și o duminică închisă. O zi oprită rămâne oprită."
+  },
+  "helpHoursMidnightTitle": {
+    "message": "După miezul nopții"
+  },
+  "helpHoursMidnight": {
+    "message": "Ora de sfârșit trebuie să fie după cea de început. 00:00 ca sfârșit înseamnă până la miezul nopții, iar ziua următoare începe la 00:00 ca să continue. Ambele ore la 00:00 înseamnă ziua întreagă. De la 08:00 la 08:00 nu este un interval."
+  },
+  "helpHoursWorkTitle": {
+    "message": "Lucrul pe calculator"
+  },
+  "helpHoursWork": {
+    "message": "Mișcă mouse-ul sau apasă o tastă și pagina revine. Cu Rezistă la mouse pornit, este nevoie de o mișcare continuă, nu de o singură lovitură. Comutarea rămâne oprită. După 60 de secunde fără nimic, ecranul revine la negru."
+  },
+  "helpHoursBeginTitle": {
+    "message": "Când încep orele"
+  },
+  "helpHoursBegin": {
+    "message": "Fiecare filă se reîncarcă, ecranul revine și comutarea continuă."
+  },
+  "helpPresetsIntro": {
+    "message": "Păstrează o copie numită a tuturor setărilor din această pagină."
+  },
+  "helpPresetsSavedTitle": {
+    "message": "Ce se salvează"
+  },
+  "helpPresetsSaved": {
+    "message": "Secundele, tranziția și durata ei, lista Aleatoriu, Afișaj, Program de funcționare și lista salvată de File cu timpii. Nu reține dacă comutarea este pornită, nici în ce fereastră rulează. Dezactivarea sunetului și zoomul fiecărui rând se salvează și ele."
+  },
+  "helpPresetsActionsTitle": {
+    "message": "Salvează, încarcă, șterge"
+  },
+  "helpPresetsActions": {
+    "message": "Salvează predefiniția păstrează setările așa cum sunt acum. Salvarea aceluiași nume înlocuiește predefiniția. Încarcă o aplică. Șterge elimină predefiniția și lasă setările curente așa cum sunt. Alege Niciunul și apoi Încarcă pentru a șterge predefiniția folosită la pornire."
+  },
+  "helpPresetsFileTitle": {
+    "message": "Fișiere de predefiniții"
+  },
+  "helpPresetsFile": {
+    "message": "Salvează în fișier descarcă aceste setări ca fișier YAML numit după predefiniția scrisă sau aleasă. Încarcă din fișier citește un fișier pe care îl alegi, îl aplică și îl salvează în lista de predefiniții cu numele din fișier, ca să rămână după o repornire. O predefiniție fără nume folosește numele fișierului. O predefiniție cu același nume este înlocuită. Un fișier deja salvat rămâne unde l-ai pus când extensia este eliminată. Un fișier cu adrese de pagină întreabă înainte de a salva prima adresă."
+  },
+  "helpPresetsWhereTitle": {
+    "message": "Unde rămâne"
+  },
+  "helpPresetsWhere": {
+    "message": "Predefinițiile rămân pe acest computer și nu sunt trimise nicăieri. Cea salvată sau încărcată ultima dată este cea pe care o folosește Pornește la deschiderea browserului. O predefiniție cu adrese de pagină întreabă înainte de a salva prima adresă, la fel ca File."
+  },
+  "missingTitle": {
+    "message": "Unele fișiere nu mai sunt pe acest computer"
+  },
+  "missingIntro": {
+    "message": "Presetarea se va încărca oricum. Ecranul sare peste acestea până le adaugi din nou."
+  },
+  "missingProceed": {
+    "message": "Continuă"
+  },
+  "tabFileMissing": {
+    "message": "Lipsește. Este sărit până îl adaugi din nou."
+  },
+  "guideAdvPresetsMissing": {
+    "message": "Dacă o imagine sau un videoclip din acea presetare nu mai este pe acest computer, Încărcare listează numele fișierelor. Continuă încarcă presetarea. Rândul este marcat, iar ecranul sare peste fișierul respectiv până îl adaugi din nou. Butonul de imagine de pe rând, sau cel de lângă *Adaugă*, copiază un fișier pe care îl alegi în locul lui."
+  },
+  "guideLimitsHealTitle": {
+    "message": "Autocorectare"
+  },
+  "guideLimitsHealPages": {
+    "message": "O pagină care nu se încarcă este sărită, iar rândul este marcat. Ecranul o încearcă din nou și o arată când se încarcă."
+  },
+  "guideLimitsHealFiles": {
+    "message": "O imagine sau un videoclip este copiat când îl adaugi, iar ecranul folosește în continuare copia. Ștergerea originalului în timpul prezentării nu schimbă prezentarea. Dacă lipsește copia din cache, diapozitivul este sărit și rândul este marcat. Folosește butonul de imagine de pe rând, sau cel de lângă *Adaugă*, pentru a restaura o imagine sau un videoclip defect."
+  },
+  "guideLimitsUpgradeTitle": {
+    "message": "Când să schimbi unealta"
+  },
+  "guideLimitsUpgrade": {
+    "message": "Această extensie rulează o fereastră Chrome pe un singur calculator. Nu administrează un grup de ecrane dintr-un singur loc, nu ține un jurnal și nu trimite alerte. Se potrivește unui perete de panouri, unui hol sau unei săli de pauză și unui meniu simplu de imagini: paginile rămân conectate pe acea mașină, imaginile rămân pe acel calculator, iar programul și o presetare ajung pentru acel ecran. Ecranele care au nevoie de monitorizare de la distanță și de jurnalizare, sau de administrare centralizată, au nevoie de altă unealtă."
+  },
+  "replaceFile": {
+    "message": "Înlocuiește $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "editAddress": {
+    "message": "Dă dublu clic pentru a schimba această adresă."
+  },
+  "addressOnList": {
+    "message": "Adresa aceea este deja în listă."
+  },
+  "usingEvery": {
+    "message": "Se folosesc toate filele deschise. Nu se salvează nimic."
+  },
+  "accessTitle": {
+    "message": "Încă un pas"
+  },
+  "accessWhy": {
+    "message": "Pentru tranziții și pauză când miști mouse-ul, Chrome are nevoie de acordul tău. Dă clic pe Permite pe ecranul următor."
+  },
+  "accessPrivate": {
+    "message": "Nimic nu pleacă de pe computerul tău."
+  },
+  "accessContinue": {
+    "message": "Continuă"
+  },
+  "accessLater": {
+    "message": "Nu acum"
+  }
+}

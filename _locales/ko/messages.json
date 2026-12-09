@@ -1,0 +1,1234 @@
+{
+  "extName": {
+    "message": "Itsa Tab Switcher"
+  },
+  "extDesc": {
+    "message": "Chrome 창 하나의 탭을 타이머로 순환합니다. 전환 효과와 운영 시간을 지원합니다. NOC 월, 로비, 키오스크 화면용."
+  },
+  "optionsTitle": {
+    "message": "고급 옵션 - Itsa Tab Switcher"
+  },
+  "seconds": {
+    "message": "초"
+  },
+  "oneSecondMore": {
+    "message": "1초 늘리기"
+  },
+  "oneSecondLess": {
+    "message": "1초 줄이기"
+  },
+  "transition": {
+    "message": "전환"
+  },
+  "transitionLength": {
+    "message": "전환 길이"
+  },
+  "halfSecondMore": {
+    "message": "0.5초 늘리기"
+  },
+  "halfSecondLess": {
+    "message": "0.5초 줄이기"
+  },
+  "keepAwake": {
+    "message": "화면 켜 두기"
+  },
+  "fullscreenOnStart": {
+    "message": "시작할 때 전체 화면"
+  },
+  "hideCursor": {
+    "message": "커서 숨기기"
+  },
+  "whiteImageBg": {
+    "message": "이미지와 동영상 뒤를 흰 배경으로."
+  },
+  "whiteImageBgDefault": {
+    "message": "(기본값은 검은색)"
+  },
+  "imageBg": {
+    "message": "배경색"
+  },
+  "bgCustom": {
+    "message": "사용자 지정"
+  },
+  "bgCustomCode": {
+    "message": "색 코드"
+  },
+  "bgCustomInvalid": {
+    "message": "#3a7d8c 같은 색을 입력하세요."
+  },
+  "bg_black": {
+    "message": "검정"
+  },
+  "bg_charcoal": {
+    "message": "차콜"
+  },
+  "bg_dark_gray": {
+    "message": "진회색"
+  },
+  "bg_gray": {
+    "message": "회색"
+  },
+  "bg_light_gray": {
+    "message": "연회색"
+  },
+  "bg_white": {
+    "message": "흰색"
+  },
+  "bg_navy": {
+    "message": "남색"
+  },
+  "bg_dark_blue": {
+    "message": "진파랑"
+  },
+  "bg_teal": {
+    "message": "청록"
+  },
+  "bg_forest": {
+    "message": "숲녹색"
+  },
+  "bg_olive": {
+    "message": "올리브"
+  },
+  "bg_brown": {
+    "message": "갈색"
+  },
+  "bg_red": {
+    "message": "빨강"
+  },
+  "bg_maroon": {
+    "message": "마룬"
+  },
+  "bg_plum": {
+    "message": "자두"
+  },
+  "bg_sky": {
+    "message": "하늘색"
+  },
+  "bg_mint": {
+    "message": "민트"
+  },
+  "bg_sage": {
+    "message": "세이지"
+  },
+  "bg_sand": {
+    "message": "모래"
+  },
+  "bg_cream": {
+    "message": "크림"
+  },
+  "bg_peach": {
+    "message": "복숭아"
+  },
+  "bg_rose": {
+    "message": "장미"
+  },
+  "bg_lavender": {
+    "message": "라벤더"
+  },
+  "bg_steel": {
+    "message": "스틸 블루"
+  },
+  "requiresFullscreen": {
+    "message": "(전체 화면 필요)"
+  },
+  "start": {
+    "message": "시작"
+  },
+  "stop": {
+    "message": "중지"
+  },
+  "advancedOptions": {
+    "message": "고급 옵션"
+  },
+  "switching": {
+    "message": "순환"
+  },
+  "helpSwitching": {
+    "message": "도움말: 순환"
+  },
+  "secondsOnEach": {
+    "message": "각 탭의 초"
+  },
+  "defaultSeconds": {
+    "message": "기본 초"
+  },
+  "helpTransition": {
+    "message": "도움말: 전환"
+  },
+  "helpImageBg": {
+    "message": "도움말: 배경색"
+  },
+  "fx_none": {
+    "message": "없음"
+  },
+  "fx_random": {
+    "message": "무작위"
+  },
+  "fx_barn_doors": {
+    "message": "양문"
+  },
+  "fx_blinds": {
+    "message": "블라인드"
+  },
+  "fx_blur_fade": {
+    "message": "흐림 후 페이드"
+  },
+  "fx_clock": {
+    "message": "시계"
+  },
+  "fx_cube": {
+    "message": "큐브"
+  },
+  "fx_diamonds": {
+    "message": "마름모"
+  },
+  "fx_dissolve": {
+    "message": "디졸브"
+  },
+  "fx_door": {
+    "message": "문"
+  },
+  "fx_fade_black": {
+    "message": "검정 페이드"
+  },
+  "fx_fade_white": {
+    "message": "흰색 페이드"
+  },
+  "fx_fall": {
+    "message": "낙하"
+  },
+  "fx_flip": {
+    "message": "뒤집기"
+  },
+  "fx_iris": {
+    "message": "아이리스"
+  },
+  "fx_pinch_whirl": {
+    "message": "오므리며 회전"
+  },
+  "fx_push_left": {
+    "message": "왼쪽으로 밀기"
+  },
+  "fx_push_right": {
+    "message": "오른쪽으로 밀기"
+  },
+  "fx_push_up": {
+    "message": "위로 밀기"
+  },
+  "fx_shutters": {
+    "message": "셔터"
+  },
+  "fx_slide_left": {
+    "message": "왼쪽에서 슬라이드"
+  },
+  "fx_slide_right": {
+    "message": "오른쪽에서 슬라이드"
+  },
+  "fx_slide_up": {
+    "message": "아래에서 슬라이드"
+  },
+  "fx_slow_zoom": {
+    "message": "느린 확대"
+  },
+  "fx_split": {
+    "message": "분할"
+  },
+  "fx_squares": {
+    "message": "사각형"
+  },
+  "fx_swipe_down": {
+    "message": "아래로 닦기"
+  },
+  "fx_swipe_left": {
+    "message": "왼쪽으로 닦기"
+  },
+  "fx_swipe_right": {
+    "message": "오른쪽으로 닦기"
+  },
+  "fx_swipe_up": {
+    "message": "위로 닦기"
+  },
+  "fx_zoom_in": {
+    "message": "확대"
+  },
+  "fx_zoom_out": {
+    "message": "축소"
+  },
+  "reloadLeave": {
+    "message": "떠난 탭을 새로고침"
+  },
+  "reloadHintOn": {
+    "message": "(페이지를 최신으로 유지)"
+  },
+  "reloadHintOff": {
+    "message": "(전환을 쓰면 기본적으로 켜짐)"
+  },
+  "resistMouse": {
+    "message": "우연한 마우스 움직임 무시"
+  },
+  "helpResist": {
+    "message": "도움말: 우연한 마우스 움직임 무시"
+  },
+  "randomHeading": {
+    "message": "무작위가 고르는 효과"
+  },
+  "randomAtLeast": {
+    "message": "(하나 이상)"
+  },
+  "helpRandom": {
+    "message": "도움말: 무작위가 고르는 효과"
+  },
+  "poolAll": {
+    "message": "모두"
+  },
+  "poolNone": {
+    "message": "없음"
+  },
+  "display": {
+    "message": "화면"
+  },
+  "helpDisplay": {
+    "message": "도움말: 화면"
+  },
+  "startOnStartup": {
+    "message": "브라우저가 열릴 때 시작"
+  },
+  "muteWindow": {
+    "message": "창 음소거"
+  },
+  "tabs": {
+    "message": "탭"
+  },
+  "helpTabs": {
+    "message": "도움말: 탭"
+  },
+  "tabHintOpen": {
+    "message": "지금 열린 웹 페이지입니다. 점을 끌거나 번호를 두 번 클릭하여 순서를 바꿉니다. 비운 시간은 위의 초를 씁니다. 이 목록을 바꾸면 저장되고, 순환은 이 페이지만 사용합니다. 주소를 두 번 클릭하면 바꿀 수 있습니다."
+  },
+  "tabHintSaved": {
+    "message": "순환은 이 페이지만 이 순서로 사용합니다. 점을 끌거나 번호를 두 번 클릭하여 순서를 바꿉니다. 탭을 닫으면 그 페이지가 빠집니다. 비운 시간은 위의 초를 씁니다. 주소를 두 번 클릭하면 바꿀 수 있습니다."
+  },
+  "tabPageOf": {
+    "message": "$PAGE$ / $COUNT$",
+    "placeholders": {
+      "page": {
+        "content": "$1"
+      },
+      "count": {
+        "content": "$2"
+      }
+    }
+  },
+  "tabPagePrev": {
+    "message": "이전"
+  },
+  "tabPageNext": {
+    "message": "다음"
+  },
+  "consentTitle": {
+    "message": "이 페이지 주소를 이 컴퓨터에 저장할까요?"
+  },
+  "consentBody": {
+    "message": "Chrome이 다시 시작되거나 업데이트된 뒤에도 이 페이지를 열려면 Itsa Tab Switcher가 이 목록의 주소를 저장합니다."
+  },
+  "consentNoQuery": {
+    "message": "물음표 뒤는 빼고"
+  },
+  "consentStays": {
+    "message": "이 컴퓨터에 남고 어디에도 보내지 않음"
+  },
+  "consentClear": {
+    "message": "열린 탭을 모두 사용하면 화면의 목록이 지워집니다. 프리셋의 삭제는 저장된 구성 하나를 지웁니다. 확장 프로그램을 제거하면 둘 다 지워집니다"
+  },
+  "consentFile": {
+    "message": "파일로 저장하면 사본을 다운로드합니다. 확장 프로그램은 그 파일을 보내지 않으며, 확장 프로그램을 제거해도 파일은 지워지지 않습니다"
+  },
+  "allow": {
+    "message": "허용"
+  },
+  "cancel": {
+    "message": "취소"
+  },
+  "pageAddress": {
+    "message": "페이지 주소"
+  },
+  "add": {
+    "message": "추가"
+  },
+  "addImage": {
+    "message": "이미지 추가"
+  },
+  "useEveryTab": {
+    "message": "열린 탭을 모두 사용"
+  },
+  "hoursTitle": {
+    "message": "운영 시간"
+  },
+  "helpHours": {
+    "message": "도움말: 운영 시간"
+  },
+  "hoursOnly": {
+    "message": "정한 시간에만 실행"
+  },
+  "hoursHint": {
+    "message": "끝나는 시각은 시작보다 뒤여야 합니다. 둘 다 00:00이면 하루 종일입니다. 자정을 넘기려면 하루를 00:00에 끝내고 다음 날을 00:00에 시작합니다."
+  },
+  "hoursOrder": {
+    "message": "끝나는 시각은 시작보다 뒤여야 합니다. 하루 종일로 하려면 둘 다 00:00으로 두세요. 자정을 넘기려면 이 날을 00:00에 끝내고 다음 날을 00:00에 시작합니다."
+  },
+  "endLater": {
+    "message": "끝은 시작보다 뒤여야 합니다. 하루 종일로 하려면 둘 다 00:00으로 두세요."
+  },
+  "allDay": {
+    "message": "하루 종일"
+  },
+  "untilMidnight": {
+    "message": "자정까지"
+  },
+  "hoursTo": {
+    "message": "~"
+  },
+  "dayFrom": {
+    "message": "$NAME$ 시작",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "dayTo": {
+    "message": "$NAME$ 끝",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "minutesLater": {
+    "message": "$LABEL$: 15분 뒤",
+    "placeholders": {
+      "label": {
+        "content": "$1"
+      }
+    }
+  },
+  "minutesEarlier": {
+    "message": "$LABEL$: 15분 앞",
+    "placeholders": {
+      "label": {
+        "content": "$1"
+      }
+    }
+  },
+  "presets": {
+    "message": "프리셋"
+  },
+  "helpPresets": {
+    "message": "도움말: 프리셋"
+  },
+  "presetsHint": {
+    "message": "이 페이지의 모든 설정을 이름으로 저장했다가 나중에 불러옵니다. 프리셋은 이 컴퓨터에 남습니다. 파일로 저장하면 고른 프리셋이나 입력한 이름의 YAML 파일을 다운로드합니다. 파일에서 불러오면 적용하고 목록에 넣습니다."
+  },
+  "presetNamePh": {
+    "message": "프리셋 이름"
+  },
+  "presetName": {
+    "message": "프리셋 이름"
+  },
+  "savePreset": {
+    "message": "프리셋 저장"
+  },
+  "savedPresets": {
+    "message": "저장된 프리셋"
+  },
+  "load": {
+    "message": "불러오기"
+  },
+  "delete": {
+    "message": "삭제"
+  },
+  "saveToFile": {
+    "message": "파일로 저장"
+  },
+  "loadFromFile": {
+    "message": "파일에서 불러오기"
+  },
+  "about": {
+    "message": "정보"
+  },
+  "aboutBody": {
+    "message": "전환은 대시보드와 안내판처럼 가만히 있는 페이지를 위한 것입니다. 움직이거나 새로고침 뒤 모습이 달라지는 페이지는 깜박일 수 있습니다. 전환을 고르면 떠난 탭은 새로고침됩니다. 마우스를 움직이거나 키를 누르면 순환이 3초 멈춥니다."
+  },
+  "guideTitle": {
+    "message": "Itsa Tab Switcher 사용법"
+  },
+  "guideTocTitle": {
+    "message": "차례"
+  },
+  "guideQuickTitle": {
+    "message": "빠른 시작"
+  },
+  "guideStartingTitle": {
+    "message": "시작할 때"
+  },
+  "guideLead": {
+    "message": "Itsa Tab Switcher는 Chrome 창 하나의 페이지를 차례로 보여 줍니다. 대시보드 벽, 로비나 휴게실, 또는 그림만 있는 간단한 메뉴에 씁니다."
+  },
+  "guideStartTitle": {
+    "message": "켜기"
+  },
+  "guideStep1": {
+    "message": "이 화면이 보여줄 페이지를 열고, 각각 로그인합니다."
+  },
+  "guideStep2": {
+    "message": "Itsa Tab Switcher 아이콘을 클릭합니다."
+  },
+  "guideStep3": {
+    "message": "*초*를 설정합니다. 10이 좋은 시작입니다."
+  },
+  "guideStep4": {
+    "message": "*화면 켜 두기*를 켜서 화면이 잠들지 않게 합니다."
+  },
+  "guideStep5": {
+    "message": "벽이나 로비라면 *시작할 때 전체 화면*과 *커서 숨기기*도 켭니다."
+  },
+  "guideStep6": {
+    "message": "*시작*을 클릭합니다. 아이콘에 초록색 ON이 나옵니다. 끝나면 아이콘을 다시 클릭하고 *중지*를 클릭합니다. 처음 *시작*을 클릭하면 Chrome이 다음에 요청할 액세스를 짧게 설명합니다. *계속*을 선택한 뒤 Chrome에서 *허용*을 선택합니다."
+  },
+  "guideAccess": {
+    "message": "이 액세스가 없으면 Itsa Tab Switcher는 탭을 전환할 수 없습니다. *나중에*를 선택하거나 Chrome에서 거부하면 아무것도 시작되지 않으며, 다음에 *시작*을 누르면 다시 요청합니다. 확장 프로그램은 이 액세스를 순환 중인 창의 페이지에서만 사용하며, 이 컴퓨터 밖으로 아무것도 보내지 않습니다."
+  },
+  "guidePause": {
+    "message": "마우스를 움직이거나 키를 누르면 화면이 3초 멈춥니다. 그 사이에 컴퓨터를 쓸 수 있습니다. 컴퓨터를 계속 쓰는 동안에는 멈춘 상태로 있습니다. 다 쓰고 마우스와 키보드를 건드리지 않으면 나와 있던 페이지에서 이어집니다."
+  },
+  "guideControls": {
+    "message": "화면이 일시 정지된 동안 오른쪽 아래에 이전, 다음, 일시 정지, 재생이 나옵니다. 일시 정지는 재생할 때까지 이 페이지를 유지합니다. 이전과 다음은 애니메이션 없이 한 페이지 이동하고 일시 정지 상태를 유지합니다."
+  },
+  "guideTransition": {
+    "message": "*전환*은 페이지 사이의 움직임입니다. 전환은 정적인 페이지, 대시보드, 이미지, 동영상에 가장 잘 맞습니다. 내용이 계속 바뀌는 페이지가 있다면 바로 바뀌게 *없음*으로 둡니다."
+  },
+  "guidePagesTitle": {
+    "message": "페이지 고르기"
+  },
+  "guidePagesBody": {
+    "message": "목록을 바꾸기 전에는 창의 처음 60개 탭이 차례를 갖습니다. 정한 목록만 보여 줄 때는 *시작* 아래 링크로 *고급 옵션*을 엽니다."
+  },
+  "guidePagesEdit": {
+    "message": "페이지를 더하거나 빼거나, 행을 끌거나 그 번호를 두 번 클릭하여 새 위치를 입력합니다. 시간을 비우면 *초*를 씁니다. 숫자를 넣으면 그 페이지만 다른 시간 동안 나옵니다. 주소를 두 번 클릭하면 바꿀 수 있습니다."
+  },
+  "guidePagesAllow": {
+    "message": "페이지 주소를 처음 저장할 때 *허용*을 고릅니다. 목록은 이 컴퓨터에 남습니다."
+  },
+  "guidePictures": {
+    "message": "*추가* 옆의 그림 단추는 그림을 하나 이상 더합니다(JPEG, PNG, GIF, WebP) 또는 동영상(MP4, MOV, WebM). 파일은 각각 한 행입니다. 큰 그림은 화면에 맞을 때까지 줄어듭니다. 작은 그림은 자기 크기 그대로입니다. 동영상은 처음부터 재생되고 반복되지 않습니다."
+  },
+  "guideReload": {
+    "message": "최신으로 둘 대시보드에는 *떠난 탭을 새로고침*를 켭니다."
+  },
+  "guideLeaveTitle": {
+    "message": "켜 두기"
+  },
+  "guideStartup": {
+    "message": "*고급 옵션*의 *브라우저가 열릴 때 시작*은 Chrome이 열리면 화면을 다시 시작합니다. 화면이 원하는 상태가 되면 프리셋을 저장합니다. 시작할 때 그것을 씁니다."
+  },
+  "guideHours": {
+    "message": "*정한 시간에만 실행*은 그 시간 밖에 화면을 검게 하고, 시간이 시작되면 되돌립니다."
+  },
+  "guideSound": {
+    "message": "페이지에 소리가 있으면 *창 음소거*를 켭니다. 행의 스피커는 그 페이지만 음소거합니다. 사진에는 스피커가 없습니다. 소리가 없기 때문입니다. 동영상에는 남습니다."
+  },
+  "guideResist": {
+    "message": "사람이 화면에 닿을 수 있으면 *우연한 마우스 움직임 무시*를 켭니다. 부딪혀도 멈추지 않습니다."
+  },
+  "guideFailed": {
+    "message": "네트워크가 끊기는 등의 이유로 페이지를 불러오지 못하면 화면은 그 페이지를 건너뛰고 다음 페이지를 보여 줍니다. 때때로 그 페이지를 다시 시도하고, 불러오면 바로 순서에 되돌립니다. 건너뛰는 페이지는 *고급 옵션* 아래 목록에 표시됩니다."
+  },
+  "guideStartingPass": {
+    "message": "*없음*이 아닌 *전환*으로 *시작*을 클릭하면, 화면이 각 페이지를 한 번씩 보여 주고 시작한 페이지로 돌아옵니다. 그동안 페이지 모서리에 “작업 중...”이 나옵니다. 그다음 페이지가 차례를 시작합니다. *없음*이면 바로 차례가 시작됩니다."
+  },
+  "guideStartingStill": {
+    "message": "*전환*은 대시보드와 메뉴처럼 가만히 있는 페이지를 위한 것입니다. 움직이거나 새로고침 뒤 모습이 달라지는 페이지는 깜박일 수 있습니다. *없음*이 아닌 전환은 페이지를 떠난 뒤 새로고침합니다. *없음*은 페이지를 그대로 둡니다. *떠난 탭을 새로고침*가 켜져 있으면 그렇지 않습니다."
+  },
+  "guideAdvOwn": {
+    "message": "*고급 옵션* 페이지는 차례에 들지 않으므로, 열어 둔 채 필요할 때 설정을 바꿀 수 있습니다."
+  },
+  "guideAdvSwitch": {
+    "message": "*순환*은 각 페이지가 얼마나 머물고, 다음 페이지로 바뀌는 모습입니다."
+  },
+  "guideAdvSeconds": {
+    "message": "*각 탭의 초*는 모든 페이지의 시간입니다. *탭*의 행에서 한 페이지에만 자기 시간을 줄 수 있습니다."
+  },
+  "guideAdvTransition": {
+    "message": "*전환*은 페이지 사이의 움직임입니다. *없음*은 바로 바뀝니다. *무작위*는 *무작위가 고르는 효과*에서 체크한 효과를 씁니다. 하나 이상 체크합니다. *전환* 옆 ?로 미리 보기를 재생할 수 있습니다."
+  },
+  "guideAdvLength": {
+    "message": "*전환 길이*는 그 움직임이 걸리는 시간입니다. *없음*이 선택된 동안 칸은 회색입니다."
+  },
+  "guideAdvReload": {
+    "message": "*떠난 탭을 새로고침*은 화면이 다음으로 간 뒤 페이지를 새로고침해서 대시보드를 최신으로 둡니다. 전환을 고르면 페이지는 이미 이렇게 새로고침됩니다."
+  },
+  "guideAdvResist": {
+    "message": "*우연한 마우스 움직임 무시*는 사람이 닿을 수 있는 화면을 위한 것입니다. 부딪혀도 화면은 멈추지 않습니다. 키를 누르면 여전히 멈춥니다."
+  },
+  "guideAdvDisplay": {
+    "message": "*화면*은 화면이 돌아가는 동안 하는 일입니다. 같은 칸이 아이콘 메뉴에도 있습니다. *브라우저가 열릴 때 시작*과 *창 음소거*만 여기에만 있습니다."
+  },
+  "guideAdvAwake": {
+    "message": "*화면 켜 두기*는 화면이 잠들지 않게 합니다."
+  },
+  "guideAdvFull": {
+    "message": "*시작할 때 전체 화면*은 *시작*을 누를 때, 그리고 화면이 Chrome과 함께 시작할 때 화면을 가득 채웁니다. 화면이 일시 중지된 동안 전체 화면을 나가면 *재생*이 다시 전체 화면으로 되돌립니다."
+  },
+  "guideAdvStartup": {
+    "message": "*브라우저가 열릴 때 시작*은 Chrome이 열리면 화면을 시작합니다. 마지막으로 저장하거나 불러온 프리셋을 씁니다. 무언가를 바꾼 뒤에는 프리셋을 다시 저장합니다."
+  },
+  "guideAdvCursor": {
+    "message": "*커서 숨기기*는 누군가 마우스를 움직이거나 키를 누를 때까지 포인터를 숨깁니다. 전체 화면에서만 됩니다."
+  },
+  "guideAdvWhite": {
+    "message": "*배경색*은 이미지나 동영상 뒤의 색이며, Flip과 Cube 전환의 빈틈도 같은 색입니다. 버튼은 현재 색을 보여 줍니다. 누르면 색을 바꿀 수 있습니다. 원하는 색을 입력할 수도 있습니다. 예: #3a7d8c. 기본값은 검정입니다."
+  },
+  "guideAdvMute": {
+    "message": "*창 음소거*는 화면이 돌아가는 동안 모든 페이지를 음소거합니다. *중지*가 소리를 되돌립니다. 직접 음소거한 페이지는 조용한 채로 있습니다."
+  },
+  "guideAdvTabs": {
+    "message": "*탭*은 화면이 보여 주는 페이지 목록입니다."
+  },
+  "guideAdvTabsList": {
+    "message": "목록을 바꾸기 전에는 열린 처음 60개 탭이 차례를 갖습니다. 페이지를 더하거나 빼거나 행을 끌거나 그 번호를 두 번 클릭하여 새 위치를 입력하면 목록이 저장됩니다. 처음에는 *허용*을 고릅니다. 목록은 이 컴퓨터에 남습니다. 저장된 주소는 물음표 뒤를 빼 둡니다. 주소를 두 번 클릭하면 바꿀 수 있습니다."
+  },
+  "guideAdvTabsTime": {
+    "message": "행의 시간을 비우면 위의 초를 씁니다. 숫자를 넣으면 그 페이지만 다른 시간 동안 나옵니다."
+  },
+  "guideAdvTabsImage": {
+    "message": "*추가* 옆의 그림 단추는 그림을 하나 이상 더합니다(JPEG, PNG, GIF, WebP) 또는 동영상(MP4, MOV, WebM). 파일은 각각 한 행입니다. 큰 그림은 맞을 때까지 줄어듭니다. 작은 그림은 자기 크기 그대로입니다. 동영상은 처음부터 재생되고 반복되지 않습니다. 그 줄의 사진 버튼이나 *추가* 옆의 사진 버튼으로, 고른 파일을 그 자리에 복사합니다. 사진이나 동영상 줄의 사진 버튼은 그 파일이 정상이어도 바꿉니다."
+  },
+  "guideAdvTabsSound": {
+    "message": "행의 스피커는 그 페이지를 음소거합니다. *창 음소거*는 모든 행을 음소거된 것으로 보여 줍니다. 한 행의 소리를 다시 켜면 *창 음소거*가 꺼지고 다른 행은 음소거된 채로 있습니다. 사진에는 소리 조절이 없습니다. 소리가 없기 때문입니다."
+  },
+  "guideAdvTabsReset": {
+    "message": "*열린 탭을 모두 사용*은 목록을 지우고 열려 있는 것으로 돌아갑니다. 프리셋은 지우지 않습니다."
+  },
+  "guideAdvHours": {
+    "message": "화면이 하루의 일부만 돌아야 하면 *운영 시간*을 씁니다."
+  },
+  "guideAdvHoursOn": {
+    "message": "*정한 시간에만 실행*를 체크합니다. 날마다 자기 스위치와 시작과 끝이 있습니다. 그 시간 밖에는 시간이 시작될 때까지 화면이 검습니다. 화면은 켜진 채로 있어, 시간이 시작되면 바로 나옵니다. 시간이 시작되면 모든 탭을 다시 불러오고 전환이 재개됩니다."
+  },
+  "guideAdvHoursWork": {
+    "message": "마우스를 움직이거나 키를 누르면 페이지가 돌아와 컴퓨터를 쓸 수 있습니다. 아무것도 건드리지 않고 1분이 지나면 화면이 다시 검어집니다. 「*우연한 마우스 움직임 무시*」를 켜면 한 번 건드린 것으로는 부족합니다."
+  },
+  "guideAdvHoursMidnight": {
+    "message": "끝나는 시각은 시작보다 뒤여야 합니다. 둘 다 00:00이면 하루 종일입니다. 자정을 넘기려면 하루를 00:00에 끝내고 다음 날을 00:00에 시작합니다."
+  },
+  "guideAdvPresets": {
+    "message": "프리셋은 이 페이지를 이름으로 저장한 것입니다. 시간, 전환, 화면 칸, 운영 시간, 페이지 목록이 들어갑니다. 각 줄의 음소거도 함께 저장됩니다."
+  },
+  "guideAdvPresetsUse": {
+    "message": "이름을 입력하고 *프리셋 저장*을 고릅니다. *불러오기*는 그 설정을 되돌립니다. *삭제*는 그것을 없애고 화면에 있는 것은 그대로 둡니다."
+  },
+  "guideAdvPresetsStartup": {
+    "message": "마지막으로 저장하거나 불러온 프리셋이 *브라우저가 열릴 때 시작*이 쓰는 것입니다."
+  },
+  "guideAdvPresetsNone": {
+    "message": "시작할 때 쓰는 프리셋을 지우려면 *없음*을 고른 다음 *불러오기*를 고릅니다."
+  },
+  "guideAdvPresetsFile": {
+    "message": "*파일로 저장*은 다른 컴퓨터로 가져갈 복사본을 받습니다. *파일에서 불러오기*는 그 복사본을 되돌립니다. 그림과 동영상은 거기서 다시 고릅니다. 로그인은 함께 가지 않습니다."
+  },
+  "guideLimitsTitle": {
+    "message": "제한"
+  },
+  "guideLimitsImagesTitle": {
+    "message": "이미지"
+  },
+  "guideLimitsTabs": {
+    "message": "목록은 최대 60개의 탭 또는 페이지입니다. 이미지와 동영상도 그 60에 포함됩니다. 추가하면 60을 넘을 경우, 그 추가는 아무것도 목록에 들어가지 않습니다. 저장된 목록이 없으면 화면은 창의 앞 60개 탭을 사용합니다. 행의 시간은 1초에서 3600초, 곧 한 시간까지입니다. 모든 페이지의 시간도 같은 범위입니다."
+  },
+  "guideLimitsImages": {
+    "message": "이미지는 JPEG, PNG, GIF 또는 WebP 파일이며 30 MB까지입니다. 더 크거나, 비어 있거나, 다른 형식인 파일은 추가되지 않습니다. 이름이 같은 파일 둘은 한 행입니다."
+  },
+  "guideLimitsVideo": {
+    "message": "동영상은 MP4, MOV 또는 WebM 파일입니다. 1분 이하, 400 MB 이하이고 4K보다 크면 안 됩니다. MKV와 AVI는 받지 않습니다. Chrome이 재생할 수 없기 때문입니다."
+  },
+  "guideLimitsVideoTime": {
+    "message": "동영상 행의 초는 클립 길이를 다음 정수 초로 올린 값에서 시작하며 60을 넘지 않습니다. 그 숫자는 낮출 수 있습니다. 클립 길이보다 높일 수는 없습니다."
+  },
+  "guideLimitsTransitionsTitle": {
+    "message": "전환"
+  },
+  "guideLimitsTransitions": {
+    "message": "전환은 대시보드, 이미지, 동영상, 그리고 가만히 있는 웹 페이지에 가장 잘 맞습니다. 내용이 계속 바뀌는 무거운 웹 페이지는 깜박일 수 있습니다. 그런 종류의 페이지에는 *없음*을 선택하세요."
+  },
+  "guideBackToTop": {
+    "message": "맨 위로"
+  },
+  "preview": {
+    "message": "미리보기"
+  },
+  "transitionPreview": {
+    "message": "전환 미리보기"
+  },
+  "previewFrame": {
+    "message": "전환 미리보기"
+  },
+  "previewSelect": {
+    "message": "미리볼 전환"
+  },
+  "play": {
+    "message": "재생"
+  },
+  "previewLength": {
+    "message": "순환에서 정한 전환 길이로 재생합니다."
+  },
+  "close": {
+    "message": "닫기"
+  },
+  "page1": {
+    "message": "페이지 1"
+  },
+  "page2": {
+    "message": "페이지 2"
+  },
+  "image": {
+    "message": "이미지"
+  },
+  "video": {
+    "message": "동영상"
+  },
+  "secondsOnTitle": {
+    "message": "$TITLE$의 초",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "zoomEach": {
+    "message": "페이지마다 확대/축소 설정"
+  },
+  "secUnit": {
+    "message": "초"
+  },
+  "remove": {
+    "message": "빼기"
+  },
+  "removeName": {
+    "message": "$NAME$ 빼기",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "muteName": {
+    "message": "$NAME$ 음소거",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "unmuteName": {
+    "message": "$NAME$ 소리 되돌리기",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "orderPlace": {
+    "message": "$TITLE$의 위치. 두 번 클릭하여 새 위치를 입력합니다.",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "moveTitle": {
+    "message": "$TITLE$ 이동. 끌거나 위아래 화살표 키를 사용하세요.",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "noPresets": {
+    "message": "아직 프리셋이 없습니다"
+  },
+  "namePreset": {
+    "message": "프리셋 이름을 입력하세요."
+  },
+  "updatedName": {
+    "message": "$NAME$을(를) 업데이트했습니다.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "savedName": {
+    "message": "$NAME$을(를) 저장했습니다.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "loadedName": {
+    "message": "$NAME$을(를) 불러왔습니다.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "loadedNone": {
+    "message": "시작할 때 이 컴퓨터에 이미 있는 설정을 사용합니다."
+  },
+  "savedFile": {
+    "message": "$NAME$을(를) 저장했습니다.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "nameBeforeFile": {
+    "message": "파일을 저장하기 전에 프리셋 이름을 입력하거나 하나를 고르세요."
+  },
+  "fileTooLarge": {
+    "message": "그 파일은 너무 큽니다."
+  },
+  "fileNotConfig": {
+    "message": "그 파일은 구성이 아닙니다."
+  },
+  "imported": {
+    "message": "가져옴"
+  },
+  "loadedReplaced": {
+    "message": "$NAME$을(를) 불러왔습니다. 그 이름의 프리셋을 바꿨습니다.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "loadedListed": {
+    "message": "$NAME$을(를) 불러왔습니다. 프리셋 목록에 있습니다.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "deletedName": {
+    "message": "$NAME$을(를) 삭제했습니다.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "tabsListFailed": {
+    "message": "Chrome이 이 창의 탭을 나열하지 못했습니다."
+  },
+  "tabFailed": {
+    "message": "페이지가 깨졌습니다. 다음 차례에 다시 시도합니다."
+  },
+  "noPagesOpen": {
+    "message": "이 창에 열린 웹 페이지가 없습니다."
+  },
+  "noPagesListed": {
+    "message": "목록에 페이지가 없습니다. 아래에서 추가하세요."
+  },
+  "pickerFailed": {
+    "message": "Chrome이 파일 선택 창을 열지 못했습니다."
+  },
+  "fileUnreadable": {
+    "message": "$NAME$을(를) 읽을 수 없습니다.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "thatFile": {
+    "message": "그 파일"
+  },
+  "imageRejected": {
+    "message": "$NAME$: $PROBLEM$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "problem": {
+        "content": "$2"
+      }
+    }
+  },
+  "imageType": {
+    "message": "JPEG, PNG, GIF 또는 WebP 이미지를 사용하세요."
+  },
+  "skippedOne": {
+    "message": "1개를 더 건너뛰었습니다."
+  },
+  "skippedMany": {
+    "message": "$COUNT$개를 더 건너뛰었습니다.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "imagesFailed": {
+    "message": "Chrome이 그 이미지를 열지 못했습니다."
+  },
+  "copyFailed": {
+    "message": "Chrome이 사본을 보관하지 못했습니다."
+  },
+  "listAddDenied": {
+    "message": "$COUNT$페이지를 넘으므로 추가하지 않았습니다.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "listShows": {
+    "message": "목록은 처음 $COUNT$페이지만 보여 줍니다.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "enterAddress": {
+    "message": "example.com 같은 웹 주소를 입력하세요."
+  },
+  "chooseImage": {
+    "message": "이미지 파일을 고르세요."
+  },
+  "fileEmpty": {
+    "message": "그 파일은 비어 있습니다."
+  },
+  "imageTooBig": {
+    "message": "그 이미지는 30 MB를 넘습니다."
+  },
+  "addMedia": {
+    "message": "이미지 또는 동영상 추가"
+  },
+  "mediaType": {
+    "message": "JPEG, PNG, GIF 또는 WebP 이미지나 MP4, MOV 또는 WebM 동영상을 사용하세요."
+  },
+  "videoTooBig": {
+    "message": "그 동영상은 400 MB를 넘습니다."
+  },
+  "videoTooLong": {
+    "message": "그 동영상은 1분보다 깁니다."
+  },
+  "videoTooLarge": {
+    "message": "그 동영상은 4K보다 큽니다."
+  },
+  "videoCantPlay": {
+    "message": "Chrome에서 그 동영상을 재생할 수 없습니다. MP4로 저장한 뒤 다시 시도하세요."
+  },
+  "slideMissing": {
+    "message": "이 슬라이드에 이미지가 없습니다."
+  },
+  "slideAgain": {
+    "message": "고급 옵션에서 이 파일을 다시 추가하세요."
+  },
+  "paused": {
+    "message": "일시중지"
+  },
+  "controlPrev": {
+    "message": "이전 페이지"
+  },
+  "controlNext": {
+    "message": "다음 페이지"
+  },
+  "controlHold": {
+    "message": "일시 정지"
+  },
+  "controlPlay": {
+    "message": "재생"
+  },
+  "working": {
+    "message": "작업 중..."
+  },
+  "helpSwitchingIntro": {
+    "message": "각 탭이 화면에 머무는 시간과 탭이 바뀔 때의 모습입니다."
+  },
+  "helpSwitchingSeconds": {
+    "message": "1에서 3600입니다. 마우스를 움직이거나 키를 누르면 순환이 3초 멈춥니다. 그다음 현재 탭에서 전체 시간이 다시 시작됩니다."
+  },
+  "helpSwitchingTransition": {
+    "message": "없음은 바로 바뀝니다. 다른 선택은 움직임이 있습니다. 전환은 대시보드, 이미지, 동영상, 그리고 가만히 있는 웹 페이지에 가장 잘 맞습니다. 내용이 계속 바뀌는 무거운 웹 페이지는 깜박일 수 있습니다. 그런 페이지에는 없음을 선택하세요. 새 탭 페이지처럼 Chrome 자체 페이지에서는 항상 바로 바뀝니다."
+  },
+  "helpSwitchingLength": {
+    "message": "1초에서 10초까지 0.5초 단위입니다. 없음을 고르면 회색입니다."
+  },
+  "helpSwitchingReload": {
+    "message": "방금 떠난 탭을 뒤에서 새로고침해서, 다시 올 때 최신 상태가 되게 합니다. 전환을 쓰면 항상 이렇게 합니다. 숨은 탭이 전환의 마지막 장면을 잠깐 보여줄 수 있기 때문입니다."
+  },
+  "helpTransitionIntro": {
+    "message": "한 탭에서 다음 탭으로 바뀌는 모습입니다."
+  },
+  "helpTransitionNone": {
+    "message": "움직임 없이 바로 바뀝니다. 아래 미리보기는 고른 효과에서 시작합니다. 없음이나 무작위를 고르면 양문에서 시작합니다."
+  },
+  "helpPopupNone": {
+    "message": "움직임 없이 바로 바뀝니다."
+  },
+  "helpResistIntro": {
+    "message": "로비나 카운터처럼 사람이 손이 닿는 화면을 위한 것입니다."
+  },
+  "helpResistWhatTitle": {
+    "message": "하는 일"
+  },
+  "helpResistWhat": {
+    "message": "보통은 마우스가 조금만 움직여도 순환이 3초 멈춥니다. 이것을 켜면 2초 안에 여러 번 움직여야 하므로, 부딪히거나 손이 스쳐도 아무 일도 없습니다."
+  },
+  "helpResistChangeTitle": {
+    "message": "무언가를 바꿀 때"
+  },
+  "helpResistChange": {
+    "message": "잠시 마우스를 고르게 움직이세요. 순환이 멈추고, 계속 움직이는 동안 멈춰 있습니다. 그다음 페이지를 평소처럼 사용하세요."
+  },
+  "helpResistCursorTitle": {
+    "message": "숨은 커서"
+  },
+  "helpResistCursor": {
+    "message": "커서 숨기기가 켜져 있으면 한 번 부딪혀도 포인터는 숨은 채로 있습니다. 일시중지가 시작되면 돌아옵니다."
+  },
+  "helpRandomIntro": {
+    "message": "무작위가 고를 수 있는 효과입니다. 이 목록은 무작위를 선택했을 때만 보입니다."
+  },
+  "helpRandomHowTitle": {
+    "message": "고르는 방식"
+  },
+  "helpRandomHow": {
+    "message": "선택한 효과는 모두 한 번씩 나오기 전에 최대 두 번까지 나올 수 있습니다. 그다음 새 차례가 시작됩니다. 다른 선택이 있으면 같은 효과가 연속으로 나오지 않습니다."
+  },
+  "helpRandomOneTitle": {
+    "message": "하나 이상"
+  },
+  "helpRandomOne": {
+    "message": "무작위에는 효과가 하나 필요합니다. 마지막 칸은 끌 수 없습니다. 없음은 양문만 선택된 상태로 둡니다. 이미 하나만 선택되어 있으면 그대로 둡니다."
+  },
+  "helpDisplayIntro": {
+    "message": "순환 중 화면이 어떻게 동작하는지입니다."
+  },
+  "helpDisplayAwake": {
+    "message": "순환이 켜져 있는 동안 화면이 잠들지 않게 합니다."
+  },
+  "helpDisplayFull": {
+    "message": "시작을 누르거나, 브라우저가 열릴 때 시작이 실행될 때 창을 전체 화면으로 만듭니다. 화면이 일시 중지된 동안 전체 화면을 나가면 재생이 다시 전체 화면으로 되돌립니다."
+  },
+  "helpDisplayStartup": {
+    "message": "Chrome이 열리면 초점이 있는 창에서 순환이 시작됩니다. 마지막으로 저장하거나 불러온 프리셋을 먼저 적용합니다. 프리셋이 없으면 이 컴퓨터에 이미 있는 설정으로 시작합니다. 업데이트 때문에 다시 시작하는 로비와 NOC 화면에 유용합니다."
+  },
+  "helpDisplayCursor": {
+    "message": "순환 중 마우스를 움직이거나 키를 누를 때까지 페이지의 포인터를 숨깁니다. 전체 화면 창에서만 동작합니다."
+  },
+  "helpDisplayWhite": {
+    "message": "이미지나 동영상 뒤의 색이며, Flip과 Cube 전환의 빈틈도 같은 색입니다. 원하는 색을 입력할 수도 있습니다. 예: #3a7d8c. 기본값은 검정입니다. 창과 전체 화면이 같은 색을 씁니다."
+  },
+  "helpPopupImageBg": {
+    "message": "이미지나 동영상 뒤의 색이며, Flip과 Cube 전환의 빈틈도 같은 색입니다."
+  },
+  "helpDisplayMute": {
+    "message": "순환이 켜져 있는 동안 그 창의 모든 탭을 음소거합니다. 나중에 연 탭도 포함합니다. 중지는 이 설정이 음소거한 탭의 소리를 되돌립니다. 직접 음소거한 탭은 그대로입니다."
+  },
+  "helpTabsIntro": {
+    "message": "이 화면에 보일 페이지와 각 페이지가 머무는 시간을 고릅니다."
+  },
+  "helpTabsListTitle": {
+    "message": "목록"
+  },
+  "helpTabsList": {
+    "message": "지금은 열린 웹 페이지로 시작합니다. 목록을 바꾸기 전까지 순환은 그 창의 모든 탭을 사용합니다. 그 뒤에는 이 페이지만 이 순서로 쓰고, 순환이 켜져 있을 때 닫힌 페이지는 다시 엽니다."
+  },
+  "helpTabsOrderTitle": {
+    "message": "순서"
+  },
+  "helpTabsOrder": {
+    "message": "행 왼쪽의 점을 끌어 그 페이지를 위나 아래로 옮깁니다. 점을 선택한 상태에서는 위아래 화살표 키로도 옮깁니다. 순환은 이 순서를 위에서 아래로 따른 다음 처음부터 다시 시작합니다. 브라우저의 탭도 같이 움직입니다. 번호를 두 번 클릭하거나, 번호를 선택한 뒤 Enter를 누르면 새 위치를 입력합니다."
+  },
+  "helpTabsTimeTitle": {
+    "message": "시간"
+  },
+  "helpTabsTime": {
+    "message": "비운 시간은 위의 초를 씁니다. 숫자를 입력하면 그 페이지는 다른 시간 동안 남습니다. 주소가 같은 페이지는 한 행을 나눕니다."
+  },
+  "zoomFor": {
+    "message": "$TITLE$ 확대/축소, $PERCENT$",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      },
+      "percent": {
+        "content": "$2"
+      }
+    }
+  },
+  "zoomDefault": {
+    "message": "기본값 사용"
+  },
+  "zoomNote": {
+    "message": "이 창이 전환되는 동안에만 적용됩니다. 그 사이트의 Chrome 확대/축소는 바뀌지 않습니다."
+  },
+  "zoomMedia": {
+    "message": "사진과 동영상은 화면에 맞게 표시됩니다."
+  },
+  "helpTabsZoomTitle": {
+    "message": "확대/축소"
+  },
+  "helpTabsZoom": {
+    "message": "페이지마다 확대/축소를 쓰려면 \"페이지마다 확대/축소 설정\"을 선택하세요. 100%는 Chrome의 확대/축소 그대로입니다. 같은 사이트의 두 페이지도 서로 다른 크기로 둘 수 있습니다. (Chrome은 이것을 자체적으로 할 수 없습니다) 그 사이트의 Chrome 확대/축소는 바뀌지 않습니다."
+  },
+  "guideZoom": {
+    "message": "각 행에 확대/축소 버튼을 표시하려면 *페이지마다 확대/축소 설정*을 켜세요. 체크를 해제하면 저장한 크기는 남고, 다시 켤 때까지 Chrome 자체의 확대/축소를 사용합니다. 행의 확대/축소 버튼은 전환되는 동안 그 페이지가 얼마나 크게 보일지 정합니다. 100%는 Chrome의 확대/축소 그대로입니다. 같은 사이트의 두 페이지도 서로 다른 크기로 둘 수 있습니다. 중지하면 각 페이지가 돌아갑니다. 사진이나 동영상에는 확대/축소 버튼이 없습니다. 화면에 맞게 표시되기 때문입니다."
+  },
+  "helpTabsAddTitle": {
+    "message": "추가와 빼기"
+  },
+  "helpTabsAdd": {
+    "message": "추가는 웹 주소를 받습니다. 줄의 주소를 두 번 클릭하면 바꿀 수 있습니다. 이미지 단추는 이미지(JPEG, PNG, GIF, WebP, 30 MB까지) 또는 동영상(MP4, MOV, WebM, 1분, 400 MB, 4K까지)을 추가합니다. 사본은 이 컴퓨터에 남습니다. 같은 파일 이름은 한 행이고, 마지막에 고른 파일이 보입니다. 빼기는 그 행을 없애고 탭을 닫습니다. 사진이나 동영상 줄의 사진 버튼은 그 파일이 정상이어도 바꿉니다."
+  },
+  "helpTabsImageTitle": {
+    "message": "이미지가 보이는 방식"
+  },
+  "helpTabsImage": {
+    "message": "창보다 큰 그림은 전체 화면이든 아니든 들어갈 때까지 줄어듭니다. 더 작은 그림은 자기 크기 그대로 가운데에 있습니다. 넓은 그림은 위아래 여백에 배경색이 들어갑니다. 긴 그림은 좌우 여백에 배경색이 들어갑니다."
+  },
+  "helpTabsSavedTitle": {
+    "message": "저장되는 것"
+  },
+  "helpTabsSaved": {
+    "message": "웹 주소가 들어간 첫 변경은 그 주소를 저장하기 전에 묻습니다. 주소와 이미지 파일 이름은 이 컴퓨터에 남고 어디에도 보내지 않습니다. 확장 프로그램을 제거하면 지워집니다. 이미지 파일 자체는 지우지 않습니다. 확장 프로그램을 제거하면 사진과 동영상의 복사본도 지워집니다."
+  },
+  "helpHoursIntro": {
+    "message": "로비 화면의 영업 시간처럼 정한 시간에만 실행합니다."
+  },
+  "helpHoursOutsideTitle": {
+    "message": "시간 밖"
+  },
+  "helpHoursOutside": {
+    "message": "화면이 검은색으로 페이드되고 순환이 멈춥니다. Chrome은 모니터를 끌 수 없어서 검정을 보여 줍니다."
+  },
+  "helpHoursDayTitle": {
+    "message": "요일마다"
+  },
+  "helpHoursDay": {
+    "message": "요일마다 스위치와 시각이 있습니다. 짧은 토요일과 쉬는 일요일처럼 정할 수 있습니다. 끈 요일은 꺼진 채로 있습니다."
+  },
+  "helpHoursMidnightTitle": {
+    "message": "자정을 넘길 때"
+  },
+  "helpHoursMidnight": {
+    "message": "끝나는 시각은 시작보다 뒤여야 합니다. 끝을 00:00으로 두면 자정까지이고, 이어 가려면 다음 날을 00:00에 시작합니다. 둘 다 00:00이면 그 날 하루 종일입니다. 08:00부터 08:00까지는 시간 범위가 아닙니다."
+  },
+  "helpHoursWorkTitle": {
+    "message": "컴퓨터를 만질 때"
+  },
+  "helpHoursWork": {
+    "message": "마우스를 움직이거나 키를 누르면 페이지가 돌아옵니다. 우연한 마우스 움직임 무시를 켜면 한 번의 접촉이 아니라 고른 움직임이 필요합니다. 순환은 꺼진 채로 있습니다. 60초 동안 입력이 없으면 화면이 다시 검게 됩니다."
+  },
+  "helpHoursBeginTitle": {
+    "message": "시간이 시작될 때"
+  },
+  "helpHoursBegin": {
+    "message": "모든 탭을 새로고침하고, 화면이 다시 페이드되어 돌아오고, 순환이 이어집니다."
+  },
+  "helpPresetsIntro": {
+    "message": "이 페이지의 모든 설정을 이름으로 남겨 둡니다."
+  },
+  "helpPresetsSavedTitle": {
+    "message": "저장되는 것"
+  },
+  "helpPresetsSaved": {
+    "message": "초, 전환과 그 길이, 무작위 목록, 화면, 운영 시간, 그리고 시간이 있는 저장된 탭 목록입니다. 순환이 켜져 있는지, 어느 창에서 실행되는지는 기억하지 않습니다. 각 줄의 음소거와 확대/축소도 함께 저장됩니다."
+  },
+  "helpPresetsActionsTitle": {
+    "message": "저장, 불러오기, 삭제"
+  },
+  "helpPresetsActions": {
+    "message": "프리셋 저장은 지금 설정을 저장합니다. 같은 이름으로 저장하면 그 프리셋을 바꿉니다. 불러오기는 적용합니다. 삭제는 프리셋을 없애고 현재 설정은 그대로 둡니다. 시작할 때 쓰는 프리셋을 지우려면 없음을 고른 다음 불러오기를 고릅니다."
+  },
+  "helpPresetsFileTitle": {
+    "message": "프리셋 파일"
+  },
+  "helpPresetsFile": {
+    "message": "파일로 저장은 이 설정을 입력하거나 고른 프리셋 이름의 YAML 파일로 다운로드합니다. 파일에서 불러오기는 고른 파일을 읽고 적용한 뒤, 파일 안의 이름으로 프리셋 목록에 저장하므로 다시 시작해도 남습니다. 이름이 없는 프리셋은 파일 이름을 씁니다. 같은 이름의 프리셋은 바뀝니다. 이미 저장한 파일은 확장 프로그램을 제거해도 둔 자리에 남습니다. 페이지 주소가 있는 파일은 첫 주소를 저장하기 전에 묻습니다."
+  },
+  "helpPresetsWhereTitle": {
+    "message": "남는 곳"
+  },
+  "helpPresetsWhere": {
+    "message": "프리셋은 이 컴퓨터에 남고 어디에도 보내지 않습니다. 마지막으로 저장하거나 불러온 것이 브라우저가 열릴 때 시작에서 쓰입니다. 페이지 주소가 있는 프리셋은 탭과 같이 첫 주소를 저장하기 전에 묻습니다."
+  },
+  "missingTitle": {
+    "message": "일부 파일이 이 컴퓨터에 없습니다"
+  },
+  "missingIntro": {
+    "message": "프리셋은 그대로 불러옵니다. 다시 추가할 때까지 화면은 이 파일들을 건너뜁니다."
+  },
+  "missingProceed": {
+    "message": "계속"
+  },
+  "tabFileMissing": {
+    "message": "없음. 다시 추가할 때까지 건너뜁니다."
+  },
+  "guideAdvPresetsMissing": {
+    "message": "그 프리셋의 사진이나 동영상이 이 컴퓨터에 없으면 불러오기가 파일 이름을 보여 줍니다. 계속을 누르면 프리셋이 불러와집니다. 그 줄이 표시되고, 다시 추가할 때까지 화면이 그 파일을 건너뜁니다. 그 줄의 사진 버튼이나 *추가* 옆의 사진 버튼으로, 고른 파일을 그 자리에 복사합니다."
+  },
+  "guideLimitsHealTitle": {
+    "message": "스스로 복구"
+  },
+  "guideLimitsHealPages": {
+    "message": "열리지 않는 페이지는 건너뛰고 그 줄이 표시됩니다. 화면은 그 페이지를 다시 시도하고, 열리면 보여 줍니다."
+  },
+  "guideLimitsHealFiles": {
+    "message": "사진이나 동영상은 추가할 때 복사되고, 화면은 그 복사본을 계속 사용합니다. 상영 중에 원본을 지워도 상영은 바뀌지 않습니다. 캐시된 복사본이 없으면 그 슬라이드는 건너뛰고 줄이 표시됩니다. 깨진 사진이나 동영상을 복구하려면 그 줄의 사진 버튼이나 *추가* 옆의 사진 버튼을 사용하세요."
+  },
+  "guideLimitsUpgradeTitle": {
+    "message": "다른 도구가 필요할 때"
+  },
+  "guideLimitsUpgrade": {
+    "message": "이 확장 프로그램은 컴퓨터 한 대의 Chrome 창 하나에서 동작합니다. 여러 화면을 한곳에서 관리하지 않고, 기록을 남기지 않으며, 알림을 보내지 않습니다. 대시보드 벽, 로비나 휴게실, 단순한 사진 메뉴에 맞습니다. 페이지는 그 기기에 로그인한 채로 있고, 사진은 그 컴퓨터에 남으며, 운영 시간과 프리셋 하나면 그 화면 하나에 충분합니다. 원격 모니터링과 로깅, 또는 중앙 관리가 필요한 화면에는 다른 도구가 필요합니다."
+  },
+  "replaceFile": {
+    "message": "$NAME$ 바꾸기",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "editAddress": {
+    "message": "이 주소를 바꾸려면 두 번 클릭하세요."
+  },
+  "addressOnList": {
+    "message": "그 주소는 이미 목록에 있습니다."
+  },
+  "usingEvery": {
+    "message": "열린 탭을 모두 사용합니다. 저장된 것은 없습니다."
+  },
+  "accessTitle": {
+    "message": "한 단계만 더"
+  },
+  "accessWhy": {
+    "message": "전환 효과를 넣고 마우스를 움직일 때 일시 중지하려면 Chrome의 허락이 필요합니다. 다음 화면에서 허용을 클릭하세요."
+  },
+  "accessPrivate": {
+    "message": "어떤 것도 이 컴퓨터 밖으로 나가지 않습니다."
+  },
+  "accessContinue": {
+    "message": "계속"
+  },
+  "accessLater": {
+    "message": "나중에"
+  }
+}

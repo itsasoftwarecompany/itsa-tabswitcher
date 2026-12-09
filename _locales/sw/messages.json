@@ -1,0 +1,1234 @@
+{
+  "extName": {
+    "message": "Itsa Tab Switcher"
+  },
+  "extDesc": {
+    "message": "Hupitisha vichupo vya dirisha moja la Chrome kwa kipima muda, pamoja na mpito na saa za kazi. Kwa kuta za NOC, mapokezi na vioski."
+  },
+  "optionsTitle": {
+    "message": "Chaguo za kina - Itsa Tab Switcher"
+  },
+  "seconds": {
+    "message": "Sekunde"
+  },
+  "oneSecondMore": {
+    "message": "Ongeza sekunde moja"
+  },
+  "oneSecondLess": {
+    "message": "Punguza sekunde moja"
+  },
+  "transition": {
+    "message": "Mpito"
+  },
+  "transitionLength": {
+    "message": "Urefu wa mpito"
+  },
+  "halfSecondMore": {
+    "message": "Ongeza nusu sekunde"
+  },
+  "halfSecondLess": {
+    "message": "Punguza nusu sekunde"
+  },
+  "keepAwake": {
+    "message": "Weka skrini ikiwa imewaka"
+  },
+  "fullscreenOnStart": {
+    "message": "Skrini nzima wakati wa kuanza"
+  },
+  "hideCursor": {
+    "message": "Ficha kielekezi"
+  },
+  "whiteImageBg": {
+    "message": "Mandhari nyeupe nyuma ya picha na video."
+  },
+  "whiteImageBgDefault": {
+    "message": "(chaguo-msingi ni nyeusi)"
+  },
+  "imageBg": {
+    "message": "Rangi ya mandhari"
+  },
+  "bgCustom": {
+    "message": "Yako"
+  },
+  "bgCustomCode": {
+    "message": "Msimbo wa rangi"
+  },
+  "bgCustomInvalid": {
+    "message": "Andika rangi kama #3a7d8c."
+  },
+  "bg_black": {
+    "message": "Nyeusi"
+  },
+  "bg_charcoal": {
+    "message": "Mkaa"
+  },
+  "bg_dark_gray": {
+    "message": "Kijivu cheusi"
+  },
+  "bg_gray": {
+    "message": "Kijivu"
+  },
+  "bg_light_gray": {
+    "message": "Kijivu hafifu"
+  },
+  "bg_white": {
+    "message": "Nyeupe"
+  },
+  "bg_navy": {
+    "message": "Samawati"
+  },
+  "bg_dark_blue": {
+    "message": "Bluu nyeusi"
+  },
+  "bg_teal": {
+    "message": "Kijani samawati"
+  },
+  "bg_forest": {
+    "message": "Kijani msitu"
+  },
+  "bg_olive": {
+    "message": "Zeituni"
+  },
+  "bg_brown": {
+    "message": "Kahawia"
+  },
+  "bg_red": {
+    "message": "Nyekundu"
+  },
+  "bg_maroon": {
+    "message": "Maruni"
+  },
+  "bg_plum": {
+    "message": "Zambarau"
+  },
+  "bg_sky": {
+    "message": "Bluu ya anga"
+  },
+  "bg_mint": {
+    "message": "Minti"
+  },
+  "bg_sage": {
+    "message": "Hebu"
+  },
+  "bg_sand": {
+    "message": "Mchanga"
+  },
+  "bg_cream": {
+    "message": "Krimu"
+  },
+  "bg_peach": {
+    "message": "Pichi"
+  },
+  "bg_rose": {
+    "message": "Waridi"
+  },
+  "bg_lavender": {
+    "message": "Lavenda"
+  },
+  "bg_steel": {
+    "message": "Bluu ya chuma"
+  },
+  "requiresFullscreen": {
+    "message": "(inahitaji skrini nzima)"
+  },
+  "start": {
+    "message": "Anza"
+  },
+  "stop": {
+    "message": "Simamisha"
+  },
+  "advancedOptions": {
+    "message": "Chaguo za kina"
+  },
+  "switching": {
+    "message": "Kuzungusha"
+  },
+  "helpSwitching": {
+    "message": "Msaada: Kuzungusha"
+  },
+  "secondsOnEach": {
+    "message": "Sekunde kwa kila kichupo"
+  },
+  "defaultSeconds": {
+    "message": "Sekunde chaguo-msingi"
+  },
+  "helpTransition": {
+    "message": "Msaada: Mpito"
+  },
+  "helpImageBg": {
+    "message": "Msaada: Rangi ya mandhari"
+  },
+  "fx_none": {
+    "message": "Hakuna"
+  },
+  "fx_random": {
+    "message": "Nasibu"
+  },
+  "fx_barn_doors": {
+    "message": "Milango miwili"
+  },
+  "fx_blinds": {
+    "message": "Vipofu"
+  },
+  "fx_blur_fade": {
+    "message": "Ukungu na kufifia"
+  },
+  "fx_clock": {
+    "message": "Saa"
+  },
+  "fx_cube": {
+    "message": "Mchemraba"
+  },
+  "fx_diamonds": {
+    "message": "Almasi"
+  },
+  "fx_dissolve": {
+    "message": "Kuyeyuka"
+  },
+  "fx_door": {
+    "message": "Mlango"
+  },
+  "fx_fade_black": {
+    "message": "Kufifia kupitia nyeusi"
+  },
+  "fx_fade_white": {
+    "message": "Kufifia kupitia nyeupe"
+  },
+  "fx_fall": {
+    "message": "Kuanguka"
+  },
+  "fx_flip": {
+    "message": "Kugeuza"
+  },
+  "fx_iris": {
+    "message": "Iris"
+  },
+  "fx_pinch_whirl": {
+    "message": "Bana na kuzunguka"
+  },
+  "fx_push_left": {
+    "message": "Sukuma kushoto"
+  },
+  "fx_push_right": {
+    "message": "Sukuma kulia"
+  },
+  "fx_push_up": {
+    "message": "Sukuma juu"
+  },
+  "fx_shutters": {
+    "message": "Vikunjio"
+  },
+  "fx_slide_left": {
+    "message": "Telezesha kutoka kushoto"
+  },
+  "fx_slide_right": {
+    "message": "Telezesha kutoka kulia"
+  },
+  "fx_slide_up": {
+    "message": "Telezesha kutoka chini"
+  },
+  "fx_slow_zoom": {
+    "message": "Kukuza polepole"
+  },
+  "fx_split": {
+    "message": "Gawanya"
+  },
+  "fx_squares": {
+    "message": "Mraba"
+  },
+  "fx_swipe_down": {
+    "message": "Futa kwenda chini"
+  },
+  "fx_swipe_left": {
+    "message": "Futa kwenda kushoto"
+  },
+  "fx_swipe_right": {
+    "message": "Futa kwenda kulia"
+  },
+  "fx_swipe_up": {
+    "message": "Futa kwenda juu"
+  },
+  "fx_zoom_in": {
+    "message": "Kuza ndani"
+  },
+  "fx_zoom_out": {
+    "message": "Kuza nje"
+  },
+  "reloadLeave": {
+    "message": "Pakia upya kila kichupo baada ya kukiacha"
+  },
+  "reloadHintOn": {
+    "message": "(inaweka kurasa zikiwa za kisasa)"
+  },
+  "reloadHintOff": {
+    "message": "(imewezeshwa kwa chaguo-msingi pamoja na mpito)"
+  },
+  "resistMouse": {
+    "message": "Puuza miondoko ya kipanya isiyokusudiwa"
+  },
+  "helpResist": {
+    "message": "Msaada: Puuza miondoko ya kipanya isiyokusudiwa"
+  },
+  "randomHeading": {
+    "message": "Nasibu huchagua kutoka"
+  },
+  "randomAtLeast": {
+    "message": "(angalau moja)"
+  },
+  "helpRandom": {
+    "message": "Msaada: Nasibu huchagua kutoka"
+  },
+  "poolAll": {
+    "message": "Zote"
+  },
+  "poolNone": {
+    "message": "Hakuna"
+  },
+  "display": {
+    "message": "Skrini"
+  },
+  "helpDisplay": {
+    "message": "Msaada: Skrini"
+  },
+  "startOnStartup": {
+    "message": "Anza kivinjari kinapofunguliwa"
+  },
+  "muteWindow": {
+    "message": "Zima sauti ya dirisha"
+  },
+  "tabs": {
+    "message": "Vichupo"
+  },
+  "helpTabs": {
+    "message": "Msaada: Vichupo"
+  },
+  "tabHintOpen": {
+    "message": "Hizi ni kurasa za wavuti zilizo wazi sasa. Buruta nukta, au bofya nambari mara mbili, ili kubadilisha mpangilio. Muda usiojazwa unatumia sekunde zilizo juu. Kubadilisha orodha hii kunaihifadhi, na kuzungusha kisha kunatumia kurasa hizi pekee. Bofya mara mbili anwani ili kuibadilisha."
+  },
+  "tabHintSaved": {
+    "message": "Kuzungusha kunatumia kurasa hizi pekee, kwa mpangilio huu. Buruta nukta, au bofya nambari mara mbili, ili kubadilisha mpangilio. Kufunga kichupo huondoa ukurasa huo. Muda usiojazwa unatumia sekunde zilizo juu. Bofya mara mbili anwani ili kuibadilisha."
+  },
+  "tabPageOf": {
+    "message": "$PAGE$ kati ya $COUNT$",
+    "placeholders": {
+      "page": {
+        "content": "$1"
+      },
+      "count": {
+        "content": "$2"
+      }
+    }
+  },
+  "tabPagePrev": {
+    "message": "Iliyotangulia"
+  },
+  "tabPageNext": {
+    "message": "Inayofuata"
+  },
+  "consentTitle": {
+    "message": "Je, uhifadhi anwani za kurasa hizi kwenye kompyuta hii?"
+  },
+  "consentBody": {
+    "message": "Ili kufungua kurasa hizi tena baada ya Chrome kuanzishwa upya au kusasishwa, Itsa Tab Switcher inahifadhi kila anwani kwenye orodha hii."
+  },
+  "consentNoQuery": {
+    "message": "Bila sehemu iliyo baada ya alama ya kuuliza"
+  },
+  "consentStays": {
+    "message": "Inabaki kwenye kompyuta hii na haitumwi popote"
+  },
+  "consentClear": {
+    "message": "Kutumia vichupo vyote vilivyo wazi kunafuta orodha iliyo kwenye skrini. Futa, chini ya Presets, kunaondoa usanidi mmoja uliohifadhiwa. Kuondoa kiendelezi kunafuta vyote viwili"
+  },
+  "consentFile": {
+    "message": "Hifadhi kwenye faili hupakua nakala. Kiendelezi hakituma faili hiyo, na kuondoa kiendelezi hakufuti faili"
+  },
+  "allow": {
+    "message": "Ruhusu"
+  },
+  "cancel": {
+    "message": "Ghairi"
+  },
+  "pageAddress": {
+    "message": "Anwani ya ukurasa"
+  },
+  "add": {
+    "message": "Ongeza"
+  },
+  "addImage": {
+    "message": "Ongeza picha"
+  },
+  "useEveryTab": {
+    "message": "Tumia vichupo vyote vilivyo wazi"
+  },
+  "hoursTitle": {
+    "message": "Saa za kazi"
+  },
+  "helpHours": {
+    "message": "Msaada: Saa za kazi"
+  },
+  "hoursOnly": {
+    "message": "Endesha wakati wa saa zilizowekwa pekee"
+  },
+  "hoursHint": {
+    "message": "Muda wa kumaliza lazima uwe baada ya muda wa kuanza. Zote mbili kuwa 00:00 maana yake siku nzima. Ili kuendesha baada ya usiku wa manane, maliza siku moja saa 00:00 na anza siku inayofuata saa 00:00."
+  },
+  "hoursOrder": {
+    "message": "Muda wa kumaliza lazima uwe baada ya muda wa kuanza. Kwa siku nzima, weka zote mbili kuwa 00:00. Ili kuendesha baada ya usiku wa manane, maliza siku hii saa 00:00 na anza siku inayofuata saa 00:00."
+  },
+  "endLater": {
+    "message": "Muda wa kumaliza lazima uwe baada ya muda wa kuanza. Kwa siku nzima, weka zote mbili kuwa 00:00."
+  },
+  "allDay": {
+    "message": "Siku nzima"
+  },
+  "untilMidnight": {
+    "message": "Hadi usiku wa manane"
+  },
+  "hoursTo": {
+    "message": "hadi"
+  },
+  "dayFrom": {
+    "message": "$NAME$ kuanza",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "dayTo": {
+    "message": "$NAME$ kumaliza",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "minutesLater": {
+    "message": "$LABEL$: dakika 15 baadaye",
+    "placeholders": {
+      "label": {
+        "content": "$1"
+      }
+    }
+  },
+  "minutesEarlier": {
+    "message": "$LABEL$: dakika 15 mapema",
+    "placeholders": {
+      "label": {
+        "content": "$1"
+      }
+    }
+  },
+  "presets": {
+    "message": "Presets"
+  },
+  "helpPresets": {
+    "message": "Msaada: Presets"
+  },
+  "presetsHint": {
+    "message": "Hifadhi kila mpangilio wa ukurasa huu chini ya jina, kisha uupakie baadaye. Presets zinabaki kwenye kompyuta hii. Hifadhi kwenye faili hupakua preset iliyotajwa, au jina ulilochapa, kama faili ya YAML. Pakia kutoka kwenye faili huitumia na kuiongeza kwenye orodha."
+  },
+  "presetNamePh": {
+    "message": "Jina la preset"
+  },
+  "presetName": {
+    "message": "Jina la preset"
+  },
+  "savePreset": {
+    "message": "Hifadhi preset"
+  },
+  "savedPresets": {
+    "message": "Presets zilizohifadhiwa"
+  },
+  "load": {
+    "message": "Pakia"
+  },
+  "delete": {
+    "message": "Futa"
+  },
+  "saveToFile": {
+    "message": "Hifadhi kwenye faili"
+  },
+  "loadFromFile": {
+    "message": "Pakia kutoka kwenye faili"
+  },
+  "about": {
+    "message": "Kuhusu"
+  },
+  "aboutBody": {
+    "message": "Mpito ni kwa kurasa zisizosogea, kama dashibodi na mabango. Kurasa zenye uhuishaji, au zinazoonekana tofauti baada ya kupakiwa upya, zinaweza kumeta. Mpito ukichaguliwa, kila kichupo kinapakiwa upya baada ya kukiacha. Kusogeza kipanya au kubonyeza kitufe kunasimamisha kuzungusha kwa sekunde 3."
+  },
+  "guideTitle": {
+    "message": "Jinsi ya kutumia Itsa Tab Switcher"
+  },
+  "guideTocTitle": {
+    "message": "Yaliyomo"
+  },
+  "guideQuickTitle": {
+    "message": "Mwongozo wa kuanza haraka"
+  },
+  "guideStartingTitle": {
+    "message": "Inapoanza"
+  },
+  "guideLead": {
+    "message": "Itsa Tab Switcher huonyesha kurasa za dirisha moja la Chrome, moja baada ya nyingine. Itumie kwa ukuta wa dashibodi, ukumbi au chumba cha mapumziko, au menyu rahisi ya picha."
+  },
+  "guideStartTitle": {
+    "message": "Ianzishe"
+  },
+  "guideStep1": {
+    "message": "Fungua kurasa ambazo skrini hii inapaswa kuonyesha, na uingie katika kila moja."
+  },
+  "guideStep2": {
+    "message": "Bofya aikoni ya Itsa Tab Switcher."
+  },
+  "guideStep3": {
+    "message": "Weka *Sekunde*. 10 ni mwanzo mzuri."
+  },
+  "guideStep4": {
+    "message": "Washa *Weka skrini ikiwa imewaka* ili skrini isilale."
+  },
+  "guideStep5": {
+    "message": "Kwa ukuta au ukumbi, washa pia *Skrini nzima wakati wa kuanza* na *Ficha kielekezi*."
+  },
+  "guideStep6": {
+    "message": "Bofya *Anza*. Aikoni inaonyesha ON ya kijani. Ukimaliza, bofya aikoni tena kisha ubofye *Simamisha*. Mara ya kwanza unapobofya *Anza*, maelezo mafupi yanaeleza ruhusa ambayo Chrome itaomba baadaye. Chagua *Endelea*, kisha *Ruhusu* kwenye Chrome."
+  },
+  "guideAccess": {
+    "message": "Bila ruhusa hii, Itsa Tab Switcher haiwezi kupokezana vichupo. Ukichagua *Si sasa* au ukikataa kwenye Chrome, hakuna kinachoanza, na *Anza* inayofuata inauliza tena. Kiendelezi kinatumia ruhusa hii kwenye kurasa za dirisha linalopokezana tu, na hakuna kinachotumwa nje ya kompyuta hii."
+  },
+  "guidePause": {
+    "message": "Sogeza kipanya au bonyeza kitufe, na skrini husimama sekunde 3, ili mtu aweze kutumia kompyuta. Muda wote unapotumia kompyuta, itabaki imesimama. Ukimaliza, usiguse kipanya wala kibodi, kisha inaendelea kwenye ukurasa uliokuwa."
+  },
+  "guideControls": {
+    "message": "Skrini ikiwa imesitishwa, chini kulia kuna Iliyotangulia, Inayofuata, Sitisha, na Cheza. Sitisha huuacha ukurasa huu hadi Cheza. Iliyotangulia na Inayofuata huruka ukurasa mmoja, bila uhuishaji, na kubaki zimesitishwa."
+  },
+  "guideTransition": {
+    "message": "*Mpito* ni mwendo kati ya kurasa. Mipito inafaa zaidi kwa kurasa tuli, dashibodi, picha na video. Ukiwa na kurasa zenye maudhui yanayobadilika, iache kwenye *Hakuna* kwa mkato wa moja kwa moja."
+  },
+  "guidePagesTitle": {
+    "message": "Chagua kurasa"
+  },
+  "guidePagesBody": {
+    "message": "Mpaka ubadilishe orodha, vichupo 60 vya kwanza katika dirisha hupata zamu. Fungua *Chaguo za kina*, kiungo chini ya *Anza*, skrini inapopaswa kuonyesha orodha isiyobadilika."
+  },
+  "guidePagesEdit": {
+    "message": "Ongeza ukurasa, ondoa mmoja, buruta safu, au bofya nambari yake mara mbili na uandike mahali papya. Acha muda ukiwa tupu ili kutumia *Sekunde*. Andika nambari ili ukurasa huo ukae muda tofauti. Bofya mara mbili anwani ili kuibadilisha."
+  },
+  "guidePagesAllow": {
+    "message": "Mara ya kwanza unapohifadhi anwani ya ukurasa, chagua *Ruhusu*. Orodha inabaki kwenye kompyuta hii."
+  },
+  "guidePictures": {
+    "message": "Kitufe cha picha kando ya *Ongeza* huongeza picha moja au zaidi (JPEG, PNG, GIF, au WebP) au video (MP4, MOV, au WebM). Kila faili ina safu yake. Picha kubwa hupungua hadi iingie kwenye skrini. Picha ndogo hubaki kwa ukubwa wake. Video inacheza kuanzia mwanzo na hairudii."
+  },
+  "guideReload": {
+    "message": "Kwa dashibodi inayopaswa kubaki mpya, washa *Pakia upya kila kichupo baada ya kukiacha*."
+  },
+  "guideLeaveTitle": {
+    "message": "Iache ikiendesha"
+  },
+  "guideStartup": {
+    "message": "*Anza kivinjari kinapofunguliwa*, katika *Chaguo za kina*, huanzisha skrini tena Chrome inapofunguka. Hifadhi preset skrini inapokuwa unavyoitaka. Hiyo ndiyo inayotumika mwanzo."
+  },
+  "guideHours": {
+    "message": "*Endesha wakati wa saa zilizowekwa pekee* huifanya skrini kuwa nyeusi nje ya saa hizo na kuirudisha saa zinapoanza."
+  },
+  "guideSound": {
+    "message": "*Zima sauti ya dirisha* ikiwa ukurasa una sauti. Spika ya safu huizima sauti ya ukurasa huo pekee. Picha haina spika, kwa sababu haina sauti. Video inaendelea kuwa nayo."
+  },
+  "guideResist": {
+    "message": "Ikiwa watu wanaweza kufikia skrini, washa *Puuza miondoko ya kipanya isiyokusudiwa* ili msukumo usiisitishe."
+  },
+  "guideFailed": {
+    "message": "Ukurasa ukishindwa kupakia, kwa mfano mtandao ukikatika, skrini huuruka na kuonyesha unaofuata. Hujaribu ukurasa huo tena mara kwa mara na kuurudisha mara unapopakia. Ukurasa unaorukwa umewekewa alama kwenye orodha chini ya *Chaguo za kina*."
+  },
+  "guideStartingPass": {
+    "message": "Unapobofya *Anza* na *Mpito* isiyo *Hakuna*, skrini huonyesha kila ukurasa mara moja na kurudi kwenye ukurasa ulioanza nao. Pembe ya ukurasa husema “Inafanya kazi...” wakati huo. Kisha kurasa huanza kupishana. Kwa *Hakuna*, huanza kupishana mara moja."
+  },
+  "guideStartingStill": {
+    "message": "*Mpito* ni kwa kurasa zisizosogea, kama dashibodi na menyu. Ukurasa unaosogea, au unaoonekana tofauti baada ya kupakiwa upya, unaweza kumeta. Mpito wowote usio *Hakuna* hupakia upya ukurasa baada ya kuuacha. *Hakuna* huuacha ukurasa, isipokuwa *Pakia upya kila kichupo baada ya kukiacha* imewashwa."
+  },
+  "guideAdvOwn": {
+    "message": "Ukurasa wa *Chaguo za kina* haupati zamu kamwe, kwa hivyo unaweza kuuacha wazi na kubadilisha mipangilio unapohitaji."
+  },
+  "guideAdvSwitch": {
+    "message": "*Kuzungusha* ni muda ambao kila ukurasa hukaa, na jinsi mabadiliko kwenda ukurasa ufuatao yanavyoonekana."
+  },
+  "guideAdvSeconds": {
+    "message": "*Sekunde kwa kila kichupo* ni muda wa kila ukurasa. Safu chini ya *Vichupo* inaweza kumpa ukurasa mmoja muda wake."
+  },
+  "guideAdvTransition": {
+    "message": "*Mpito* ni mwendo kati ya kurasa. *Hakuna* ni mkato wa moja kwa moja. *Nasibu* hutumia athari unazoweka alama chini ya *Nasibu huchagua kutoka*. Weka alama angalau moja. ? kando ya *Mpito* inaweza kucheza onyesho la kukagua."
+  },
+  "guideAdvLength": {
+    "message": "*Urefu wa mpito* ni muda ambao mwendo huo huchukua. Sehemu hubaki ya kijivu *Hakuna* ikiwa imechaguliwa."
+  },
+  "guideAdvReload": {
+    "message": "*Pakia upya kila kichupo baada ya kukiacha* hupakia upya ukurasa baada ya skrini kuendelea, ili dashibodi ibaki mpya. Mpito ukichaguliwa, kurasa hupakiwa upya hivyo tayari."
+  },
+  "guideAdvResist": {
+    "message": "*Puuza miondoko ya kipanya isiyokusudiwa* ni kwa skrini ambayo watu wanaweza kuifikia. Msukumo hausitishi skrini. Kubonyeza kitufe bado husitisha."
+  },
+  "guideAdvDisplay": {
+    "message": "*Skrini* ni kile skrini hufanya inapoendesha. Visanduku vilevile viko kwenye menyu ya aikoni, isipokuwa *Anza kivinjari kinapofunguliwa* na *Zima sauti ya dirisha*, vilivyo hapa pekee."
+  },
+  "guideAdvAwake": {
+    "message": "*Weka skrini ikiwa imewaka* huizuia skrini kulala."
+  },
+  "guideAdvFull": {
+    "message": "*Skrini nzima wakati wa kuanza* huijaza skrini unapobonyeza *Anza*, na skrini inapoanza pamoja na Chrome. Ukiondoka kwenye skrini nzima skrini ikiwa imesitishwa, *Cheza* huirudisha."
+  },
+  "guideAdvStartup": {
+    "message": "*Anza kivinjari kinapofunguliwa* huanzisha skrini Chrome inapofunguka. Hutumia preset uliyohifadhi au kupakia mwisho. Hifadhi preset tena baada ya kubadilisha chochote."
+  },
+  "guideAdvCursor": {
+    "message": "*Ficha kielekezi* huficha kielekezi mpaka mtu asogeze kipanya au abonyeze kitufe. Hufanya kazi katika skrini nzima pekee."
+  },
+  "guideAdvWhite": {
+    "message": "*Rangi ya mandhari* ni rangi nyuma ya picha au video, na mapengo ya mabadiliko ya Flip na Cube. Kitufe kinaonyesha rangi ya sasa; bofya kitufe hicho ili ubadilishe rangi. Rangi yako inaweza kuandikwa, kama #3a7d8c. Nyeusi ndiyo chaguo-msingi."
+  },
+  "guideAdvMute": {
+    "message": "*Zima sauti ya dirisha* huzima sauti ya kila ukurasa skrini inapoendesha. *Simamisha* huleta sauti tena. Ukurasa uliouzima sauti mwenyewe hubaki kimya."
+  },
+  "guideAdvTabs": {
+    "message": "*Vichupo* ni orodha ya kurasa ambazo skrini huonyesha."
+  },
+  "guideAdvTabsList": {
+    "message": "Mpaka ubadilishe orodha, vichupo 60 vya kwanza vilivyofunguliwa hupata zamu. Ongeza ukurasa, ondoa mmoja, buruta safu, au bofya nambari yake mara mbili na uandike mahali papya, na orodha huhifadhiwa. Mara ya kwanza, chagua *Ruhusu*. Orodha inabaki kwenye kompyuta hii. Anwani iliyohifadhiwa huacha kila kitu kinachofuata alama ya swali. Bofya mara mbili anwani ili kuibadilisha."
+  },
+  "guideAdvTabsTime": {
+    "message": "Acha muda wa safu ukiwa tupu ili kutumia sekunde za juu. Andika nambari ili ukurasa huo ukae muda tofauti."
+  },
+  "guideAdvTabsImage": {
+    "message": "Kitufe cha picha kando ya *Ongeza* huongeza picha moja au zaidi (JPEG, PNG, GIF, au WebP) au video (MP4, MOV, au WebM). Kila faili ina safu yake. Picha kubwa hupungua hadi iingie. Picha ndogo hubaki kwa ukubwa wake. Video inacheza kuanzia mwanzo na hairudii. Kitufe cha picha kwenye safu hiyo, au kile karibu na *Ongeza*, kinanakili faili unayochagua mahali pake. Kitufe cha picha kwenye safu ya picha au video kinabadilisha faili hiyo, hata ikifanya kazi."
+  },
+  "guideAdvTabsSound": {
+    "message": "Spika ya safu huizima sauti ya ukurasa huo. *Zima sauti ya dirisha* huonyesha kila safu kuwa imezimwa sauti. Kuwasha safu moja tena huzima *Zima sauti ya dirisha* na kuacha safu nyingine zikiwa zimya. Picha haina kidhibiti cha sauti, kwa sababu haina sauti."
+  },
+  "guideAdvTabsReset": {
+    "message": "*Tumia vichupo vyote vilivyo wazi* hufuta orodha na kurudi kwenye kilichofunguliwa. Haifuti presets."
+  },
+  "guideAdvHours": {
+    "message": "Tumia *Saa za kazi* skrini inapopaswa kuendesha sehemu ya siku pekee."
+  },
+  "guideAdvHoursOn": {
+    "message": "Weka alama *Endesha wakati wa saa zilizowekwa pekee*. Kila siku ina swichi yake na mwanzo na mwisho wake. Nje ya saa hizo skrini huwa nyeusi mpaka saa zianze. Skrini hubaki imewaka, tayari saa zinapoanza. Saa zikianza, kila kichupo kinapakiwa upya na kubadilisha kunaendelea."
+  },
+  "guideAdvHoursWork": {
+    "message": "Sogeza kipanya au bonyeza kitufe, na ukurasa hurudi, ili kompyuta iweze kutumika. Baada ya dakika moja bila kuguswa, skrini huwa nyeusi tena. Kwa *Puuza miondoko ya kipanya isiyokusudiwa* ikiwa imewashwa, mguso mmoja hautoshi."
+  },
+  "guideAdvHoursMidnight": {
+    "message": "Muda wa kumaliza lazima uwe baada ya muda wa kuanza. Zote mbili kuwa 00:00 maana yake siku nzima. Ili kuendesha baada ya usiku wa manane, maliza siku moja saa 00:00 na anza siku inayofuata saa 00:00."
+  },
+  "guideAdvPresets": {
+    "message": "Preset ni ukurasa huu uliohifadhiwa kwa jina: nyakati, mpito, visanduku vya skrini, saa, na orodha ya kurasa. Kunyamazisha kwa kila safu pia kunahifadhiwa."
+  },
+  "guideAdvPresetsUse": {
+    "message": "Andika jina na uchague *Hifadhi preset*. *Pakia* huweka mpangilio huo tena. *Futa* huuondoa na kuacha kilicho kwenye skrini kama kilivyo."
+  },
+  "guideAdvPresetsStartup": {
+    "message": "Preset uliyohifadhi au kupakia mwisho ndiyo inayotumiwa na *Anza kivinjari kinapofunguliwa*."
+  },
+  "guideAdvPresetsNone": {
+    "message": "Chagua *Hakuna* kisha *Pakia* ili kufuta preset inayotumika unapoanzisha."
+  },
+  "guideAdvPresetsFile": {
+    "message": "*Hifadhi kwenye faili* hupakua nakala unayoweza kuipeleka kwenye kompyuta nyingine. *Pakia kutoka kwenye faili* huiweka nakala hiyo tena. Chagua picha na video tena huko. Kuingia hakufuatani."
+  },
+  "guideLimitsTitle": {
+    "message": "Vikomo"
+  },
+  "guideLimitsImagesTitle": {
+    "message": "Picha"
+  },
+  "guideLimitsTabs": {
+    "message": "Orodha inaweza kuwa na vichupo au kurasa hadi 60. Picha na video huhesabiwa katika 60 hizo. Ikiwa kuongeza kungepita 60, hakuna chochote cha nyongeza hiyo kinachowekwa kwenye orodha. Bila orodha iliyohifadhiwa, skrini hutumia vichupo 60 vya kwanza kwenye dirisha. Muda wa safu unaweza kuwa kutoka sekunde 1 hadi 3600, ambayo ni saa moja. Muda wa kila ukurasa hutumia kiwango kilekile."
+  },
+  "guideLimitsImages": {
+    "message": "Picha ni faili ya JPEG, PNG, GIF, au WebP, hadi MB 30. Faili iliyo kubwa zaidi, tupu, au ya aina nyingine haiongezwi. Faili mbili zenye jina moja ni safu moja."
+  },
+  "guideLimitsVideo": {
+    "message": "Video ni faili ya MP4, MOV, au WebM. Ni lazima iwe dakika 1 au chini, MB 400 au chini, na isiwe kubwa kuliko 4K. MKV na AVI hazikubaliwi, kwa sababu Chrome haiwezi kuzicheza."
+  },
+  "guideLimitsVideoTime": {
+    "message": "Sekunde za safu ya video zinaanza kwa urefu wa klipu, zikizungushwa juu hadi sekunde nzima inayofuata, na hazizidi 60. Unaweza kupunguza nambari hiyo. Huwezi kuiongeza kupita urefu wa klipu."
+  },
+  "guideLimitsTransitionsTitle": {
+    "message": "Mapito"
+  },
+  "guideLimitsTransitions": {
+    "message": "Mapito yafaa zaidi kwa dashibodi, picha, video, na kurasa za wavuti zisizosogea. Ukurasa mzito wa wavuti wenye maudhui yanayoendelea kubadilika unaweza kumeta. Chagua *Hakuna* kwa kurasa za aina hiyo."
+  },
+  "guideBackToTop": {
+    "message": "Rudi juu"
+  },
+  "preview": {
+    "message": "Hakikisho"
+  },
+  "transitionPreview": {
+    "message": "Hakikisho la mpito"
+  },
+  "previewFrame": {
+    "message": "Hakikisho la mpito"
+  },
+  "previewSelect": {
+    "message": "Mpito wa kuonyesha kwanza"
+  },
+  "play": {
+    "message": "Cheza"
+  },
+  "previewLength": {
+    "message": "Inacheza kwa urefu wa mpito uliowekwa chini ya Kuzungusha."
+  },
+  "close": {
+    "message": "Funga"
+  },
+  "page1": {
+    "message": "Ukurasa 1"
+  },
+  "page2": {
+    "message": "Ukurasa 2"
+  },
+  "image": {
+    "message": "Picha"
+  },
+  "video": {
+    "message": "Video"
+  },
+  "secondsOnTitle": {
+    "message": "Sekunde za $TITLE$",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "zoomEach": {
+    "message": "Weka ukuzaji kwa kila ukurasa."
+  },
+  "secUnit": {
+    "message": "sek"
+  },
+  "remove": {
+    "message": "Ondoa"
+  },
+  "removeName": {
+    "message": "Ondoa $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "muteName": {
+    "message": "Zima sauti ya $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "unmuteName": {
+    "message": "Washa sauti ya $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "orderPlace": {
+    "message": "Nafasi ya $TITLE$. Bofya mara mbili ili kuandika mahali papya.",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "moveTitle": {
+    "message": "Sogeza $TITLE$. Buruta, au tumia vitufe vya mshale juu na chini.",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "noPresets": {
+    "message": "Hakuna presets bado"
+  },
+  "namePreset": {
+    "message": "Ipe preset jina."
+  },
+  "updatedName": {
+    "message": "$NAME$ imesasishwa.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "savedName": {
+    "message": "$NAME$ imehifadhiwa.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "loadedName": {
+    "message": "$NAME$ imepakiwa.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "loadedNone": {
+    "message": "Kuanzisha kutatumia mipangilio iliyopo tayari kwenye kompyuta hii."
+  },
+  "savedFile": {
+    "message": "$NAME$ imehifadhiwa.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "nameBeforeFile": {
+    "message": "Ipe preset jina, au chagua moja, kabla ya kuhifadhi faili."
+  },
+  "fileTooLarge": {
+    "message": "Faili hiyo ni kubwa mno."
+  },
+  "fileNotConfig": {
+    "message": "Faili hiyo si usanidi."
+  },
+  "imported": {
+    "message": "Imeingizwa"
+  },
+  "loadedReplaced": {
+    "message": "$NAME$ imepakiwa. Imebadilisha preset yenye jina hilo.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "loadedListed": {
+    "message": "$NAME$ imepakiwa. Iko kwenye orodha ya presets.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "deletedName": {
+    "message": "$NAME$ imefutwa.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "tabsListFailed": {
+    "message": "Chrome haikuweza kuorodhesha vichupo katika dirisha hili."
+  },
+  "tabFailed": {
+    "message": "Ukurasa umevunjika. Utajaribiwa tena kwa mzunguko ujao."
+  },
+  "noPagesOpen": {
+    "message": "Hakuna kurasa za wavuti zilizo wazi katika dirisha hili."
+  },
+  "noPagesListed": {
+    "message": "Hakuna kurasa kwenye orodha. Ongeza hapa chini."
+  },
+  "pickerFailed": {
+    "message": "Chrome haikuweza kufungua kichagua faili."
+  },
+  "fileUnreadable": {
+    "message": "Haikuweza kusoma $NAME$.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "thatFile": {
+    "message": "Faili hiyo"
+  },
+  "imageRejected": {
+    "message": "$NAME$: $PROBLEM$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "problem": {
+        "content": "$2"
+      }
+    }
+  },
+  "imageType": {
+    "message": "Tumia picha ya JPEG, PNG, GIF, au WebP."
+  },
+  "skippedOne": {
+    "message": "Nyingine 1 imeruka."
+  },
+  "skippedMany": {
+    "message": "Nyingine $COUNT$ zimeruka.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "imagesFailed": {
+    "message": "Chrome haikuweza kufungua picha hizo."
+  },
+  "copyFailed": {
+    "message": "Chrome haikuweza kuhifadhi nakala yake."
+  },
+  "listAddDenied": {
+    "message": "Hiyo ingezidi kurasa $COUNT$, kwa hiyo haikuongezwa.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "listShows": {
+    "message": "Orodha inaonyesha kurasa $COUNT$ za kwanza.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "enterAddress": {
+    "message": "Weka anwani ya wavuti, kama example.com."
+  },
+  "chooseImage": {
+    "message": "Chagua faili ya picha."
+  },
+  "fileEmpty": {
+    "message": "Faili hiyo ni tupu."
+  },
+  "imageTooBig": {
+    "message": "Picha hiyo ni zaidi ya MB 30."
+  },
+  "addMedia": {
+    "message": "Ongeza picha au video"
+  },
+  "mediaType": {
+    "message": "Tumia picha ya JPEG, PNG, GIF, au WebP, au video ya MP4, MOV, au WebM."
+  },
+  "videoTooBig": {
+    "message": "Video hiyo ni zaidi ya MB 400."
+  },
+  "videoTooLong": {
+    "message": "Video hiyo ni ndefu kuliko dakika 1."
+  },
+  "videoTooLarge": {
+    "message": "Video hiyo ni kubwa kuliko 4K."
+  },
+  "videoCantPlay": {
+    "message": "Chrome haiwezi kucheza video hiyo. Ihifadhi kama MP4 kisha ujaribu tena."
+  },
+  "slideMissing": {
+    "message": "Slaidi hii haina picha."
+  },
+  "slideAgain": {
+    "message": "Ongeza faili hii tena katika Chaguo za kina."
+  },
+  "paused": {
+    "message": "Imesimamishwa"
+  },
+  "controlPrev": {
+    "message": "Ukurasa uliotangulia"
+  },
+  "controlNext": {
+    "message": "Ukurasa unaofuata"
+  },
+  "controlHold": {
+    "message": "Sitisha"
+  },
+  "controlPlay": {
+    "message": "Cheza"
+  },
+  "working": {
+    "message": "Inafanya kazi..."
+  },
+  "helpSwitchingIntro": {
+    "message": "Kila kichupo kinakaa kwenye skrini kwa muda gani, na mabadiliko kati ya vichupo yanaonekanaje."
+  },
+  "helpSwitchingSeconds": {
+    "message": "1 hadi 3600. Kusogeza kipanya au kubonyeza kitufe kunasimamisha kuzungusha kwa sekunde 3. Kisha muda kamili unaanza upya kwenye kichupo cha sasa."
+  },
+  "helpSwitchingTransition": {
+    "message": "Hakuna ni kukata papo hapo. Chaguo nyingine zote zinahuisha mabadiliko. Mapito yafaa zaidi kwa dashibodi, picha, video, na kurasa za wavuti zisizosogea. Ukurasa mzito wa wavuti wenye maudhui yanayoendelea kubadilika unaweza kumeta. Chagua Hakuna kwa ukurasa wa aina hiyo. Kwenye kurasa za Chrome zenyewe, kama ukurasa wa kichupo kipya, mabadiliko huwa ni kukata kila wakati."
+  },
+  "helpSwitchingLength": {
+    "message": "Sekunde 1 hadi 10, kwa hatua za 0.5. Inakuwa ya kijivu wakati Hakuna imechaguliwa."
+  },
+  "helpSwitchingReload": {
+    "message": "Inapakia upya kichupo ulichokiacha tu chinichini, ili kiwe cha kisasa kitakaporudi. Pamoja na mpito, hili hufanyika kila wakati, kwa sababu kichupo kilichofichwa kingeonyesha fremu ya mwisho ya mpito kwa muda mfupi."
+  },
+  "helpTransitionIntro": {
+    "message": "Mabadiliko kutoka kichupo kimoja hadi kinachofuata yanaonekanaje."
+  },
+  "helpTransitionNone": {
+    "message": "Kukata papo hapo, bila uhuishaji. Hakikisho lililo chini linaanza na athari uliyochagua, au Milango miwili wakati Hakuna au Nasibu imechaguliwa."
+  },
+  "helpPopupNone": {
+    "message": "Kukata papo hapo, bila uhuishaji."
+  },
+  "helpResistIntro": {
+    "message": "Kwa skrini ambazo watu wanaweza kuzifikia, kama ukumbi au kaunta."
+  },
+  "helpResistWhatTitle": {
+    "message": "Kinachofanya"
+  },
+  "helpResistWhat": {
+    "message": "Kwa kawaida, msogeo wowote wa kipanya husimamisha kuzungusha kwa sekunde 3. Ikiwashwa, inahitaji miondoko kadhaa ndani ya sekunde 2, kwa hiyo kugongwa kidogo au mkono unaopita hauleti athari yoyote."
+  },
+  "helpResistChangeTitle": {
+    "message": "Unapobadilisha kitu"
+  },
+  "helpResistChange": {
+    "message": "Sogeza kipanya kwa utulivu kwa muda. Kuzungusha kunasimama, na kinabaki kimesimama mradi unaendelea kukisogeza. Kisha tumia ukurasa kama kawaida."
+  },
+  "helpResistCursorTitle": {
+    "message": "Kielekezi kilichofichwa"
+  },
+  "helpResistCursor": {
+    "message": "Ukiwasha Ficha kielekezi, kugongwa mara moja hakuonyeshi kielekezi. Kinarudi wakati kusimamisha kunapoanza."
+  },
+  "helpRandomIntro": {
+    "message": "Athari ambazo Nasibu inaweza kuchagua. Orodha hii inaonekana tu wakati Nasibu imechaguliwa."
+  },
+  "helpRandomHowTitle": {
+    "message": "Jinsi inavyochagua"
+  },
+  "helpRandomHow": {
+    "message": "Kila athari iliyoteuliwa inaweza kucheza hadi mara mbili kabla ya athari zote zilizoteuliwa kucheza mara moja. Kisha duru mpya inaanza. Athari ile ile haichezi mara mbili mfululizo wakati kuna chaguo jingine."
+  },
+  "helpRandomOneTitle": {
+    "message": "Angalau moja"
+  },
+  "helpRandomOne": {
+    "message": "Nasibu inahitaji athari moja, kwa hiyo kisanduku cha mwisho hakiwezi kuondolewa. Hakuna inaacha Milango miwili pekee ikiwa imeteuliwa, isipokuwa athari moja tayari ndiyo pekee iliyoteuliwa."
+  },
+  "helpDisplayIntro": {
+    "message": "Skrini inavyofanya kazi wakati wa kuzungusha."
+  },
+  "helpDisplayAwake": {
+    "message": "Inazuia skrini isilale wakati kuzungusha kumewashwa."
+  },
+  "helpDisplayFull": {
+    "message": "Inafanya dirisha liwe skrini nzima unapobonyeza Anza, au Anza kivinjari kinapofunguliwa kikiianzisha. Ukiondoka kwenye skrini nzima skrini ikiwa imesitishwa, Cheza huirudisha."
+  },
+  "helpDisplayStartup": {
+    "message": "Chrome inapofunguka, kuzungusha kunaanza kwenye dirisha lililo na mwelekeo. Preset uliyohifadhi au kupakia mwisho inatumika kwanza. Bila preset, inaanza na mipangilio iliyopo kwenye kompyuta hii. Ni muhimu kwa skrini za ukumbi na NOC zinazoanzishwa upya kwa masasisho."
+  },
+  "helpDisplayCursor": {
+    "message": "Inaficha kielekezi kwenye ukurasa wakati wa kuzungusha, hadi usogeze kipanya au ubonyeze kitufe. Inafanya kazi tu kwenye dirisha la skrini nzima."
+  },
+  "helpDisplayWhite": {
+    "message": "Rangi nyuma ya picha au video, na mapengo ya mabadiliko ya Flip na Cube. Rangi yako inaweza kuandikwa, kama #3a7d8c. Nyeusi ndiyo chaguo-msingi. Dirisha na skrini nzima hutumia rangi ile ile."
+  },
+  "helpPopupImageBg": {
+    "message": "Rangi nyuma ya picha au video, na mapengo ya mabadiliko ya Flip na Cube."
+  },
+  "helpDisplayMute": {
+    "message": "Kuzungusha kukiwashwa, inazima sauti ya kila kichupo kwenye dirisha la kuzungusha, ikiwemo vichupo vilivyofunguliwa baadaye. Simamisha inawasha sauti ya vichupo ambavyo mpangilio huu uliviziima. Kichupo ulichokizima mwenyewe kitabaki kimezimwa."
+  },
+  "helpTabsIntro": {
+    "message": "Chagua kurasa ambazo skrini hii inaonyesha, na kila moja inakaa kwa muda gani."
+  },
+  "helpTabsListTitle": {
+    "message": "Orodha"
+  },
+  "helpTabsList": {
+    "message": "Inaanza na kurasa za wavuti zilizo wazi sasa. Kuzungusha kinaendelea kutumia kila kichupo kwenye dirisha hadi ubadilishe orodha. Baada ya hapo, kinatumia kurasa hizi pekee, kwa mpangilio huu, na kinafungua tena kurasa zozote zilizofungwa wakati kuzungusha kumewashwa."
+  },
+  "helpTabsOrderTitle": {
+    "message": "Mpangilio"
+  },
+  "helpTabsOrder": {
+    "message": "Buruta nukta upande wa kushoto wa safu ili kusogeza ukurasa huo juu au chini. Nukta ikiwa imechaguliwa, vitufe vya mshale juu na chini pia vinaisogeza. Kuzungusha kunafuata mpangilio huu, kuanzia juu hadi chini, kisha kinaanza upya. Vichupo kwenye kivinjari vinasogea kufuata. Bofya nambari mara mbili, au ichague na ubonyeze Enter, ili kuandika mahali papya."
+  },
+  "helpTabsTimeTitle": {
+    "message": "Muda"
+  },
+  "helpTabsTime": {
+    "message": "Muda usiojazwa unatumia sekunde zilizo juu. Andika nambari ili ukurasa huo ukae kwa muda tofauti. Kurasa zenye anwani sawa zinashiriki safu moja."
+  },
+  "zoomFor": {
+    "message": "Kuza $TITLE$, $PERCENT$",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      },
+      "percent": {
+        "content": "$2"
+      }
+    }
+  },
+  "zoomDefault": {
+    "message": "Tumia chaguo-msingi"
+  },
+  "zoomNote": {
+    "message": "Inatumika tu wakati dirisha hili linabadilisha. Ukuzaji wa Chrome kwa tovuti haubadilishwi."
+  },
+  "zoomMedia": {
+    "message": "Picha na video zinawekwa sawa na skrini."
+  },
+  "helpTabsZoomTitle": {
+    "message": "Ukuzaji"
+  },
+  "helpTabsZoom": {
+    "message": "Chagua \"Weka ukuzaji kwa kila ukurasa\" kwa ukuzaji wa kila ukurasa. 100% huuacha ukuzaji wa Chrome. Kurasa mbili za tovuti moja zinaweza kuwa na ukubwa tofauti. (Chrome haiwezi kufanya hivi peke yake) Ukuzaji wa Chrome kwa tovuti haubadilishwi."
+  },
+  "guideZoom": {
+    "message": "Washa *Weka ukuzaji kwa kila ukurasa* ili kuonyesha kitufe cha ukuzaji kwenye kila safu. Kuizima huacha vipimo vilivyohifadhiwa na kutumia ukuzaji wa Chrome hadi uwashe tena. Kitufe cha ukuzaji kwenye mstari kinaamua ukubwa wa ukurasa unapoonekana wakati unabadilishwa. 100% huuacha ukurasa kwenye ukuzaji wa Chrome. Kurasa mbili za tovuti moja zinaweza kuwa na ukubwa tofauti. Kusimamisha hurudisha kila ukurasa. Picha au video haina kitufe cha ukuzaji, kwa sababu zinawekwa sawa na skrini."
+  },
+  "helpTabsAddTitle": {
+    "message": "Kuongeza na kuondoa"
+  },
+  "helpTabsAdd": {
+    "message": "Ongeza inapokea anwani ya wavuti. Bofya mara mbili anwani kwenye safu ili kuibadilisha. Kitufe cha picha kinaongeza picha (JPEG, PNG, GIF, au WebP, hadi MB 30) au video (MP4, MOV, au WebM, hadi dakika 1, MB 400, na 4K). Nakala hubaki kwenye kompyuta hii. Jina sawa la faili ni safu moja, na iliyochaguliwa mwisho ndiyo inayoonekana. Ondoa inafuta safu hiyo na kufunga kichupo chake. Kitufe cha picha kwenye safu ya picha au video kinabadilisha faili hiyo, hata ikifanya kazi."
+  },
+  "helpTabsImageTitle": {
+    "message": "Picha inaonyeshwa vipi"
+  },
+  "helpTabsImage": {
+    "message": "Picha kubwa kuliko dirisha inapunguzwa mpaka itoshe, iwe skrini nzima au la. Picha ndogo inabaki na ukubwa wake na inakaa katikati. Picha pana ina rangi ya mandhari juu na chini. Picha ndefu ina rangi ya mandhari pembeni."
+  },
+  "helpTabsSavedTitle": {
+    "message": "Kinachohifadhiwa"
+  },
+  "helpTabsSaved": {
+    "message": "Mabadiliko ya kwanza yenye anwani ya wavuti yanauliza kabla anwani hiyo kuhifadhiwa. Anwani na majina ya faili za picha zinabaki kwenye kompyuta hii na hazitumwi popote. Kuondoa kiendelezi kunazifuta. Haifuti faili ya picha yenyewe. Kuondoa kiendelezi pia kunafuta nakala za picha na video."
+  },
+  "helpHoursIntro": {
+    "message": "Endesha wakati wa saa zilizowekwa pekee, kama saa za kazi kwa skrini ya ukumbi."
+  },
+  "helpHoursOutsideTitle": {
+    "message": "Nje ya saa"
+  },
+  "helpHoursOutside": {
+    "message": "Skrini inafifia hadi nyeusi na kuzungusha kunasimama. Chrome haiwezi kuzima kifuatilizi, kwa hiyo inaonyesha nyeusi."
+  },
+  "helpHoursDayTitle": {
+    "message": "Kila siku"
+  },
+  "helpHoursDay": {
+    "message": "Kila siku ina swichi na nyakati zake, kama Jumamosi fupi na Jumapili iliyofungwa. Siku iliyozimwa inabaki imezimwa."
+  },
+  "helpHoursMidnightTitle": {
+    "message": "Baada ya usiku wa manane"
+  },
+  "helpHoursMidnight": {
+    "message": "Muda wa kumaliza lazima uwe baada ya muda wa kuanza. Kumaliza saa 00:00 kunamaanisha hadi usiku wa manane, na siku inayofuata inaanza saa 00:00 ili iendelee. Zote mbili kuwa 00:00 zinamaanisha siku nzima hiyo. 08:00 hadi 08:00 si dirisha la muda."
+  },
+  "helpHoursWorkTitle": {
+    "message": "Unapofanya kazi kwenye kompyuta"
+  },
+  "helpHoursWork": {
+    "message": "Sogeza kipanya au bonyeza kitufe na ukurasa unarudi. Ukiwasha Puuza miondoko ya kipanya isiyokusudiwa, inahitaji msogeo thabiti badala ya kugongwa mara moja. Kuzungusha kunabaki kimezimwa. Baada ya sekunde 60 bila ingizo, skrini inarudi kuwa nyeusi."
+  },
+  "helpHoursBeginTitle": {
+    "message": "Saa zinapoanza"
+  },
+  "helpHoursBegin": {
+    "message": "Kila kichupo kinapakiwa upya, skrini inafifia kurudi, na kuzungusha kunaendelea."
+  },
+  "helpPresetsIntro": {
+    "message": "Weka nakala yenye jina ya kila mpangilio kwenye ukurasa huu."
+  },
+  "helpPresetsSavedTitle": {
+    "message": "Kinachohifadhiwa"
+  },
+  "helpPresetsSaved": {
+    "message": "Sekunde, mpito na urefu wake, orodha ya Nasibu iliyoteuliwa, Skrini, Saa za kazi, na orodha iliyohifadhiwa ya Vichupo pamoja na muda wowote. Haikumbuki kama kuzungusha kumewashwa, wala kinaendesha dirisha lipi. Kunyamazisha na zoom ya kila safu pia vinahifadhiwa."
+  },
+  "helpPresetsActionsTitle": {
+    "message": "Hifadhi, pakia, futa"
+  },
+  "helpPresetsActions": {
+    "message": "Hifadhi preset inahifadhi mipangilio kama ilivyo sasa. Kuhifadhi jina lilelile kunabadilisha preset hiyo. Pakia inaitumia. Futa inaondoa preset na kuacha mipangilio ya sasa kama ilivyo. Chagua Hakuna kisha Pakia ili kufuta preset inayotumika unapoanzisha."
+  },
+  "helpPresetsFileTitle": {
+    "message": "Faili za presets"
+  },
+  "helpPresetsFile": {
+    "message": "Hifadhi kwenye faili inapakua mipangilio hii kama faili ya YAML inayoitwa kwa jina la preset uliloandika au kuchagua. Pakia kutoka kwenye faili inasoma faili uliyochagua, inaitumia, na kuihifadhi kwenye orodha ya presets chini ya jina lililo kwenye faili, ili ibaki baada ya kuanzisha upya. Preset isiyo na jina inatumia jina lake la faili. Preset yenye jina lilelile inabadilishwa. Faili uliyoshahifadhi inabaki pale ulipoiweka hata kiendelezi kikiondolewa. Faili yenye anwani za kurasa inauliza kabla anwani ya kwanza kuhifadhiwa."
+  },
+  "helpPresetsWhereTitle": {
+    "message": "Mahali inapobaki"
+  },
+  "helpPresetsWhere": {
+    "message": "Presets zinabaki kwenye kompyuta hii na hazitumwi popote. Ile uliyoihifadhi au kuipakia mwisho ndiyo inayotumiwa na Anza kivinjari kinapofunguliwa. Preset yenye anwani za kurasa inauliza kabla anwani ya kwanza kuhifadhiwa, kama Vichupo vinavyofanya."
+  },
+  "missingTitle": {
+    "message": "Baadhi ya faili hazipo tena kwenye kompyuta hii"
+  },
+  "missingIntro": {
+    "message": "Mpangilio bado utapakiwa. Skrini inaruka faili hizi mpaka uziongeze tena."
+  },
+  "missingProceed": {
+    "message": "Endelea"
+  },
+  "tabFileMissing": {
+    "message": "Haipo. Inarukwa mpaka uiongeze tena."
+  },
+  "guideAdvPresetsMissing": {
+    "message": "Ikiwa picha au video katika mpangilio huo haipo tena kwenye kompyuta hii, Pakia inaorodhesha majina ya faili. Endelea inapakia mpangilio. Safu inaalamishwa, na skrini inaruka faili hiyo mpaka uiongeze tena. Kitufe cha picha kwenye safu hiyo, au kile karibu na *Ongeza*, kinanakili faili unayochagua mahali pake."
+  },
+  "guideLimitsHealTitle": {
+    "message": "Kujirekebisha"
+  },
+  "guideLimitsHealPages": {
+    "message": "Ukurasa usiopakiwa unarukwa, na safu yake inaalamishwa. Skrini inajaribu ukurasa huo tena na kuuonyesha ukishapakiwa."
+  },
+  "guideLimitsHealFiles": {
+    "message": "Picha au video inanakiliwa unapoongeza, na skrini inaendelea kutumia nakala hiyo. Kufuta faili asili wakati onyesho linaendelea hakubadilishi onyesho. Nakala iliyohifadhiwa ikikosekana, slaidi inarukwa na safu inaalamishwa. Tumia kitufe cha picha kwenye safu hiyo, au kile karibu na *Ongeza*, kurejesha picha au video iliyoharibika."
+  },
+  "guideLimitsUpgradeTitle": {
+    "message": "Wakati wa kubadilisha kifaa"
+  },
+  "guideLimitsUpgrade": {
+    "message": "Kiendelezi hiki kinaendesha dirisha moja la Chrome kwenye kompyuta moja. Hakisimamii skrini nyingi kutoka sehemu moja, hakiandiki kumbukumbu, na hakitumi arifa. Kinafaa ukuta wa dashibodi, ukumbi au chumba cha mapumziko, na menyu rahisi ya picha: kurasa hubaki zikiwa zimeingia kwenye mashine hiyo, picha hubaki kwenye kompyuta hiyo, na saa pamoja na mpangilio mmoja zinatosha kwa skrini hiyo moja. Skrini zinazohitaji ufuatiliaji wa mbali na kumbukumbu, au usimamizi wa kati, zinahitaji kifaa kingine."
+  },
+  "replaceFile": {
+    "message": "Badilisha $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "editAddress": {
+    "message": "Bofya mara mbili kubadilisha anwani hii."
+  },
+  "addressOnList": {
+    "message": "Anwani hiyo ipo tayari kwenye orodha."
+  },
+  "usingEvery": {
+    "message": "Inatumia vichupo vyote vilivyo wazi. Hakuna kilichohifadhiwa."
+  },
+  "accessTitle": {
+    "message": "Hatua moja zaidi"
+  },
+  "accessWhy": {
+    "message": "Ili kuongeza mipito na kusimama kidogo unaposogeza kipanya, Chrome inahitaji idhini yako. Bofya Ruhusu kwenye skrini inayofuata."
+  },
+  "accessPrivate": {
+    "message": "Hakuna kinachotoka kwenye kompyuta yako."
+  },
+  "accessContinue": {
+    "message": "Endelea"
+  },
+  "accessLater": {
+    "message": "Si sasa"
+  }
+}

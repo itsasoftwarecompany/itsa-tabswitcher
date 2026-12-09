@@ -1,0 +1,1234 @@
+{
+  "extName": {
+    "message": "Itsa Tab Switcher"
+  },
+  "extDesc": {
+    "message": "Przełącza karty jednego okna Chrome według czasu, z przejściami i godzinami pracy. Do ścian NOC, holi i ekranów kioskowych."
+  },
+  "optionsTitle": {
+    "message": "Opcje zaawansowane - Itsa Tab Switcher"
+  },
+  "seconds": {
+    "message": "Sekundy"
+  },
+  "oneSecondMore": {
+    "message": "Jedna sekunda więcej"
+  },
+  "oneSecondLess": {
+    "message": "Jedna sekunda mniej"
+  },
+  "transition": {
+    "message": "Przejście"
+  },
+  "transitionLength": {
+    "message": "Długość przejścia"
+  },
+  "halfSecondMore": {
+    "message": "Pół sekundy więcej"
+  },
+  "halfSecondLess": {
+    "message": "Pół sekundy mniej"
+  },
+  "keepAwake": {
+    "message": "Nie usypiaj ekranu"
+  },
+  "fullscreenOnStart": {
+    "message": "Pełny ekran przy starcie"
+  },
+  "hideCursor": {
+    "message": "Ukryj kursor"
+  },
+  "whiteImageBg": {
+    "message": "Białe tło za obrazami i wideo."
+  },
+  "whiteImageBgDefault": {
+    "message": "(domyślnie czarne)"
+  },
+  "imageBg": {
+    "message": "Kolor tła"
+  },
+  "bgCustom": {
+    "message": "Własny"
+  },
+  "bgCustomCode": {
+    "message": "Kod koloru"
+  },
+  "bgCustomInvalid": {
+    "message": "Wpisz kolor, na przykład #3a7d8c."
+  },
+  "bg_black": {
+    "message": "Czarny"
+  },
+  "bg_charcoal": {
+    "message": "Grafit"
+  },
+  "bg_dark_gray": {
+    "message": "Ciemnoszary"
+  },
+  "bg_gray": {
+    "message": "Szary"
+  },
+  "bg_light_gray": {
+    "message": "Jasnoszary"
+  },
+  "bg_white": {
+    "message": "Biały"
+  },
+  "bg_navy": {
+    "message": "Granatowy"
+  },
+  "bg_dark_blue": {
+    "message": "Ciemnoniebieski"
+  },
+  "bg_teal": {
+    "message": "Morski"
+  },
+  "bg_forest": {
+    "message": "Leśna zieleń"
+  },
+  "bg_olive": {
+    "message": "Oliwkowy"
+  },
+  "bg_brown": {
+    "message": "Brązowy"
+  },
+  "bg_red": {
+    "message": "Czerwony"
+  },
+  "bg_maroon": {
+    "message": "Bordowy"
+  },
+  "bg_plum": {
+    "message": "Śliwkowy"
+  },
+  "bg_sky": {
+    "message": "Błękitny"
+  },
+  "bg_mint": {
+    "message": "Miętowy"
+  },
+  "bg_sage": {
+    "message": "Szałwiowy"
+  },
+  "bg_sand": {
+    "message": "Piaskowy"
+  },
+  "bg_cream": {
+    "message": "Kremowy"
+  },
+  "bg_peach": {
+    "message": "Brzoskwiniowy"
+  },
+  "bg_rose": {
+    "message": "Różowy"
+  },
+  "bg_lavender": {
+    "message": "Lawendowy"
+  },
+  "bg_steel": {
+    "message": "Stalowy"
+  },
+  "requiresFullscreen": {
+    "message": "(wymaga pełnego ekranu)"
+  },
+  "start": {
+    "message": "Uruchom"
+  },
+  "stop": {
+    "message": "Zatrzymaj"
+  },
+  "advancedOptions": {
+    "message": "Opcje zaawansowane"
+  },
+  "switching": {
+    "message": "Przełączanie"
+  },
+  "helpSwitching": {
+    "message": "Pomoc: Przełączanie"
+  },
+  "secondsOnEach": {
+    "message": "Sekundy na każdej karcie"
+  },
+  "defaultSeconds": {
+    "message": "Domyślne sekundy"
+  },
+  "helpTransition": {
+    "message": "Pomoc: Przejście"
+  },
+  "helpImageBg": {
+    "message": "Pomoc: Kolor tła"
+  },
+  "fx_none": {
+    "message": "Brak"
+  },
+  "fx_random": {
+    "message": "Losowo"
+  },
+  "fx_barn_doors": {
+    "message": "Drzwi dwuskrzydłowe"
+  },
+  "fx_blinds": {
+    "message": "Żaluzje"
+  },
+  "fx_blur_fade": {
+    "message": "Rozmycie i zanik"
+  },
+  "fx_clock": {
+    "message": "Zegar"
+  },
+  "fx_cube": {
+    "message": "Sześcian"
+  },
+  "fx_diamonds": {
+    "message": "Romb"
+  },
+  "fx_dissolve": {
+    "message": "Rozpuszczenie"
+  },
+  "fx_door": {
+    "message": "Drzwi"
+  },
+  "fx_fade_black": {
+    "message": "Przez czerń"
+  },
+  "fx_fade_white": {
+    "message": "Przez biel"
+  },
+  "fx_fall": {
+    "message": "Opadanie"
+  },
+  "fx_flip": {
+    "message": "Odwrócenie"
+  },
+  "fx_iris": {
+    "message": "Przysłona"
+  },
+  "fx_pinch_whirl": {
+    "message": "Ściśnięcie i wir"
+  },
+  "fx_push_left": {
+    "message": "Pchnięcie w lewo"
+  },
+  "fx_push_right": {
+    "message": "Pchnięcie w prawo"
+  },
+  "fx_push_up": {
+    "message": "Pchnięcie w górę"
+  },
+  "fx_shutters": {
+    "message": "Okiennice"
+  },
+  "fx_slide_left": {
+    "message": "Wjazd z lewej"
+  },
+  "fx_slide_right": {
+    "message": "Wjazd z prawej"
+  },
+  "fx_slide_up": {
+    "message": "Wjazd z dołu"
+  },
+  "fx_slow_zoom": {
+    "message": "Powolne zbliżenie"
+  },
+  "fx_split": {
+    "message": "Rozdzielenie"
+  },
+  "fx_squares": {
+    "message": "Kwadraty"
+  },
+  "fx_swipe_down": {
+    "message": "Zasunięcie w dół"
+  },
+  "fx_swipe_left": {
+    "message": "Zasunięcie w lewo"
+  },
+  "fx_swipe_right": {
+    "message": "Zasunięcie w prawo"
+  },
+  "fx_swipe_up": {
+    "message": "Zasunięcie w górę"
+  },
+  "fx_zoom_in": {
+    "message": "Przybliżenie"
+  },
+  "fx_zoom_out": {
+    "message": "Oddalenie"
+  },
+  "reloadLeave": {
+    "message": "Odśwież każdą kartę po jej opuszczeniu"
+  },
+  "reloadHintOn": {
+    "message": "(utrzymuje strony w aktualnej wersji)"
+  },
+  "reloadHintOff": {
+    "message": "(włączone domyślnie przy przejściach)"
+  },
+  "resistMouse": {
+    "message": "Odrzucaj przypadkowy ruch myszy"
+  },
+  "helpResist": {
+    "message": "Pomoc: Odrzucaj przypadkowy ruch myszy"
+  },
+  "randomHeading": {
+    "message": "Losowo wybiera spośród"
+  },
+  "randomAtLeast": {
+    "message": "(co najmniej jeden)"
+  },
+  "helpRandom": {
+    "message": "Pomoc: Losowo wybiera spośród"
+  },
+  "poolAll": {
+    "message": "Wszystkie"
+  },
+  "poolNone": {
+    "message": "Żadne"
+  },
+  "display": {
+    "message": "Ekran"
+  },
+  "helpDisplay": {
+    "message": "Pomoc: Ekran"
+  },
+  "startOnStartup": {
+    "message": "Uruchom przy starcie przeglądarki"
+  },
+  "muteWindow": {
+    "message": "Wycisz okno"
+  },
+  "tabs": {
+    "message": "Karty"
+  },
+  "helpTabs": {
+    "message": "Pomoc: Karty"
+  },
+  "tabHintOpen": {
+    "message": "To strony otwarte teraz. Przeciągnij kropki albo kliknij dwukrotnie liczbę, aby zmienić kolejność. Pusty czas używa sekund z góry. Zmiana tej listy ją zapisuje, a przełączanie korzysta potem tylko z tych stron. Kliknij dwukrotnie adres, aby go zmienić."
+  },
+  "tabHintSaved": {
+    "message": "Przełączanie używa tylko tych stron, w tej kolejności. Przeciągnij kropki albo kliknij dwukrotnie liczbę, aby zmienić kolejność. Zamknięcie karty usuwa tę stronę. Pusty czas używa sekund z góry. Kliknij dwukrotnie adres, aby go zmienić."
+  },
+  "tabPageOf": {
+    "message": "$PAGE$ z $COUNT$",
+    "placeholders": {
+      "page": {
+        "content": "$1"
+      },
+      "count": {
+        "content": "$2"
+      }
+    }
+  },
+  "tabPagePrev": {
+    "message": "Poprzednia"
+  },
+  "tabPageNext": {
+    "message": "Następna"
+  },
+  "consentTitle": {
+    "message": "Zapisać te adresy stron na tym komputerze?"
+  },
+  "consentBody": {
+    "message": "Aby otworzyć te strony ponownie po restarcie lub aktualizacji Chrome, Itsa Tab Switcher zapisuje każdy adres z tej listy."
+  },
+  "consentNoQuery": {
+    "message": "Bez części po znaku zapytania"
+  },
+  "consentStays": {
+    "message": "Zostaje na tym komputerze i nigdy nie jest nigdzie wysyłany"
+  },
+  "consentClear": {
+    "message": "Użyj wszystkich otwartych kart czyści listę na ekranie. Usuń, w Szablonach, usuwa jedną zapisaną konfigurację. Usunięcie rozszerzenia kasuje jedno i drugie"
+  },
+  "consentFile": {
+    "message": "Zapisz do pliku pobiera kopię. Rozszerzenie nie wysyła tego pliku, a usunięcie rozszerzenia go nie kasuje"
+  },
+  "allow": {
+    "message": "Zezwól"
+  },
+  "cancel": {
+    "message": "Anuluj"
+  },
+  "pageAddress": {
+    "message": "Adres strony"
+  },
+  "add": {
+    "message": "Dodaj"
+  },
+  "addImage": {
+    "message": "Dodaj obraz"
+  },
+  "useEveryTab": {
+    "message": "Użyj wszystkich otwartych kart"
+  },
+  "hoursTitle": {
+    "message": "Godziny pracy"
+  },
+  "helpHours": {
+    "message": "Pomoc: Godziny pracy"
+  },
+  "hoursOnly": {
+    "message": "Działaj tylko w ustawionych godzinach"
+  },
+  "hoursHint": {
+    "message": "Godzina końca musi być późniejsza niż początek. Obie o 00:00 oznaczają cały dzień. Aby przejść przez północ, zakończ jeden dzień o 00:00 i zacznij następny o 00:00."
+  },
+  "hoursOrder": {
+    "message": "Godzina końca musi być późniejsza niż początek. Na cały dzień ustaw obie na 00:00. Aby przejść przez północ, zakończ ten dzień o 00:00 i zacznij następny o 00:00."
+  },
+  "endLater": {
+    "message": "Koniec musi być późniejszy niż początek. Na cały dzień ustaw obie na 00:00."
+  },
+  "allDay": {
+    "message": "Cały dzień"
+  },
+  "untilMidnight": {
+    "message": "Do północy"
+  },
+  "hoursTo": {
+    "message": "do"
+  },
+  "dayFrom": {
+    "message": "$NAME$ od",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "dayTo": {
+    "message": "$NAME$ do",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "minutesLater": {
+    "message": "$LABEL$: 15 minut później",
+    "placeholders": {
+      "label": {
+        "content": "$1"
+      }
+    }
+  },
+  "minutesEarlier": {
+    "message": "$LABEL$: 15 minut wcześniej",
+    "placeholders": {
+      "label": {
+        "content": "$1"
+      }
+    }
+  },
+  "presets": {
+    "message": "Szablony"
+  },
+  "helpPresets": {
+    "message": "Pomoc: Szablony"
+  },
+  "presetsHint": {
+    "message": "Zapisz wszystkie ustawienia tej strony pod nazwą i wczytaj je później. Szablony zostają na tym komputerze. Zapisz do pliku pobiera nazwany szablon albo wpisaną nazwę jako plik YAML. Wczytaj z pliku stosuje go i dodaje do listy."
+  },
+  "presetNamePh": {
+    "message": "Nazwa szablonu"
+  },
+  "presetName": {
+    "message": "Nazwa szablonu"
+  },
+  "savePreset": {
+    "message": "Zapisz szablon"
+  },
+  "savedPresets": {
+    "message": "Zapisane szablony"
+  },
+  "load": {
+    "message": "Wczytaj"
+  },
+  "delete": {
+    "message": "Usuń"
+  },
+  "saveToFile": {
+    "message": "Zapisz do pliku"
+  },
+  "loadFromFile": {
+    "message": "Wczytaj z pliku"
+  },
+  "about": {
+    "message": "Informacje"
+  },
+  "aboutBody": {
+    "message": "Przejścia są do stron, które stoją w miejscu, takich jak pulpity i oznakowanie. Strona, która się rusza albo wygląda inaczej po odświeżeniu, może migać. Przy wybranym przejściu każda karta odświeża się po jej opuszczeniu. Ruch myszy albo klawisz wstrzymuje przełączanie na 3 sekundy."
+  },
+  "guideTitle": {
+    "message": "Jak używać Itsa Tab Switcher"
+  },
+  "guideTocTitle": {
+    "message": "Spis treści"
+  },
+  "guideQuickTitle": {
+    "message": "Szybki start"
+  },
+  "guideStartingTitle": {
+    "message": "Gdy się zaczyna"
+  },
+  "guideLead": {
+    "message": "Itsa Tab Switcher pokazuje strony jednego okna Chrome, jedną po drugiej. Użyj go do ściany pulpitów, holu albo pokoju socjalnego, albo prostego menu ze zdjęć."
+  },
+  "guideStartTitle": {
+    "message": "Uruchom go"
+  },
+  "guideStep1": {
+    "message": "Otwórz strony, które ten ekran ma pokazywać, i zaloguj się do każdej."
+  },
+  "guideStep2": {
+    "message": "Kliknij ikonę Itsa Tab Switcher."
+  },
+  "guideStep3": {
+    "message": "Ustaw *Sekundy*. 10 to dobry początek."
+  },
+  "guideStep4": {
+    "message": "Włącz *Nie usypiaj ekranu*, żeby ekran nie zasnął."
+  },
+  "guideStep5": {
+    "message": "Na ścianę albo do holu włącz też *Pełny ekran przy starcie* i *Ukryj kursor*."
+  },
+  "guideStep6": {
+    "message": "Kliknij *Uruchom*. Ikona pokazuje zielone ON. Kliknij ikonę jeszcze raz, a potem *Zatrzymaj*, gdy skończysz. Gdy pierwszy raz klikniesz *Uruchom*, krótka notka wyjaśni dostęp, o który Chrome zapyta za chwilę. Wybierz *Dalej*, a potem *Zezwól* w Chrome."
+  },
+  "guideAccess": {
+    "message": "Bez tego dostępu Itsa Tab Switcher nie może przełączać kart. Jeśli wybierzesz *Nie teraz* albo odmówisz w Chrome, nic się nie uruchomi, a kolejne *Uruchom* zapyta ponownie. Rozszerzenie używa tego dostępu tylko na stronach w przełączanym oknie i nic nie opuszcza tego komputera."
+  },
+  "guidePause": {
+    "message": "Porusz myszą albo naciśnij klawisz, a ekran stanie na 3 sekundy, żeby ktoś mógł użyć komputera. Dopóki korzystasz z komputera, pozostaje wstrzymany. Gdy skończysz, nie ruszaj myszy ani klawiatury, a wtedy jedzie dalej na stronie, która była."
+  },
+  "guideControls": {
+    "message": "Gdy ekran jest wstrzymany, w prawym dolnym rogu widać Poprzednia, Następna, Pauza i Odtwórz. Pauza zostawia tę stronę do wybrania Odtwórz. Poprzednia i Następna przeskakują o jedną stronę, bez animacji, i zostają wstrzymane."
+  },
+  "guideTransition": {
+    "message": "*Przejście* to animacja między stronami. Przejścia najlepiej sprawdzają się na stronach statycznych, pulpitach, obrazach i wideo. Jeśli masz strony z dynamiczną treścią, zostaw *Brak*, żeby zmiana była od razu."
+  },
+  "guidePagesTitle": {
+    "message": "Wybierz strony"
+  },
+  "guidePagesBody": {
+    "message": "Dopóki nie zmienisz listy, pierwsze 60 kart w oknie ma swoją kolej. Otwórz *Opcje zaawansowane*, odnośnik pod *Uruchom*, gdy ekran ma pokazywać stałą listę."
+  },
+  "guidePagesEdit": {
+    "message": "Dodaj stronę, usuń jedną przeciągnij wiersz albo kliknij dwukrotnie jego liczbę i wpisz nowe miejsce. Zostaw czas pusty, żeby użyć *Sekundy*. Wpisz liczbę, żeby ta strona została inny czas. Kliknij dwukrotnie adres, aby go zmienić."
+  },
+  "guidePagesAllow": {
+    "message": "Gdy pierwszy raz zapisujesz adres strony, wybierz *Zezwól*. Lista zostaje na tym komputerze."
+  },
+  "guidePictures": {
+    "message": "Przycisk obrazu obok *Dodaj* dodaje jeden obraz albo więcej (JPEG, PNG, GIF albo WebP) lub filmy (MP4, MOV albo WebM). Każdy plik ma własny wiersz. Duży obraz zmniejsza się, aż zmieści się na ekranie. Mały zostaje w swoim rozmiarze. Film zaczyna się od początku i nie zapętla się."
+  },
+  "guideReload": {
+    "message": "Dla pulpitu, który ma być aktualny, włącz *Odśwież każdą kartę po jej opuszczeniu*."
+  },
+  "guideLeaveTitle": {
+    "message": "Zostaw włączone"
+  },
+  "guideStartup": {
+    "message": "*Uruchom przy starcie przeglądarki*, w *Opcje zaawansowane*, uruchamia ekran ponownie, gdy Chrome się otwiera. Zapisz szablon, gdy ekran jest taki, jak chcesz. Tego używa start."
+  },
+  "guideHours": {
+    "message": "*Działaj tylko w ustawionych godzinach* ściemnia ekran poza tymi godzinami i przywraca go, gdy godziny się zaczynają."
+  },
+  "guideSound": {
+    "message": "*Wycisz okno*, jeśli strona ma dźwięk. Głośnik wiersza wycisza tylko tę stronę. Obraz nie ma głośnika, bo jest cichy. Film go zachowuje."
+  },
+  "guideResist": {
+    "message": "Jeśli ktoś może dosięgnąć ekranu, włącz *Odrzucaj przypadkowy ruch myszy*, żeby szturchnięcie go nie zatrzymało."
+  },
+  "guideFailed": {
+    "message": "Jeśli strona się nie ładuje, na przykład z powodu awarii sieci, ekran pomija ją i pokazuje następną. Co jakiś czas próbuje jeszcze raz i przywraca ją, gdy tylko się załaduje. Pominięta strona jest oznaczona na liście w sekcji *Opcje zaawansowane*."
+  },
+  "guideStartingPass": {
+    "message": "Gdy klikniesz *Uruchom* z *Przejście* innym niż *Brak*, ekran pokazuje każdą stronę raz i wraca do strony, od której zacząłeś. Róg strony mówi „Przygotowanie...”, dopóki to trwa. Potem strony zaczynają się zmieniać. Przy *Brak* zaczynają od razu."
+  },
+  "guideStartingStill": {
+    "message": "*Przejście* jest do stron, które stoją w miejscu, takich jak pulpity i menu. Strona, która się rusza albo wygląda inaczej po odświeżeniu, może migać. Każde przejście inne niż *Brak* odświeża stronę po jej opuszczeniu. *Brak* zostawia stronę w spokoju, chyba że włączone jest *Odśwież każdą kartę po jej opuszczeniu*."
+  },
+  "guideAdvOwn": {
+    "message": "Strona *Opcje zaawansowane* nigdy nie przychodzi na swoją kolej, więc możesz zostawić ją otwartą i zmieniać ustawienia, kiedy trzeba."
+  },
+  "guideAdvSwitch": {
+    "message": "*Przełączanie* to, jak długo zostaje każda strona i jak wygląda zmiana na następną."
+  },
+  "guideAdvSeconds": {
+    "message": "*Sekundy na każdej karcie* to czas każdej strony. Wiersz w *Karty* może dać jednej stronie własny czas."
+  },
+  "guideAdvTransition": {
+    "message": "*Przejście* to animacja między stronami. *Brak* to zmiana od razu. *Losowo* używa efektów, które zaznaczysz pod *Losowo wybiera spośród*. Zaznacz co najmniej jeden. ? obok *Przejście* może odtworzyć podgląd."
+  },
+  "guideAdvLength": {
+    "message": "*Długość przejścia* to, jak długo trwa ta animacja. Pole jest szare, dopóki wybrane jest *Brak*."
+  },
+  "guideAdvReload": {
+    "message": "*Odśwież każdą kartę po jej opuszczeniu* odświeża stronę, gdy ekran idzie dalej, żeby pulpit był aktualny. Przy wybranym przejściu strony i tak się tak odświeżają."
+  },
+  "guideAdvResist": {
+    "message": "*Odrzucaj przypadkowy ruch myszy* jest do ekranu, do którego ludzie mogą sięgnąć. Szturchnięcie nie zatrzymuje ekranu. Klawisz nadal zatrzymuje."
+  },
+  "guideAdvDisplay": {
+    "message": "*Ekran* to, co ekran robi, gdy działa. Te same pola są w menu ikony, poza *Uruchom przy starcie przeglądarki* i *Wycisz okno*, które są tylko tutaj."
+  },
+  "guideAdvAwake": {
+    "message": "*Nie usypiaj ekranu* nie daje ekranowi zasnąć."
+  },
+  "guideAdvFull": {
+    "message": "*Pełny ekran przy starcie* wypełnia ekran, gdy naciśniesz *Uruchom* i gdy ekran startuje razem z Chrome. Jeśli opuścisz pełny ekran, gdy ekran jest wstrzymany, *Odtwórz* przywraca go."
+  },
+  "guideAdvStartup": {
+    "message": "*Uruchom przy starcie przeglądarki* uruchamia ekran, gdy Chrome się otwiera. Używa szablonu, który ostatnio zapisałeś albo wczytałeś. Zapisz szablon ponownie po zmianie."
+  },
+  "guideAdvCursor": {
+    "message": "*Ukryj kursor* ukrywa wskaźnik, aż ktoś poruszy myszą albo naciśnie klawisz. Działa tylko na pełnym ekranie."
+  },
+  "guideAdvWhite": {
+    "message": "*Kolor tła* to kolor za obrazem lub wideo oraz luki w przejściach Flip i Cube. Przycisk pokazuje bieżący kolor; kliknij go, aby zmienić kolor. Można wpisać własny kolor, na przykład #3a7d8c. Czarny jest domyślny."
+  },
+  "guideAdvMute": {
+    "message": "*Wycisz okno* wycisza każdą stronę, gdy ekran działa. *Zatrzymaj* przywraca dźwięk. Strona, którą wyciszyłeś sam, zostaje cicha."
+  },
+  "guideAdvTabs": {
+    "message": "*Karty* to lista stron, które pokazuje ekran."
+  },
+  "guideAdvTabsList": {
+    "message": "Dopóki nie zmienisz listy, pierwsze 60 otwartych kart ma swoją kolej. Dodaj stronę, usuń jedną przeciągnij wiersz albo kliknij dwukrotnie jego liczbę i wpisz nowe miejsce, i lista się zapisuje. Za pierwszym razem wybierz *Zezwól*. Lista zostaje na tym komputerze. Zapisany adres pomija wszystko po znaku zapytania. Kliknij dwukrotnie adres, aby go zmienić."
+  },
+  "guideAdvTabsTime": {
+    "message": "Zostaw czas wiersza pusty, żeby użyć sekund u góry. Wpisz liczbę, żeby ta strona została inny czas."
+  },
+  "guideAdvTabsImage": {
+    "message": "Przycisk obrazu obok *Dodaj* dodaje jeden obraz albo więcej (JPEG, PNG, GIF albo WebP) lub filmy (MP4, MOV albo WebM). Każdy plik ma własny wiersz. Duży obraz zmniejsza się, aż się zmieści. Mały zostaje w swoim rozmiarze. Film zaczyna się od początku i nie zapętla się. Przycisk obrazu w tym wierszu albo ten obok *Dodaj* kopiuje wybrany plik na to miejsce. Przycisk obrazu w wierszu obrazu lub filmu zastępuje ten plik, także gdy działa."
+  },
+  "guideAdvTabsSound": {
+    "message": "Głośnik wiersza wycisza tę stronę. *Wycisz okno* pokazuje każdy wiersz jako wyciszony. Włączenie jednego wiersza wyłącza *Wycisz okno* i zostawia pozostałe wiersze wyciszone. Obraz nie ma sterowania dźwiękiem, bo jest cichy."
+  },
+  "guideAdvTabsReset": {
+    "message": "*Użyj wszystkich otwartych kart* czyści listę i wraca do tego, co jest otwarte. Nie usuwa szablonów."
+  },
+  "guideAdvHours": {
+    "message": "Użyj *Godziny pracy*, gdy ekran ma działać tylko przez część dnia."
+  },
+  "guideAdvHoursOn": {
+    "message": "Zaznacz *Działaj tylko w ustawionych godzinach*. Każdy dzień ma własny przełącznik oraz własny początek i koniec. Poza tymi godzinami ekran robi się czarny, aż godziny się zaczną. Ekran zostaje obudzony, gotowy, gdy godziny ruszają. Gdy zaczynają się godziny, wszystkie karty są wczytywane ponownie i przełączanie rusza dalej."
+  },
+  "guideAdvHoursWork": {
+    "message": "Porusz myszą albo naciśnij klawisz, a strona wraca, żeby dało się użyć komputera. Po minucie bez dotyku ekran znowu robi się czarny. Przy włączonej opcji *Odrzucaj przypadkowy ruch myszy* jedno szturchnięcie nie wystarczy."
+  },
+  "guideAdvHoursMidnight": {
+    "message": "Godzina końca musi być późniejsza niż początek. Obie o 00:00 oznaczają cały dzień. Aby przejść przez północ, zakończ jeden dzień o 00:00 i zacznij następny o 00:00."
+  },
+  "guideAdvPresets": {
+    "message": "Szablon to ta strona zapisana pod nazwą: czasy, przejście, pola ekranu, godziny i lista stron. Wyciszenie każdego wiersza także jest zapisywane."
+  },
+  "guideAdvPresetsUse": {
+    "message": "Wpisz nazwę i wybierz *Zapisz szablon*. *Wczytaj* przywraca to ustawienie. *Usuń* je usuwa i zostawia to, co jest na ekranie, bez zmian."
+  },
+  "guideAdvPresetsStartup": {
+    "message": "Szablon, który ostatnio zapisałeś albo wczytałeś, jest tym, którego używa *Uruchom przy starcie przeglądarki*."
+  },
+  "guideAdvPresetsNone": {
+    "message": "Wybierz *Brak*, a potem *Wczytaj*, aby wyczyścić szablon używany przy uruchomieniu."
+  },
+  "guideAdvPresetsFile": {
+    "message": "*Zapisz do pliku* pobiera kopię, którą możesz zabrać na inny komputer. *Wczytaj z pliku* przywraca tę kopię. Wybierz tam obrazy i filmy jeszcze raz. Logowania nie jadą razem."
+  },
+  "guideLimitsTitle": {
+    "message": "Ograniczenia"
+  },
+  "guideLimitsImagesTitle": {
+    "message": "Obrazy"
+  },
+  "guideLimitsTabs": {
+    "message": "Lista mieści do 60 kart albo stron. Obrazy i wideo liczą się do tych 60. Jeśli dodanie przekroczyłoby 60, nic z tego dodania nie trafia na listę. Bez zapisanej listy ekran używa pierwszych 60 kart w oknie. Czas wiersza może wynosić od 1 do 3600 sekund, czyli godzinę. Czas każdej strony ma ten sam zakres."
+  },
+  "guideLimitsImages": {
+    "message": "Obraz to plik JPEG, PNG, GIF albo WebP, do 30 MB. Plik większy, pusty albo innego typu nie jest dodawany. Dwa pliki o tej samej nazwie to jeden wiersz."
+  },
+  "guideLimitsVideo": {
+    "message": "Wideo to plik MP4, MOV albo WebM. Musi trwać minutę albo krócej, mieć 400 MB albo mniej i nie być większe niż 4K. MKV i AVI nie są przyjmowane, bo Chrome nie może ich odtworzyć."
+  },
+  "guideLimitsVideoTime": {
+    "message": "Sekundy wiersza wideo zaczynają się od długości klipu, zaokrąglonej w górę do pełnej sekundy, i nigdy nie przekraczają 60. Tę liczbę można obniżyć. Nie można jej podnieść ponad długość klipu."
+  },
+  "guideLimitsTransitionsTitle": {
+    "message": "Przejścia"
+  },
+  "guideLimitsTransitions": {
+    "message": "Przejścia najlepiej pasują do pulpitów, obrazów, wideo i statycznych stron. Ciężka strona, której treść wciąż się zmienia, może migać. Wybierz *Brak* dla takich stron."
+  },
+  "guideBackToTop": {
+    "message": "Wróć na górę"
+  },
+  "preview": {
+    "message": "Podgląd"
+  },
+  "transitionPreview": {
+    "message": "Podgląd przejścia"
+  },
+  "previewFrame": {
+    "message": "Podgląd przejścia"
+  },
+  "previewSelect": {
+    "message": "Przejście do podglądu"
+  },
+  "play": {
+    "message": "Odtwórz"
+  },
+  "previewLength": {
+    "message": "Odtwarza się z długością przejścia ustawioną w Przełączaniu."
+  },
+  "close": {
+    "message": "Zamknij"
+  },
+  "page1": {
+    "message": "Strona 1"
+  },
+  "page2": {
+    "message": "Strona 2"
+  },
+  "image": {
+    "message": "Obraz"
+  },
+  "video": {
+    "message": "Wideo"
+  },
+  "secondsOnTitle": {
+    "message": "Sekundy dla $TITLE$",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "zoomEach": {
+    "message": "Ustaw powiększenie dla każdej strony."
+  },
+  "secUnit": {
+    "message": "s"
+  },
+  "remove": {
+    "message": "Usuń"
+  },
+  "removeName": {
+    "message": "Usuń $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "muteName": {
+    "message": "Wycisz $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "unmuteName": {
+    "message": "Przywróć dźwięk $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "orderPlace": {
+    "message": "Pozycja $TITLE$. Kliknij dwukrotnie, aby wpisać nowe miejsce.",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "moveTitle": {
+    "message": "Przenieś $TITLE$. Przeciągnij albo użyj strzałek w górę i w dół.",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "noPresets": {
+    "message": "Nie ma jeszcze szablonów"
+  },
+  "namePreset": {
+    "message": "Nazwij szablon."
+  },
+  "updatedName": {
+    "message": "Zaktualizowano $NAME$.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "savedName": {
+    "message": "Zapisano $NAME$.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "loadedName": {
+    "message": "Wczytano $NAME$.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "loadedNone": {
+    "message": "Uruchomienie użyje ustawień, które już są na tym komputerze."
+  },
+  "savedFile": {
+    "message": "Zapisano $NAME$.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "nameBeforeFile": {
+    "message": "Nazwij szablon albo wybierz jeden, zanim zapiszesz plik."
+  },
+  "fileTooLarge": {
+    "message": "Ten plik jest za duży."
+  },
+  "fileNotConfig": {
+    "message": "Ten plik nie jest konfiguracją."
+  },
+  "imported": {
+    "message": "Zaimportowano"
+  },
+  "loadedReplaced": {
+    "message": "Wczytano $NAME$. Zastąpił szablon o tej nazwie.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "loadedListed": {
+    "message": "Wczytano $NAME$. Jest na liście szablonów.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "deletedName": {
+    "message": "Usunięto $NAME$.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "tabsListFailed": {
+    "message": "Chrome nie mógł wypisać kart w tym oknie."
+  },
+  "tabFailed": {
+    "message": "Strona nie działa. Ponowna próba w następnym obiegu."
+  },
+  "noPagesOpen": {
+    "message": "W tym oknie nie ma otwartych stron."
+  },
+  "noPagesListed": {
+    "message": "Na liście nie ma stron. Dodaj jedną poniżej."
+  },
+  "pickerFailed": {
+    "message": "Chrome nie mógł otworzyć wyboru pliku."
+  },
+  "fileUnreadable": {
+    "message": "Nie można odczytać $NAME$.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "thatFile": {
+    "message": "Ten plik"
+  },
+  "imageRejected": {
+    "message": "$NAME$: $PROBLEM$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "problem": {
+        "content": "$2"
+      }
+    }
+  },
+  "imageType": {
+    "message": "Użyj obrazu JPEG, PNG, GIF albo WebP."
+  },
+  "skippedOne": {
+    "message": "Pominięto jeszcze 1."
+  },
+  "skippedMany": {
+    "message": "Pominięto jeszcze $COUNT$.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "imagesFailed": {
+    "message": "Chrome nie mógł otworzyć tych obrazów."
+  },
+  "copyFailed": {
+    "message": "Chrome nie mógł zachować jego kopii."
+  },
+  "listAddDenied": {
+    "message": "To przekroczyłoby $COUNT$ stron, więc nie zostało dodane.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "listShows": {
+    "message": "Lista pokazuje pierwsze $COUNT$ stron.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "enterAddress": {
+    "message": "Wpisz adres strony, na przykład example.com."
+  },
+  "chooseImage": {
+    "message": "Wybierz plik obrazu."
+  },
+  "fileEmpty": {
+    "message": "Ten plik jest pusty."
+  },
+  "imageTooBig": {
+    "message": "Ten obraz ma ponad 30 MB."
+  },
+  "addMedia": {
+    "message": "Dodaj obraz lub wideo"
+  },
+  "mediaType": {
+    "message": "Użyj obrazu JPEG, PNG, GIF albo WebP lub wideo MP4, MOV albo WebM."
+  },
+  "videoTooBig": {
+    "message": "To wideo ma ponad 400 MB."
+  },
+  "videoTooLong": {
+    "message": "To wideo jest dłuższe niż 1 minuta."
+  },
+  "videoTooLarge": {
+    "message": "To wideo jest większe niż 4K."
+  },
+  "videoCantPlay": {
+    "message": "Chrome nie może odtworzyć tego wideo. Zapisz je jako MP4 i spróbuj ponownie."
+  },
+  "slideMissing": {
+    "message": "Ten slajd nie ma obrazu."
+  },
+  "slideAgain": {
+    "message": "Dodaj ten plik ponownie w Opcjach zaawansowanych."
+  },
+  "paused": {
+    "message": "Wstrzymano"
+  },
+  "controlPrev": {
+    "message": "Poprzednia strona"
+  },
+  "controlNext": {
+    "message": "Następna strona"
+  },
+  "controlHold": {
+    "message": "Pauza"
+  },
+  "controlPlay": {
+    "message": "Odtwórz"
+  },
+  "working": {
+    "message": "Przygotowanie..."
+  },
+  "helpSwitchingIntro": {
+    "message": "Jak długo każda karta zostaje na ekranie i jak wygląda zmiana między kartami."
+  },
+  "helpSwitchingSeconds": {
+    "message": "Od 1 do 3600. Ruch myszy albo klawisz wstrzymuje przełączanie na 3 sekundy. Potem pełny czas zaczyna się od nowa na bieżącej karcie."
+  },
+  "helpSwitchingTransition": {
+    "message": "Brak to natychmiastowe cięcie. Każdy inny wybór animuje zmianę. Przejścia najlepiej pasują do pulpitów, obrazów, wideo i statycznych stron. Ciężka strona, której treść wciąż się zmienia, może migać. Wybierz Brak dla takiej strony. Na własnych stronach Chrome, takich jak nowa karta, zmiana jest zawsze cięciem."
+  },
+  "helpSwitchingLength": {
+    "message": "Od 1 do 10 sekund, co 0,5. Wyszarzone, gdy wybrane jest Brak."
+  },
+  "helpSwitchingReload": {
+    "message": "Odświeża w tle kartę, którą właśnie opuszczono, żeby była aktualna, gdy wróci. Przy przejściu dzieje się to zawsze, bo ukryta karta inaczej mignęłaby ostatnią klatką przejścia."
+  },
+  "helpTransitionIntro": {
+    "message": "Jak wygląda zmiana z jednej karty na następną."
+  },
+  "helpTransitionNone": {
+    "message": "Natychmiastowe cięcie, bez animacji. Podgląd poniżej zaczyna od wybranego efektu albo od Drzwi dwuskrzydłowych, gdy wybrane jest Brak albo Losowo."
+  },
+  "helpPopupNone": {
+    "message": "Natychmiastowe cięcie, bez animacji."
+  },
+  "helpResistIntro": {
+    "message": "Do ekranów, do których ludzie mogą sięgnąć, takich jak hol albo lada."
+  },
+  "helpResistWhatTitle": {
+    "message": "Co robi"
+  },
+  "helpResistWhat": {
+    "message": "Zwykle każdy ruch myszy wstrzymuje przełączanie na 3 sekundy. Po włączeniu trzeba kilku ruchów w ciągu 2 sekund, więc szturchnięcie albo przechodząca ręka nic nie robi."
+  },
+  "helpResistChangeTitle": {
+    "message": "Zmiana czegoś"
+  },
+  "helpResistChange": {
+    "message": "Poruszaj myszą równo przez chwilę. Przełączanie się wstrzymuje i zostaje wstrzymane, dopóki ruszasz. Potem korzystaj ze strony jak zwykle."
+  },
+  "helpResistCursorTitle": {
+    "message": "Ukryty kursor"
+  },
+  "helpResistCursor": {
+    "message": "Przy włączonym Ukryj kursor jedno szturchnięcie zostawia wskaźnik ukryty. Wraca, gdy zaczyna się pauza."
+  },
+  "helpRandomIntro": {
+    "message": "Które efekty może wybrać Losowo. Tę listę widać tylko wtedy, gdy wybrano Losowo."
+  },
+  "helpRandomHowTitle": {
+    "message": "Jak wybiera"
+  },
+  "helpRandomHow": {
+    "message": "Każdy zaznaczony efekt może zagrać do dwóch razy, zanim każdy zaznaczony efekt zagra raz. Potem zaczyna się nowa runda. Ten sam efekt nie gra dwa razy z rzędu, gdy jest inny wybór."
+  },
+  "helpRandomOneTitle": {
+    "message": "Co najmniej jeden"
+  },
+  "helpRandomOne": {
+    "message": "Losowo potrzebuje jednego efektu, więc ostatniego pola nie da się odznaczyć. Żadne zostawia zaznaczone tylko Drzwi dwuskrzydłowe, chyba że jeden efekt jest już jedynym zaznaczonym."
+  },
+  "helpDisplayIntro": {
+    "message": "Jak zachowuje się ekran podczas przełączania."
+  },
+  "helpDisplayAwake": {
+    "message": "Nie pozwala ekranowi zasnąć, gdy przełączanie jest włączone."
+  },
+  "helpDisplayFull": {
+    "message": "Robi z okna pełny ekran po naciśnięciu Uruchom albo gdy uruchomi je Uruchom przy starcie przeglądarki. Jeśli opuścisz pełny ekran, gdy ekran jest wstrzymany, Odtwórz przywraca go."
+  },
+  "helpDisplayStartup": {
+    "message": "Gdy Chrome się otwiera, przełączanie zaczyna się w oknie, które ma fokus. Najpierw stosowany jest szablon zapisany albo wczytany jako ostatni. Bez szablonu startuje z ustawieniami, które już są na tym komputerze. Przydatne dla ekranów w holu i w NOC, które restartują się przy aktualizacjach."
+  },
+  "helpDisplayCursor": {
+    "message": "Ukrywa wskaźnik na stronie podczas przełączania, aż ruszysz myszą albo naciśniesz klawisz. Działa tylko w oknie na pełnym ekranie."
+  },
+  "helpDisplayWhite": {
+    "message": "Kolor za obrazem lub wideo oraz luki w przejściach Flip i Cube. Można wpisać własny kolor, na przykład #3a7d8c. Czarny jest domyślny. Okno i pełny ekran używają tego samego koloru."
+  },
+  "helpPopupImageBg": {
+    "message": "Kolor za obrazem lub wideo oraz luki w przejściach Flip i Cube."
+  },
+  "helpDisplayMute": {
+    "message": "Wycisza każdą kartę w przełączanym oknie, gdy przełączanie jest włączone, także karty otwarte później. Zatrzymaj przywraca dźwięk kartom wyciszonym przez to ustawienie. Karta wyciszona przez ciebie zostaje wyciszona."
+  },
+  "helpTabsIntro": {
+    "message": "Wybierz strony, które pokazuje ten ekran, i jak długo każda zostaje."
+  },
+  "helpTabsListTitle": {
+    "message": "Lista"
+  },
+  "helpTabsList": {
+    "message": "Zaczyna jako strony otwarte teraz. Przełączanie używa każdej karty w oknie, aż zmienisz listę. Potem używa tylko tych stron, w tej kolejności, i otwiera te, które zostaną zamknięte, gdy przełączanie jest włączone."
+  },
+  "helpTabsOrderTitle": {
+    "message": "Kolejność"
+  },
+  "helpTabsOrder": {
+    "message": "Przeciągnij kropki po lewej stronie wiersza, aby przesunąć tę stronę w górę albo w dół. Gdy kropki są zaznaczone, strzałki w górę i w dół też ją przesuwają. Przełączanie idzie w tej kolejności, od góry do dołu, i zaczyna od nowa. Karty w przeglądarce ustawiają się tak samo. Kliknij dwukrotnie liczbę albo zaznacz ją i naciśnij Enter, aby wpisać nowe miejsce."
+  },
+  "helpTabsTimeTitle": {
+    "message": "Czas"
+  },
+  "helpTabsTime": {
+    "message": "Pusty czas używa sekund z góry. Wpisz liczbę, aby ta strona została przez inny czas. Strony o tym samym adresie dzielą jeden wiersz."
+  },
+  "zoomFor": {
+    "message": "Powiększenie $TITLE$, $PERCENT$",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      },
+      "percent": {
+        "content": "$2"
+      }
+    }
+  },
+  "zoomDefault": {
+    "message": "Użyj domyślnego"
+  },
+  "zoomNote": {
+    "message": "Działa tylko wtedy, gdy to okno się przełącza. Własne powiększenie Chrome dla witryny się nie zmienia."
+  },
+  "zoomMedia": {
+    "message": "Obrazy i filmy są dopasowywane do ekranu."
+  },
+  "helpTabsZoomTitle": {
+    "message": "Powiększenie"
+  },
+  "helpTabsZoom": {
+    "message": "Wybierz „Ustaw powiększenie dla każdej strony”, aby ustawić powiększenie osobno. 100% zostawia powiększenie Chrome. Dwie strony tej samej witryny mogą mieć różny rozmiar. (Chrome nie potrafi tego sam) Własne powiększenie Chrome dla witryny się nie zmienia."
+  },
+  "guideZoom": {
+    "message": "Zaznacz *Ustaw powiększenie dla każdej strony*, aby pokazać przycisk powiększenia w każdym wierszu. Odznaczenie zostawia zapisane rozmiary i używa powiększenia Chrome, aż zaznaczysz je ponownie. Przycisk powiększenia w wierszu ustala, jak duża jest strona podczas przełączania. 100% zostawia stronę przy powiększeniu Chrome. Dwie strony tej samej witryny mogą mieć różny rozmiar. Zatrzymanie przywraca każdą stronę. Obraz lub film nie ma przycisku powiększenia, bo są dopasowywane do ekranu."
+  },
+  "helpTabsAddTitle": {
+    "message": "Dodawanie i usuwanie"
+  },
+  "helpTabsAdd": {
+    "message": "Dodaj przyjmuje adres strony. Kliknij dwukrotnie adres w wierszu, aby go zmienić. Przycisk obrazu dodaje obrazy (JPEG, PNG, GIF albo WebP, do 30 MB) lub filmy (MP4, MOV albo WebM, do 1 minuty, 400 MB i 4K). Kopia zostaje na tym komputerze. Ta sama nazwa pliku to jeden wiersz, a pokazany jest ostatnio wybrany. Usuń zabiera ten wiersz i zamyka jego kartę. Przycisk obrazu w wierszu obrazu lub filmu zastępuje ten plik, także gdy działa."
+  },
+  "helpTabsImageTitle": {
+    "message": "Jak pokazywany jest obraz"
+  },
+  "helpTabsImage": {
+    "message": "Obraz większy od okna jest zmniejszany, aż się zmieści, na pełnym ekranie i bez niego. Mniejszy obraz zostaje w swoim rozmiarze, na środku. Szeroki obraz ma kolor tła u góry i u dołu. Wysoki obraz ma kolor tła po bokach."
+  },
+  "helpTabsSavedTitle": {
+    "message": "Co jest zapisywane"
+  },
+  "helpTabsSaved": {
+    "message": "Pierwsza zmiana, która zawiera adres strony, pyta, zanim ten adres zostanie zapisany. Adresy i nazwy plików obrazów zostają na tym komputerze i nigdy nie są nigdzie wysyłane. Usunięcie rozszerzenia je kasuje. Nie kasuje pliku obrazu. Usunięcie rozszerzenia kasuje także kopie obrazów i filmów."
+  },
+  "helpHoursIntro": {
+    "message": "Działaj tylko w ustawionych godzinach, na przykład w godzinach pracy ekranu w holu."
+  },
+  "helpHoursOutsideTitle": {
+    "message": "Poza godzinami"
+  },
+  "helpHoursOutside": {
+    "message": "Ekran ściemnia się do czerni i przełączanie staje. Chrome nie może wyłączyć monitora, więc pokazuje czerń."
+  },
+  "helpHoursDayTitle": {
+    "message": "Każdy dzień"
+  },
+  "helpHoursDay": {
+    "message": "Każdy dzień ma własny przełącznik i godziny, na przykład krótką sobotę i zamkniętą niedzielę. Dzień wyłączony zostaje wyłączony."
+  },
+  "helpHoursMidnightTitle": {
+    "message": "Po północy"
+  },
+  "helpHoursMidnight": {
+    "message": "Godzina końca musi być późniejsza niż początek. 00:00 jako koniec oznacza do północy, a następny dzień zaczyna się o 00:00, żeby to trwało dalej. Obie godziny o 00:00 oznaczają cały ten dzień. Od 08:00 do 08:00 to nie jest przedział."
+  },
+  "helpHoursWorkTitle": {
+    "message": "Praca przy komputerze"
+  },
+  "helpHoursWork": {
+    "message": "Rusz myszą albo naciśnij klawisz, a strona wraca. Przy włączonym Odrzucaj przypadkowy ruch myszy potrzebny jest równy ruch, a nie jedno szturchnięcie. Przełączanie zostaje wyłączone. Po 60 sekundach bez niczego ekran znów robi się czarny."
+  },
+  "helpHoursBeginTitle": {
+    "message": "Gdy godziny się zaczynają"
+  },
+  "helpHoursBegin": {
+    "message": "Każda karta się odświeża, ekran rozjaśnia się z powrotem i przełączanie trwa dalej."
+  },
+  "helpPresetsIntro": {
+    "message": "Trzymaj nazwaną kopię wszystkich ustawień tej strony."
+  },
+  "helpPresetsSavedTitle": {
+    "message": "Co jest zapisywane"
+  },
+  "helpPresetsSaved": {
+    "message": "Sekundy, przejście i jego długość, lista Losowo, Ekran, Godziny pracy oraz zapisana lista Kart z czasami. Nie pamięta, czy przełączanie jest włączone, ani w którym oknie działa. Wyciszenie i powiększenie każdego wiersza także są zapisywane."
+  },
+  "helpPresetsActionsTitle": {
+    "message": "Zapisz, wczytaj, usuń"
+  },
+  "helpPresetsActions": {
+    "message": "Zapisz szablon zapisuje ustawienia takie, jakie są teraz. Zapisanie tej samej nazwy zastępuje ten szablon. Wczytaj go stosuje. Usuń zabiera szablon i zostawia bieżące ustawienia takimi, jakie są. Wybierz Brak, a potem Wczytaj, aby wyczyścić szablon używany przy uruchomieniu."
+  },
+  "helpPresetsFileTitle": {
+    "message": "Pliki szablonów"
+  },
+  "helpPresetsFile": {
+    "message": "Zapisz do pliku pobiera te ustawienia jako plik YAML nazwany od wpisanego albo wybranego szablonu. Wczytaj z pliku czyta wybrany plik, stosuje go i zapisuje na liście szablonów pod nazwą z pliku, więc zostaje po restarcie. Szablon bez nazwy używa swojej nazwy pliku. Szablon o tej samej nazwie jest zastępowany. Plik już zapisany zostaje tam, gdzie go położono, gdy rozszerzenie jest usuwane. Plik z adresami stron pyta, zanim zapisany zostanie pierwszy adres."
+  },
+  "helpPresetsWhereTitle": {
+    "message": "Gdzie zostaje"
+  },
+  "helpPresetsWhere": {
+    "message": "Szablony zostają na tym komputerze i nigdy nie są nigdzie wysyłane. Ten zapisany albo wczytany jako ostatni jest tym, którego używa Uruchom przy starcie przeglądarki. Szablon z adresami stron pyta, zanim zapisany zostanie pierwszy adres, tak samo jak Karty."
+  },
+  "missingTitle": {
+    "message": "Niektórych plików nie ma już na tym komputerze"
+  },
+  "missingIntro": {
+    "message": "Ustawienie i tak się wczyta. Ekran pomija te pliki, dopóki nie dodasz ich ponownie."
+  },
+  "missingProceed": {
+    "message": "Kontynuuj"
+  },
+  "tabFileMissing": {
+    "message": "Brakuje go. Pomijany, dopóki nie dodasz go ponownie."
+  },
+  "guideAdvPresetsMissing": {
+    "message": "Jeśli obraz lub film w tym ustawieniu nie jest już na tym komputerze, Wczytaj pokazuje nazwy plików. Kontynuuj wczytuje ustawienie. Wiersz jest oznaczany, a ekran pomija ten plik, dopóki go nie dodasz ponownie. Przycisk obrazu w tym wierszu albo ten obok *Dodaj* kopiuje wybrany plik na to miejsce."
+  },
+  "guideLimitsHealTitle": {
+    "message": "Samonaprawa"
+  },
+  "guideLimitsHealPages": {
+    "message": "Strona, która się nie wczytuje, jest pomijana, a wiersz jest oznaczany. Ekran próbuje jej ponownie i pokazuje ją, gdy się wczyta."
+  },
+  "guideLimitsHealFiles": {
+    "message": "Obraz lub film jest kopiowany przy dodaniu, a ekran dalej używa tej kopii. Usunięcie oryginału w trakcie pokazu nic nie zmienia. Jeśli kopia w pamięci podręcznej brakuje, slajd jest pomijany, a wiersz oznaczany. Użyj przycisku obrazu w tym wierszu albo tego obok *Dodaj*, aby przywrócić uszkodzony obraz lub film."
+  },
+  "guideLimitsUpgradeTitle": {
+    "message": "Kiedy potrzebne jest inne narzędzie"
+  },
+  "guideLimitsUpgrade": {
+    "message": "To rozszerzenie uruchamia jedno okno Chrome na jednym komputerze. Nie zarządza grupą ekranów z jednego miejsca, nie prowadzi dziennika i nie wysyła alertów. Pasuje do ściany paneli, holu lub pokoju przerwy i prostego menu obrazów: strony zostają zalogowane na tym urządzeniu, obrazy zostają na tym komputerze, a godziny i jedno ustawienie wystarczą na ten jeden ekran. Ekrany, które wymagają zdalnego monitorowania i logowania albo scentralizowanego zarządzania, potrzebują innego narzędzia."
+  },
+  "replaceFile": {
+    "message": "Zastąp $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "editAddress": {
+    "message": "Kliknij dwukrotnie, aby zmienić ten adres."
+  },
+  "addressOnList": {
+    "message": "Ten adres jest już na liście."
+  },
+  "usingEvery": {
+    "message": "Używane są wszystkie otwarte karty. Nic nie jest zapisane."
+  },
+  "accessTitle": {
+    "message": "Jeszcze jeden krok"
+  },
+  "accessWhy": {
+    "message": "Aby dodać przejścia i wstrzymywać pracę, gdy poruszasz myszą, Chrome potrzebuje Twojej zgody. Kliknij Zezwól na następnym ekranie."
+  },
+  "accessPrivate": {
+    "message": "Nic nie opuszcza Twojego komputera."
+  },
+  "accessContinue": {
+    "message": "Dalej"
+  },
+  "accessLater": {
+    "message": "Nie teraz"
+  }
+}

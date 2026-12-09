@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en" data-i18n-doc-title="guideTitle">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>How to use Itsa Tab Switcher</title>
+  <link rel="stylesheet" href="options.css">
+</head>
+<body class="guide">
+  <main>
+    <header id="top">
+      <img class="mark" src="icons/icon128.png" alt="" width="28" height="28">
+      <h1 data-i18n="guideTitle">How to use Itsa Tab Switcher</h1>
+    </header>
+
+    <nav class="toc" aria-labelledby="toc-h">
+      <h2 id="toc-h" data-i18n="guideTocTitle">Contents</h2>
+      <ol>
+        <li><a href="#quick" data-i18n="guideQuickTitle">Quick start guide</a></li>
+        <li><a href="#starting" data-i18n="guideStartingTitle">When it starts</a></li>
+        <li>
+          <a href="#advanced" data-i18n="advancedOptions">Advanced options</a>
+          <ol>
+            <li><a href="#switching" data-i18n="switching">Switching</a></li>
+            <li><a href="#display" data-i18n="display">Display</a></li>
+            <li><a href="#tabs" data-i18n="tabs">Tabs</a></li>
+            <li><a href="#hours" data-i18n="hoursTitle">Hours of operation</a></li>
+            <li><a href="#presets" data-i18n="presets">Presets</a></li>
+          </ol>
+        </li>
+        <li>
+          <a href="#limits" data-i18n="guideLimitsTitle">Limitations</a>
+          <ol>
+            <li><a href="#limits-tabs" data-i18n="tabs">Tabs</a></li>
+            <li><a href="#limits-images" data-i18n="guideLimitsImagesTitle">Images</a></li>
+            <li><a href="#limits-video" data-i18n="video">Video</a></li>
+            <li><a href="#limits-transitions" data-i18n="guideLimitsTransitionsTitle">Transitions</a></li>
+            <li><a href="#limits-heal" data-i18n="guideLimitsHealTitle">Self healing</a></li>
+            <li><a href="#limits-upgrade" data-i18n="guideLimitsUpgradeTitle">When to upgrade</a></li>
+          </ol>
+        </li>
+      </ol>
+    </nav>
+
+    <section id="quick" aria-labelledby="quick-h">
+      <h2 id="quick-h" data-i18n="guideQuickTitle">Quick start guide</h2>
+      <p data-i18n="guideLead">Itsa Tab Switcher shows the pages in one Chrome window, one after another. Use it for a wall of dashboards, a lobby or break room, or a simple menu of pictures.</p>
+
+      <h3 id="start-h" data-i18n="guideStartTitle">Start it</h3>
+      <ol>
+        <li data-i18n="guideStep1">Open the pages this screen should show, and sign in to each one.</li>
+        <li data-i18n="guideStep2">Click the Itsa Tab Switcher icon.</li>
+        <li data-i18n="guideStep3">Set *Seconds*. 10 is a good start.</li>
+        <li data-i18n="guideStep4">Turn on *Keep display awake* so the screen does not go to sleep.</li>
+        <li data-i18n="guideStep5">For a wall or lobby, also turn on *Fullscreen on start* and *Hide cursor*.</li>
+        <li data-i18n="guideStep6">Click *Start*. The icon shows a green ON. Click the icon again and click *Stop* when you are done. The first time you click *Start*, a short note explains the access Chrome asks for next. Choose *Continue*, then *Allow* in Chrome.</li>
+      </ol>
+      <p data-i18n="guideAccess">Without this access, Itsa Tab Switcher can't switch tabs. If you choose *Not now*, or say no in Chrome, nothing starts, and the next *Start* asks again. The extension uses this access only on the pages in the switching window, and nothing is sent off this computer.</p>
+      <p data-i18n="guidePause">Move the mouse or press a key and the screen pauses for 3 seconds, so someone can use the computer. As long as you interact with the computer, it will remain paused. When done, leave the mouse and keyboard alone and it then continues on the page that was up.</p>
+      <p data-i18n="guideControls">While the screen is paused, the lower right shows Previous, Next, Pause, and Play. Pause keeps this page up until Play. Previous and Next jump one page, with no animation, and stay paused.</p>
+      <p data-i18n="guideTransition">*Transition* is the animation between pages. Transitions are best for static pages, dashboards, images, and videos. If you have pages with dynamic content, leave it on *None* for a straight cut.</p>
+
+      <h3 data-i18n="guidePagesTitle">Choose the pages</h3>
+      <p data-i18n="guidePagesBody">Until you change the list, the first 60 tabs in the window take a turn. Open *Advanced options*, the link under *Start*, when the screen should show a fixed list.</p>
+      <p data-i18n="guidePagesEdit">Add a page, remove one, drag a row, or double-click its number and type a new place. Double-click an address to change it. Leave the time blank to use *Seconds*. Type a number to keep that page up for a different time.</p>
+      <p data-i18n="guidePagesAllow">The first time you save a page address, choose *Allow*. The list stays on this computer.</p>
+      <p data-i18n="guidePictures">The picture button next to *Add* adds one or more pictures (JPEG, PNG, GIF, or WebP) or videos (MP4, MOV, or WebM). Each file is its own row. A large picture shrinks to fit the screen. A small one stays its own size. A video plays from the start and does not loop.</p>
+      <p data-i18n="guideZoom">Check *Set a zoom for each page* to show a zoom button on each row. The button sets how big that page looks while switching is on. 100% leaves the page at Chrome's own zoom. Two pages on the same site can use different sizes. Unchecking the box leaves those sizes saved and uses Chrome's own zoom until you check it again. Stop puts each page back. A picture or a video has no zoom button, because those are sized to fit the screen.</p>
+      <p data-i18n="guideReload">For a dashboard that should stay current, turn on *Reload each tab after leaving it*.</p>
+
+      <h3 data-i18n="guideLeaveTitle">Leave it running</h3>
+      <p data-i18n="guideStartup">*Start on browser startup*, in *Advanced options*, starts the screen again when Chrome opens. Save a preset once the screen is the way you want it. That is what startup uses.</p>
+      <p data-i18n="guideHours">*Only run during set hours* turns the screen black outside those hours and brings it back when the hours begin.</p>
+      <p data-i18n="guideSound">*Mute the window* if a page has sound. The speaker on a row mutes just that page. A picture has no speaker, because it is silent. A video keeps one.</p>
+      <p data-i18n="guideResist">If people can reach the screen, turn on *Resist mouse input* so a bump does not pause it.</p>
+      <p data-i18n="guideFailed">If a page does not load, for example because the network is down, the screen skips it and shows the next one. It tries that page again from time to time and brings it back once it loads. A skipped page is marked in the list under *Advanced options*.</p>
+      <p class="totop"><a href="#top" data-i18n="guideBackToTop">Back to top</a></p>
+    </section>
+
+    <section id="starting" aria-labelledby="starting-h">
+      <h2 id="starting-h" data-i18n="guideStartingTitle">When it starts</h2>
+      <p data-i18n="guideStartingPass">When you click *Start* with a *Transition* other than *None*, the screen shows each page once and returns to the page you started on. The corner of the page says "Working..." while it does this. The pages start taking turns after that. With *None*, the pages start taking turns right away.</p>
+      <p data-i18n="guideStartingStill">*Transition* is for pages that sit still, such as dashboards and menus. A page that moves, or that looks different after it reloads, can flicker. Any transition other than *None* reloads a page after you leave it. *None* leaves the page alone, unless *Reload each tab after leaving it* is on.</p>
+      <p class="totop"><a href="#top" data-i18n="guideBackToTop">Back to top</a></p>
+    </section>
+
+    <section id="advanced" aria-labelledby="advanced-h">
+      <h2 id="advanced-h" data-i18n="advancedOptions">Advanced options</h2>
+      <p data-i18n="guideAdvOwn">The *Advanced options* page is never included in the slideshow, so you can keep it open and change the settings when you need to.</p>
+
+      <h3 id="switching" data-i18n="switching">Switching</h3>
+      <p data-i18n="guideAdvSwitch">*Switching* is how long each page stays up, and what the change to the next page looks like.</p>
+      <p data-i18n="guideAdvSeconds">*Seconds on each tab* is the time for every page. A row under *Tabs* can give one page its own time.</p>
+      <p data-i18n="guideAdvTransition">*Transition* is the animation between pages. *None* is a straight cut. *Random* uses the effects you check under *Random picks from*. Check at least one. The ? beside *Transition* can play a preview.</p>
+      <p data-i18n="guideAdvLength">*Transition length* is how long that animation takes. It stays grey while *None* is selected.</p>
+      <p data-i18n="guideAdvWhite">*Background color* is the color behind a picture or video, and the gaps in Flip and Cube transitions. The button shows the current color; click on it to change the color. A custom color can be typed, such as #3a7d8c. Black is the default.</p>
+      <p data-i18n="guideAdvReload">*Reload each tab after leaving it* refreshes a page after the screen moves on, so a dashboard stays current. With a transition selected, pages already refresh this way.</p>
+      <p data-i18n="guideAdvResist">*Resist mouse input* is for a screen people can reach. A bump does not pause the screen. Pressing a key still does.</p>
+
+      <h3 id="display" data-i18n="display">Display</h3>
+      <p data-i18n="guideAdvDisplay">*Display* is what the screen does while it is running. The same boxes are in the popup, except *Start on browser startup* and *Mute the window*, which are only here.</p>
+      <p data-i18n="guideAdvAwake">*Keep display awake* stops the screen from going to sleep.</p>
+      <p data-i18n="guideAdvFull">*Fullscreen on start* fills the screen when you press *Start*, and when the screen starts with Chrome. If you leave fullscreen while the screen is paused, *Play* puts it back.</p>
+      <p data-i18n="guideAdvStartup">*Start on browser startup* starts the screen when Chrome opens. It uses the preset you last saved or loaded. Save the preset again after you change anything.</p>
+      <p data-i18n="guideAdvCursor">*Hide cursor* hides the pointer until someone moves the mouse or presses a key. It only works in fullscreen.</p>
+      <p data-i18n="guideAdvMute">*Mute the window* quiets every page while the screen is running. *Stop* brings the sound back. A page you muted yourself stays quiet.</p>
+
+      <h3 id="tabs" data-i18n="tabs">Tabs</h3>
+      <p data-i18n="guideAdvTabs">*Tabs* is the list of pages the screen shows.</p>
+      <p data-i18n="guideAdvTabsList">Until you change the list, the first 60 open tabs take a turn. Add a page, remove one, drag a row, or double-click its number and type a new place, and the list is saved. Double-click an address to change it. The first time, choose *Allow*. The list stays on this computer. The saved address leaves off anything after a question mark.</p>
+      <p data-i18n="guideAdvTabsTime">Leave a row's time blank to use the seconds above. Type a number to keep that page up for a different time.</p>
+      <p data-i18n="guideAdvTabsImage">The picture button next to *Add* adds one or more pictures (JPEG, PNG, GIF, or WebP) or videos (MP4, MOV, or WebM). Each file is its own row. A large picture shrinks to fit. A small one stays its own size. A video plays from the start and does not loop. The picture button on a picture or video row replaces that file, working or not.</p>
+      <p data-i18n="guideAdvTabsSound">The speaker on a row mutes that page. *Mute the window* shows every row as muted. Turning one row back on turns *Mute the window* off and leaves the other rows muted. A picture has no audio control, because it is silent.</p>
+      <p data-i18n="guideAdvTabsReset">*Use every open tab* clears the list and goes back to whatever is open. It does not delete presets.</p>
+
+      <h3 id="hours" data-i18n="hoursTitle">Hours of operation</h3>
+      <p data-i18n="guideAdvHours">Use *Hours of operation* when the screen should run only part of the day.</p>
+      <p data-i18n="guideAdvHoursOn">Check *Only run during set hours*. Each day has its own switch and its own start and end. Outside those hours the screen goes black until the hours begin. The display stays awake, so it is ready when the hours start. When the hours begin, every tab reloads and switching resumes.</p>
+      <p data-i18n="guideAdvHoursWork">Move the mouse or press a key and the page comes back, so the computer can be used. After a minute with nothing touched, the screen goes black again. With *Resist mouse input* on, one bump is not enough.</p>
+      <p data-i18n="guideAdvHoursMidnight">The end time has to be later than the start. Both times at 12:00 AM means that whole day. To run past midnight, end one day at 12:00 AM and start the next day at 12:00 AM.</p>
+
+      <h3 id="presets" data-i18n="presets">Presets</h3>
+      <p data-i18n="guideAdvPresets">A preset is this page saved under a name: the times, the transition, the display boxes, the hours, the page list, and whether each page has its own zoom. Each row's mute is kept too.</p>
+      <p data-i18n="guideAdvPresetsUse">Type a name and choose *Save preset*. *Load* puts that setup back. *Delete* removes it and leaves what is on screen as it is.</p>
+      <p data-i18n="guideAdvPresetsMissing">If a picture or video in that preset is no longer on this computer, Load lists the file names. Continue loads the preset. The row is marked, and the screen skips that file until you add it again. The picture button on that row, or the one next to *Add*, copies a file you choose into its place.</p>
+      <p data-i18n="guideAdvPresetsStartup">The preset you last saved or loaded is the one *Start on browser startup* uses.</p>
+      <p data-i18n="guideAdvPresetsNone">Choose *None* and then *Load* to clear the preset used at startup.</p>
+      <p data-i18n="guideAdvPresetsFile">*Save to file* downloads a copy you can take to another computer. *Load from file* puts that copy back. Choose the pictures and videos again there. Sign-ins do not come along.</p>
+      <p class="totop"><a href="#top" data-i18n="guideBackToTop">Back to top</a></p>
+    </section>
+
+    <section id="limits" aria-labelledby="limits-h">
+      <h2 id="limits-h" data-i18n="guideLimitsTitle">Limitations</h2>
+
+      <h3 id="limits-tabs" data-i18n="tabs">Tabs</h3>
+      <p data-i18n="guideLimitsTabs">The list holds up to 60 tabs or pages. Pictures and videos count toward that 60. If adding more would go past 60, nothing from that add is put on the list. With no saved list, the screen uses the first 60 tabs in the window. A time on a row can be from 1 second to 3600 seconds, which is one hour. The time for every page uses the same range.</p>
+
+      <h3 id="limits-images" data-i18n="guideLimitsImagesTitle">Images</h3>
+      <p data-i18n="guideLimitsImages">A picture is a JPEG, PNG, GIF, or WebP file, up to 30 MB. A file that is larger, empty, or a different type is not added. Two files with the same name are one row.</p>
+
+      <h3 id="limits-video" data-i18n="video">Video</h3>
+      <p data-i18n="guideLimitsVideo">A video is an MP4, MOV, or WebM file. It has to be 1 minute or shorter, 400 MB or smaller, and no larger than 4K. MKV and AVI are not accepted since Chrome cannot play them.</p>
+      <p data-i18n="guideLimitsVideoTime">The seconds on a video row start at the length of the clip, rounded up to the next whole second, and never more than 60. You can lower that number. You cannot raise it past the length of the clip.</p>
+
+      <h3 id="limits-transitions" data-i18n="guideLimitsTransitionsTitle">Transitions</h3>
+      <p data-i18n="guideLimitsTransitions">Transitions are best for dashboards, images, video, and static web pages. A heavy web page with content that keeps changing can blink. Choose *None* for those kinds of pages.</p>
+
+      <h3 id="limits-heal" data-i18n="guideLimitsHealTitle">Self healing</h3>
+      <p data-i18n="guideLimitsHealPages">A page that does not load is skipped, and its row is marked. The screen tries that page again and shows it once it loads.</p>
+      <p data-i18n="guideLimitsHealFiles">A picture or video is copied when you add it, and the screen keeps using that copy. Deleting the original while a show is running does not change the show. If the cached copy is missing, the slide is skipped and the row is marked. Use the picture button on that row, or the one next to *Add* to restore a broken picture or video.</p>
+
+      <h3 id="limits-upgrade" data-i18n="guideLimitsUpgradeTitle">When to upgrade</h3>
+      <p data-i18n="guideLimitsUpgrade">This extension runs one Chrome window on one computer. It does not manage a set of screens from one place, and it does not keep logs or send alerts. It fits a wall of dashboards, a lobby or break room, and a simple menu of pictures: the pages stay signed in on that machine, the pictures stay on that computer, and hours and a preset are enough for that one screen. Screens that need remote monitoring and logging, or centralized managment, need a different tool.</p>
+      <p class="totop"><a href="#top" data-i18n="guideBackToTop">Back to top</a></p>
+    </section>
+  </main>
+  <script src="i18n.js"></script>
+  <script src="about.js"></script>
+</body>
+</html>

@@ -1,0 +1,1234 @@
+{
+  "extName": {
+    "message": "Itsa Tab Switcher"
+  },
+  "extDesc": {
+    "message": "Växlar flikarna i ett Chrome-fönster med en timer, med övergångar och öppettider. För NOC-väggar, lobbyer och kioskskärmar."
+  },
+  "optionsTitle": {
+    "message": "Avancerade alternativ - Itsa Tab Switcher"
+  },
+  "seconds": {
+    "message": "Sekunder"
+  },
+  "oneSecondMore": {
+    "message": "En sekund mer"
+  },
+  "oneSecondLess": {
+    "message": "En sekund mindre"
+  },
+  "transition": {
+    "message": "Övergång"
+  },
+  "transitionLength": {
+    "message": "Övergångens längd"
+  },
+  "halfSecondMore": {
+    "message": "En halv sekund mer"
+  },
+  "halfSecondLess": {
+    "message": "En halv sekund mindre"
+  },
+  "keepAwake": {
+    "message": "Håll skärmen vaken"
+  },
+  "fullscreenOnStart": {
+    "message": "Helskärm vid start"
+  },
+  "hideCursor": {
+    "message": "Dölj pekaren"
+  },
+  "whiteImageBg": {
+    "message": "Vit bakgrund bakom bilder och video."
+  },
+  "whiteImageBgDefault": {
+    "message": "(standard är svart)"
+  },
+  "imageBg": {
+    "message": "Bakgrundsfärg"
+  },
+  "bgCustom": {
+    "message": "Egen"
+  },
+  "bgCustomCode": {
+    "message": "Egen färgkod"
+  },
+  "bgCustomInvalid": {
+    "message": "Skriv en färg som #3a7d8c."
+  },
+  "bg_black": {
+    "message": "Svart"
+  },
+  "bg_charcoal": {
+    "message": "Träkol"
+  },
+  "bg_dark_gray": {
+    "message": "Mörkgrå"
+  },
+  "bg_gray": {
+    "message": "Grå"
+  },
+  "bg_light_gray": {
+    "message": "Ljusgrå"
+  },
+  "bg_white": {
+    "message": "Vit"
+  },
+  "bg_navy": {
+    "message": "Marinblå"
+  },
+  "bg_dark_blue": {
+    "message": "Mörkblå"
+  },
+  "bg_teal": {
+    "message": "Blågrön"
+  },
+  "bg_forest": {
+    "message": "Skogsgrön"
+  },
+  "bg_olive": {
+    "message": "Oliv"
+  },
+  "bg_brown": {
+    "message": "Brun"
+  },
+  "bg_red": {
+    "message": "Röd"
+  },
+  "bg_maroon": {
+    "message": "Vinröd"
+  },
+  "bg_plum": {
+    "message": "Plommon"
+  },
+  "bg_sky": {
+    "message": "Himmelsblå"
+  },
+  "bg_mint": {
+    "message": "Mynta"
+  },
+  "bg_sage": {
+    "message": "Salvia"
+  },
+  "bg_sand": {
+    "message": "Sand"
+  },
+  "bg_cream": {
+    "message": "Grädde"
+  },
+  "bg_peach": {
+    "message": "Persika"
+  },
+  "bg_rose": {
+    "message": "Rosa"
+  },
+  "bg_lavender": {
+    "message": "Lavendel"
+  },
+  "bg_steel": {
+    "message": "Stålblå"
+  },
+  "requiresFullscreen": {
+    "message": "(kräver helskärm)"
+  },
+  "start": {
+    "message": "Starta"
+  },
+  "stop": {
+    "message": "Stoppa"
+  },
+  "advancedOptions": {
+    "message": "Avancerade alternativ"
+  },
+  "switching": {
+    "message": "Växling"
+  },
+  "helpSwitching": {
+    "message": "Hjälp: Växling"
+  },
+  "secondsOnEach": {
+    "message": "Sekunder på varje flik"
+  },
+  "defaultSeconds": {
+    "message": "Standardsekunder"
+  },
+  "helpTransition": {
+    "message": "Hjälp: Övergång"
+  },
+  "helpImageBg": {
+    "message": "Hjälp: Bakgrundsfärg"
+  },
+  "fx_none": {
+    "message": "Ingen"
+  },
+  "fx_random": {
+    "message": "Slumpmässig"
+  },
+  "fx_barn_doors": {
+    "message": "Pardörrar"
+  },
+  "fx_blinds": {
+    "message": "Persienner"
+  },
+  "fx_blur_fade": {
+    "message": "Oskärpa och toning"
+  },
+  "fx_clock": {
+    "message": "Klocka"
+  },
+  "fx_cube": {
+    "message": "Kub"
+  },
+  "fx_diamonds": {
+    "message": "Rutor"
+  },
+  "fx_dissolve": {
+    "message": "Tona över"
+  },
+  "fx_door": {
+    "message": "Dörr"
+  },
+  "fx_fade_black": {
+    "message": "Tona via svart"
+  },
+  "fx_fade_white": {
+    "message": "Tona via vitt"
+  },
+  "fx_fall": {
+    "message": "Fall"
+  },
+  "fx_flip": {
+    "message": "Vändning"
+  },
+  "fx_iris": {
+    "message": "Iris"
+  },
+  "fx_pinch_whirl": {
+    "message": "Nyp och virvel"
+  },
+  "fx_push_left": {
+    "message": "Skjut åt vänster"
+  },
+  "fx_push_right": {
+    "message": "Skjut åt höger"
+  },
+  "fx_push_up": {
+    "message": "Skjut uppåt"
+  },
+  "fx_shutters": {
+    "message": "Luckor"
+  },
+  "fx_slide_left": {
+    "message": "Glid åt vänster"
+  },
+  "fx_slide_right": {
+    "message": "Glid åt höger"
+  },
+  "fx_slide_up": {
+    "message": "Glid uppåt"
+  },
+  "fx_slow_zoom": {
+    "message": "Långsam zoom"
+  },
+  "fx_split": {
+    "message": "Dela"
+  },
+  "fx_squares": {
+    "message": "Kvadrater"
+  },
+  "fx_swipe_down": {
+    "message": "Svep nedåt"
+  },
+  "fx_swipe_left": {
+    "message": "Svep åt vänster"
+  },
+  "fx_swipe_right": {
+    "message": "Svep åt höger"
+  },
+  "fx_swipe_up": {
+    "message": "Svep uppåt"
+  },
+  "fx_zoom_in": {
+    "message": "Zooma in"
+  },
+  "fx_zoom_out": {
+    "message": "Zooma ut"
+  },
+  "reloadLeave": {
+    "message": "Läs in varje flik igen när du lämnar den"
+  },
+  "reloadHintOn": {
+    "message": "(håller sidorna uppdaterade)"
+  },
+  "reloadHintOff": {
+    "message": "(på som standard med övergångar)"
+  },
+  "resistMouse": {
+    "message": "Motstå musrörelser"
+  },
+  "helpResist": {
+    "message": "Hjälp: Motstå musrörelser"
+  },
+  "randomHeading": {
+    "message": "Slump väljer bland"
+  },
+  "randomAtLeast": {
+    "message": "(minst en)"
+  },
+  "helpRandom": {
+    "message": "Hjälp: Slump väljer bland"
+  },
+  "poolAll": {
+    "message": "Alla"
+  },
+  "poolNone": {
+    "message": "Inga"
+  },
+  "display": {
+    "message": "Bildskärm"
+  },
+  "helpDisplay": {
+    "message": "Hjälp: Bildskärm"
+  },
+  "startOnStartup": {
+    "message": "Starta när webbläsaren öppnas"
+  },
+  "muteWindow": {
+    "message": "Stäng av ljudet i fönstret"
+  },
+  "tabs": {
+    "message": "Flikar"
+  },
+  "helpTabs": {
+    "message": "Hjälp: Flikar"
+  },
+  "tabHintOpen": {
+    "message": "Det här är webbsidorna som är öppna nu. Dra punkterna, eller dubbelklicka på ett tal, för att ändra ordningen. En tom tid använder sekunderna ovan. Om du ändrar listan sparas den, och växlingen använder bara de här sidorna. Dubbelklicka på en adress för att ändra den."
+  },
+  "tabHintSaved": {
+    "message": "Växlingen använder bara de här sidorna, i den här ordningen. Dra punkterna, eller dubbelklicka på ett tal, för att ändra ordningen. Stängs en flik, tas den sidan bort. En tom tid använder sekunderna ovan. Dubbelklicka på en adress för att ändra den."
+  },
+  "tabPageOf": {
+    "message": "$PAGE$ av $COUNT$",
+    "placeholders": {
+      "page": {
+        "content": "$1"
+      },
+      "count": {
+        "content": "$2"
+      }
+    }
+  },
+  "tabPagePrev": {
+    "message": "Föregående"
+  },
+  "tabPageNext": {
+    "message": "Nästa"
+  },
+  "consentTitle": {
+    "message": "Spara de här sidadresserna på den här datorn?"
+  },
+  "consentBody": {
+    "message": "För att öppna de här sidorna igen när Chrome startar om eller uppdateras sparar Itsa Tab Switcher varje adress på listan."
+  },
+  "consentNoQuery": {
+    "message": "Utan delen efter frågetecknet"
+  },
+  "consentStays": {
+    "message": "Stannar på den här datorn och skickas aldrig någonstans"
+  },
+  "consentClear": {
+    "message": "Använd alla öppna flikar tömmer listan på skärmen. Ta bort, under Förval, tar bort en sparad konfiguration. Om du tar bort tillägget raderas båda"
+  },
+  "consentFile": {
+    "message": "Spara till fil hämtar en kopia. Tillägget skickar inte filen, och att ta bort tillägget raderar den inte"
+  },
+  "allow": {
+    "message": "Tillåt"
+  },
+  "cancel": {
+    "message": "Avbryt"
+  },
+  "pageAddress": {
+    "message": "Sidadress"
+  },
+  "add": {
+    "message": "Lägg till"
+  },
+  "addImage": {
+    "message": "Lägg till bild"
+  },
+  "useEveryTab": {
+    "message": "Använd alla öppna flikar"
+  },
+  "hoursTitle": {
+    "message": "Öppettider"
+  },
+  "helpHours": {
+    "message": "Hjälp: Öppettider"
+  },
+  "hoursOnly": {
+    "message": "Kör bara under angivna tider"
+  },
+  "hoursHint": {
+    "message": "Sluttiden måste vara senare än starten. Båda på 00:00 betyder hela dagen. För att fortsätta efter midnatt avslutar du en dag klockan 00:00 och börjar nästa klockan 00:00."
+  },
+  "hoursOrder": {
+    "message": "Sluttiden måste vara senare än starten. För hela dagen ställer du båda på 00:00. För att fortsätta efter midnatt avslutar du den här dagen klockan 00:00 och börjar nästa klockan 00:00."
+  },
+  "endLater": {
+    "message": "Slutet måste vara senare än starten. För hela dagen ställer du båda på 00:00."
+  },
+  "allDay": {
+    "message": "Hela dagen"
+  },
+  "untilMidnight": {
+    "message": "Till midnatt"
+  },
+  "hoursTo": {
+    "message": "till"
+  },
+  "dayFrom": {
+    "message": "$NAME$ från",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "dayTo": {
+    "message": "$NAME$ till",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "minutesLater": {
+    "message": "$LABEL$: 15 minuter senare",
+    "placeholders": {
+      "label": {
+        "content": "$1"
+      }
+    }
+  },
+  "minutesEarlier": {
+    "message": "$LABEL$: 15 minuter tidigare",
+    "placeholders": {
+      "label": {
+        "content": "$1"
+      }
+    }
+  },
+  "presets": {
+    "message": "Förval"
+  },
+  "helpPresets": {
+    "message": "Hjälp: Förval"
+  },
+  "presetsHint": {
+    "message": "Spara alla inställningar på den här sidan under ett namn och läs in dem senare. Förval stannar på den här datorn. Spara till fil hämtar det valda förvalet, eller namnet du skrev, som en YAML-fil. Läs in från fil tillämpar det och lägger till det i listan."
+  },
+  "presetNamePh": {
+    "message": "Förvalets namn"
+  },
+  "presetName": {
+    "message": "Förvalets namn"
+  },
+  "savePreset": {
+    "message": "Spara förval"
+  },
+  "savedPresets": {
+    "message": "Sparade förval"
+  },
+  "load": {
+    "message": "Läs in"
+  },
+  "delete": {
+    "message": "Ta bort"
+  },
+  "saveToFile": {
+    "message": "Spara till fil"
+  },
+  "loadFromFile": {
+    "message": "Läs in från fil"
+  },
+  "about": {
+    "message": "Om"
+  },
+  "aboutBody": {
+    "message": "Övergångar är till för sidor som ligger stilla, till exempel instrumentpaneler och skyltning. En sida som rör sig, eller som ser annorlunda ut efter omladdning, kan flimra. Med en övergång laddas varje flik om när du lämnar den. Musrörelse eller en tangent pausar växlingen i 3 sekunder."
+  },
+  "guideTitle": {
+    "message": "Så använder du Itsa Tab Switcher"
+  },
+  "guideTocTitle": {
+    "message": "Innehåll"
+  },
+  "guideQuickTitle": {
+    "message": "Snabbstart"
+  },
+  "guideStartingTitle": {
+    "message": "När det startar"
+  },
+  "guideLead": {
+    "message": "Itsa Tab Switcher visar sidorna i ett Chrome-fönster, en efter en. Använd det för en vägg av instrumentpaneler, en foajé eller ett fikarum, eller en enkel meny av bilder."
+  },
+  "guideStartTitle": {
+    "message": "Sätt igång det"
+  },
+  "guideStep1": {
+    "message": "Öppna sidorna som den här skärmen ska visa och logga in på var och en."
+  },
+  "guideStep2": {
+    "message": "Klicka på ikonen för Itsa Tab Switcher."
+  },
+  "guideStep3": {
+    "message": "Ställ in *Sekunder*. 10 är en bra början."
+  },
+  "guideStep4": {
+    "message": "Slå på *Håll skärmen vaken* så att skärmen inte somnar."
+  },
+  "guideStep5": {
+    "message": "För en vägg eller en foajé slår du också på *Helskärm vid start* och *Dölj pekaren*."
+  },
+  "guideStep6": {
+    "message": "Klicka på *Starta*. Ikonen visar ett grönt ON. Klicka på ikonen igen och sedan på *Stoppa* när du är klar. Första gången du klickar på *Starta* förklarar en kort notis åtkomsten som Chrome frågar om sedan. Välj *Fortsätt* och sedan *Tillåt* i Chrome."
+  },
+  "guideAccess": {
+    "message": "Utan den här åtkomsten kan Itsa Tab Switcher inte växla flikar. Om du väljer *Inte nu* eller säger nej i Chrome startar inget, och nästa *Starta* frågar igen. Tillägget använder bara åtkomsten på sidorna i fönstret som växlar, och inget skickas från den här datorn."
+  },
+  "guidePause": {
+    "message": "Rör musen eller tryck på en tangent så pausar skärmen i 3 sekunder, så att någon kan använda datorn. Så länge du använder datorn står den pausad. När du är klar låter du musen och tangentbordet vara, så fortsätter den på sidan som visades."
+  },
+  "guideControls": {
+    "message": "Medan skärmen är pausad visar nedre högra hörnet Föregående, Nästa, Paus och Spela. Paus håller kvar den här sidan tills Spela. Föregående och Nästa hoppar en sida, utan animering, och stannar i paus."
+  },
+  "guideTransition": {
+    "message": "*Övergång* är animeringen mellan sidor. Övergångar passar bäst för statiska sidor, instrumentpaneler, bilder och videor. Har du sidor med dynamiskt innehåll, lämna den på *Ingen* för ett rakt klipp."
+  },
+  "guidePagesTitle": {
+    "message": "Välj sidorna"
+  },
+  "guidePagesBody": {
+    "message": "Tills du ändrar listan får de första 60 flikarna i fönstret en tur. Öppna *Avancerade alternativ*, länken under *Starta*, när skärmen ska visa en fast lista."
+  },
+  "guidePagesEdit": {
+    "message": "Lägg till en sida, ta bort en dra en rad, eller dubbelklicka på dess tal och skriv en ny plats. Lämna tiden tom för att använda *Sekunder*. Skriv ett tal för att låta den sidan ligga kvar en annan tid. Dubbelklicka på en adress för att ändra den."
+  },
+  "guidePagesAllow": {
+    "message": "Första gången du sparar en sidadress väljer du *Tillåt*. Listan stannar på den här datorn."
+  },
+  "guidePictures": {
+    "message": "Bildknappen bredvid *Lägg till* lägger till en eller flera bilder (JPEG, PNG, GIF eller WebP) eller videor (MP4, MOV eller WebM). Varje fil är en egen rad. En stor bild förminskas tills den ryms på skärmen. En liten behåller sin storlek. En video spelas från början och upprepas inte."
+  },
+  "guideReload": {
+    "message": "För en instrumentpanel som ska hållas aktuell slår du på *Läs in varje flik igen när du lämnar den*."
+  },
+  "guideLeaveTitle": {
+    "message": "Låt det köra"
+  },
+  "guideStartup": {
+    "message": "*Starta när webbläsaren öppnas*, i *Avancerade alternativ*, startar skärmen igen när Chrome öppnas. Spara ett förval när skärmen är som du vill ha den. Det är det som starten använder."
+  },
+  "guideHours": {
+    "message": "*Kör bara under angivna tider* gör skärmen svart utanför de tiderna och tar tillbaka den när tiderna börjar."
+  },
+  "guideSound": {
+    "message": "*Stäng av ljudet i fönstret* om en sida har ljud. Högtalaren på en rad tystar bara den sidan. En bild har ingen högtalare, eftersom den är tyst. En video behåller en."
+  },
+  "guideResist": {
+    "message": "Om någon kan nå skärmen slår du på *Motstå musrörelser* så att en stöt inte pausar den."
+  },
+  "guideFailed": {
+    "message": "Om en sida inte laddas, till exempel för att nätverket ligger nere, hoppar skärmen över den och visar nästa. Den försöker med sidan igen då och då och tar tillbaka den så fort den laddas. En sida som hoppas över är markerad i listan under *Avancerade alternativ*."
+  },
+  "guideStartingPass": {
+    "message": "När du klickar på *Starta* med en *Övergång* annan än *Ingen* visar skärmen varje sida en gång och återvänder till sidan du startade på. Sidans hörn säger ”Förbereder...” under tiden. Sedan börjar sidorna turas om. Med *Ingen* turas de om direkt."
+  },
+  "guideStartingStill": {
+    "message": "*Övergång* är för sidor som ligger stilla, till exempel instrumentpaneler och menyer. En sida som rör sig, eller som ser annorlunda ut efter omladdning, kan flimra. Varje övergång annan än *Ingen* laddar om en sida efter att du lämnat den. *Ingen* lämnar sidan ifred, om inte *Läs in varje flik igen när du lämnar den* är på."
+  },
+  "guideAdvOwn": {
+    "message": "Sidan *Avancerade alternativ* får aldrig en tur, så du kan låta den vara öppen och ändra inställningarna när du behöver."
+  },
+  "guideAdvSwitch": {
+    "message": "*Växling* är hur länge varje sida ligger kvar och hur bytet till nästa ser ut."
+  },
+  "guideAdvSeconds": {
+    "message": "*Sekunder på varje flik* är tiden för varje sida. En rad under *Flikar* kan ge en sida en egen tid."
+  },
+  "guideAdvTransition": {
+    "message": "*Övergång* är animeringen mellan sidor. *Ingen* är ett rakt klipp. *Slumpmässig* använder effekterna du kryssar i under *Slump väljer bland*. Kryssa i minst en. ? bredvid *Övergång* kan spela en förhandsvisning."
+  },
+  "guideAdvLength": {
+    "message": "*Övergångens längd* är hur länge den animeringen tar. Fältet är grått så länge *Ingen* är valt."
+  },
+  "guideAdvReload": {
+    "message": "*Läs in varje flik igen när du lämnar den* uppdaterar en sida efter att skärmen går vidare, så att en instrumentpanel hålls aktuell. Med en vald övergång uppdateras sidor redan så."
+  },
+  "guideAdvResist": {
+    "message": "*Motstå musrörelser* är för en skärm som folk kan nå. En stöt pausar inte skärmen. En tangent gör det fortfarande."
+  },
+  "guideAdvDisplay": {
+    "message": "*Bildskärm* är vad skärmen gör medan den kör. Samma rutor finns i ikonens meny, utom *Starta när webbläsaren öppnas* och *Stäng av ljudet i fönstret*, som bara finns här."
+  },
+  "guideAdvAwake": {
+    "message": "*Håll skärmen vaken* hindrar skärmen från att somna."
+  },
+  "guideAdvFull": {
+    "message": "*Helskärm vid start* fyller skärmen när du trycker på *Starta* och när skärmen startar med Chrome. Om du lämnar helskärm medan skärmen är pausad sätter *Spela* tillbaka den."
+  },
+  "guideAdvStartup": {
+    "message": "*Starta när webbläsaren öppnas* startar skärmen när Chrome öppnas. Den använder förvalet du senast sparade eller läste in. Spara förvalet igen efter att du ändrat något."
+  },
+  "guideAdvCursor": {
+    "message": "*Dölj pekaren* döljer pekaren tills någon rör musen eller trycker på en tangent. Det fungerar bara i helskärm."
+  },
+  "guideAdvWhite": {
+    "message": "*Bakgrundsfärg* är färgen bakom en bild eller video, och mellanrummen i Flip- och Cube-övergångar. Knappen visar den aktuella färgen; klicka på den för att ändra färgen. En egen färg kan skrivas, till exempel #3a7d8c. Svart är standard."
+  },
+  "guideAdvMute": {
+    "message": "*Stäng av ljudet i fönstret* tystar varje sida medan skärmen kör. *Stoppa* tar tillbaka ljudet. En sida du själv tystade förblir tyst."
+  },
+  "guideAdvTabs": {
+    "message": "*Flikar* är listan över sidor som skärmen visar."
+  },
+  "guideAdvTabsList": {
+    "message": "Tills du ändrar listan får de första 60 öppna flikarna en tur. Lägg till en sida, ta bort en dra en rad, eller dubbelklicka på dess tal och skriv en ny plats, och listan sparas. Första gången väljer du *Tillåt*. Listan stannar på den här datorn. Den sparade adressen utelämnar allt efter ett frågetecken. Dubbelklicka på en adress för att ändra den."
+  },
+  "guideAdvTabsTime": {
+    "message": "Lämna en rads tid tom för att använda sekunderna ovanför. Skriv ett tal för att låta den sidan ligga kvar en annan tid."
+  },
+  "guideAdvTabsImage": {
+    "message": "Bildknappen bredvid *Lägg till* lägger till en eller flera bilder (JPEG, PNG, GIF eller WebP) eller videor (MP4, MOV eller WebM). Varje fil är en egen rad. En stor bild förminskas tills den ryms. En liten behåller sin storlek. En video spelas från början och upprepas inte. Bildknappen på raden, eller den bredvid *Lägg till*, kopierar en fil du väljer till dess plats. Bildknappen på en bild- eller videorad byter ut den filen, även när den fungerar."
+  },
+  "guideAdvTabsSound": {
+    "message": "Högtalaren på en rad tystar den sidan. *Stäng av ljudet i fönstret* visar varje rad som tystad. Att slå på en rad igen stänger av *Stäng av ljudet i fönstret* och lämnar de andra raderna tysta. En bild har ingen ljudkontroll, eftersom den är tyst."
+  },
+  "guideAdvTabsReset": {
+    "message": "*Använd alla öppna flikar* rensar listan och går tillbaka till det som är öppet. Förval tas inte bort."
+  },
+  "guideAdvHours": {
+    "message": "Använd *Öppettider* när skärmen bara ska köra en del av dagen."
+  },
+  "guideAdvHoursOn": {
+    "message": "Kryssa i *Kör bara under angivna tider*. Varje dag har en egen brytare och en egen start och ett eget slut. Utanför de tiderna blir skärmen svart tills tiderna börjar. Skärmen hålls vaken, redo när tiderna startar. När timmarna börjar laddas alla flikar om och växlingen fortsätter."
+  },
+  "guideAdvHoursWork": {
+    "message": "Rör musen eller tryck på en tangent så kommer sidan tillbaka, så att datorn kan användas. Efter en minut utan beröring blir skärmen svart igen. Med *Motstå musrörelser* på räcker inte en enda knuff."
+  },
+  "guideAdvHoursMidnight": {
+    "message": "Sluttiden måste vara senare än starten. Båda på 00:00 betyder hela dagen. För att fortsätta efter midnatt avslutar du en dag klockan 00:00 och börjar nästa klockan 00:00."
+  },
+  "guideAdvPresets": {
+    "message": "Ett förval är den här sidan sparad under ett namn: tiderna, övergången, bildrutorna, öppettiderna och sidlistan. Ljudavstängningen för varje rad sparas också."
+  },
+  "guideAdvPresetsUse": {
+    "message": "Skriv ett namn och välj *Spara förval*. *Läs in* lägger tillbaka den inställningen. *Ta bort* tar bort den och lämnar det som visas som det är."
+  },
+  "guideAdvPresetsStartup": {
+    "message": "Förvalet du senast sparade eller läste in är det som *Starta när webbläsaren öppnas* använder."
+  },
+  "guideAdvPresetsNone": {
+    "message": "Välj *Ingen* och sedan *Läs in* för att rensa förvalet som används vid start."
+  },
+  "guideAdvPresetsFile": {
+    "message": "*Spara till fil* hämtar en kopia som du kan ta till en annan dator. *Läs in från fil* lägger tillbaka den kopian. Välj bilderna och videorna igen där. Inloggningar följer inte med."
+  },
+  "guideLimitsTitle": {
+    "message": "Begränsningar"
+  },
+  "guideLimitsImagesTitle": {
+    "message": "Bilder"
+  },
+  "guideLimitsTabs": {
+    "message": "Listan rymmer upp till 60 flikar eller sidor. Bilder och videor räknas in i de 60. Om ett tillägg skulle gå över 60 läggs inget av det till i listan. Utan en sparad lista använder skärmen de första 60 flikarna i fönstret. Tiden på en rad kan vara från 1 till 3600 sekunder, vilket är en timme. Tiden för varje sida använder samma intervall."
+  },
+  "guideLimitsImages": {
+    "message": "En bild är en JPEG-, PNG-, GIF- eller WebP-fil på upp till 30 MB. En fil som är större, tom eller av en annan typ läggs inte till. Två filer med samma namn är en rad."
+  },
+  "guideLimitsVideo": {
+    "message": "En video är en MP4-, MOV- eller WebM-fil. Den måste vara 1 minut eller kortare, 400 MB eller mindre, och inte större än 4K. MKV och AVI accepteras inte, eftersom Chrome inte kan spela upp dem."
+  },
+  "guideLimitsVideoTime": {
+    "message": "Sekunderna på en videorad börjar vid klippets längd, avrundad uppåt till nästa hela sekund, och aldrig mer än 60. Du kan sänka talet. Du kan inte höja det över klippets längd."
+  },
+  "guideLimitsTransitionsTitle": {
+    "message": "Övergångar"
+  },
+  "guideLimitsTransitions": {
+    "message": "Övergångar passar bäst för instrumentpaneler, bilder, video och statiska webbsidor. En tung webbsida vars innehåll fortsätter att ändras kan blinka. Välj *Ingen* för den sortens sidor."
+  },
+  "guideBackToTop": {
+    "message": "Tillbaka till toppen"
+  },
+  "preview": {
+    "message": "Förhandsvisning"
+  },
+  "transitionPreview": {
+    "message": "Förhandsvisning av övergången"
+  },
+  "previewFrame": {
+    "message": "Förhandsvisning av övergången"
+  },
+  "previewSelect": {
+    "message": "Övergång att förhandsvisa"
+  },
+  "play": {
+    "message": "Spela"
+  },
+  "previewLength": {
+    "message": "Spelas upp med övergångens längd som är inställd under Växling."
+  },
+  "close": {
+    "message": "Stäng"
+  },
+  "page1": {
+    "message": "Sida 1"
+  },
+  "page2": {
+    "message": "Sida 2"
+  },
+  "image": {
+    "message": "Bild"
+  },
+  "video": {
+    "message": "Video"
+  },
+  "secondsOnTitle": {
+    "message": "Sekunder för $TITLE$",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "zoomEach": {
+    "message": "Välj zoom för varje sida."
+  },
+  "secUnit": {
+    "message": "s"
+  },
+  "remove": {
+    "message": "Ta bort"
+  },
+  "removeName": {
+    "message": "Ta bort $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "muteName": {
+    "message": "Tysta $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "unmuteName": {
+    "message": "Slå på ljudet för $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "orderPlace": {
+    "message": "Plats för $TITLE$. Dubbelklicka för att skriva en ny plats.",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "moveTitle": {
+    "message": "Flytta $TITLE$. Dra, eller använd upp- och nedpilarna.",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "noPresets": {
+    "message": "Inga förval ännu"
+  },
+  "namePreset": {
+    "message": "Namnge förvalet."
+  },
+  "updatedName": {
+    "message": "Uppdaterat: $NAME$.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "savedName": {
+    "message": "Sparat: $NAME$.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "loadedName": {
+    "message": "Inläst: $NAME$.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "loadedNone": {
+    "message": "Starten använder inställningarna som redan finns på den här datorn."
+  },
+  "savedFile": {
+    "message": "Sparat: $NAME$.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "nameBeforeFile": {
+    "message": "Namnge förvalet, eller välj ett, innan du sparar en fil."
+  },
+  "fileTooLarge": {
+    "message": "Den filen är för stor."
+  },
+  "fileNotConfig": {
+    "message": "Den filen är inte en konfiguration."
+  },
+  "imported": {
+    "message": "Importerad"
+  },
+  "loadedReplaced": {
+    "message": "Inläst: $NAME$. Det ersatte förvalet med det namnet.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "loadedListed": {
+    "message": "Inläst: $NAME$. Det finns i listan med förval.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "deletedName": {
+    "message": "Borttaget: $NAME$.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "tabsListFailed": {
+    "message": "Chrome kunde inte lista flikarna i det här fönstret."
+  },
+  "tabFailed": {
+    "message": "Sidan är trasig. Försöks igen i nästa varv."
+  },
+  "noPagesOpen": {
+    "message": "Inga webbsidor är öppna i det här fönstret."
+  },
+  "noPagesListed": {
+    "message": "Inga sidor på listan. Lägg till en nedan."
+  },
+  "pickerFailed": {
+    "message": "Chrome kunde inte öppna filväljaren."
+  },
+  "fileUnreadable": {
+    "message": "$NAME$ kunde inte läsas.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "thatFile": {
+    "message": "Den filen"
+  },
+  "imageRejected": {
+    "message": "$NAME$: $PROBLEM$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "problem": {
+        "content": "$2"
+      }
+    }
+  },
+  "imageType": {
+    "message": "Använd en bild i JPEG, PNG, GIF eller WebP."
+  },
+  "skippedOne": {
+    "message": "1 till hoppades över."
+  },
+  "skippedMany": {
+    "message": "$COUNT$ till hoppades över.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "imagesFailed": {
+    "message": "Chrome kunde inte öppna de bilderna."
+  },
+  "copyFailed": {
+    "message": "Chrome kunde inte spara en kopia av den."
+  },
+  "listAddDenied": {
+    "message": "Det skulle gå över $COUNT$ sidor, så det lades inte till.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "listShows": {
+    "message": "Listan visar de första $COUNT$ sidorna.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "enterAddress": {
+    "message": "Ange en webbadress, till exempel example.com."
+  },
+  "chooseImage": {
+    "message": "Välj en bildfil."
+  },
+  "fileEmpty": {
+    "message": "Den filen är tom."
+  },
+  "imageTooBig": {
+    "message": "Den bilden är över 30 MB."
+  },
+  "addMedia": {
+    "message": "Lägg till bild eller video"
+  },
+  "mediaType": {
+    "message": "Använd en bild i JPEG, PNG, GIF eller WebP, eller en video i MP4, MOV eller WebM."
+  },
+  "videoTooBig": {
+    "message": "Den videon är över 400 MB."
+  },
+  "videoTooLong": {
+    "message": "Den videon är längre än 1 minut."
+  },
+  "videoTooLarge": {
+    "message": "Den videon är större än 4K."
+  },
+  "videoCantPlay": {
+    "message": "Chrome kan inte spela upp den videon. Spara den som MP4 och försök igen."
+  },
+  "slideMissing": {
+    "message": "Den här bilden har ingen bildfil."
+  },
+  "slideAgain": {
+    "message": "Lägg till den här filen igen under Avancerade alternativ."
+  },
+  "paused": {
+    "message": "Pausad"
+  },
+  "controlPrev": {
+    "message": "Föregående sida"
+  },
+  "controlNext": {
+    "message": "Nästa sida"
+  },
+  "controlHold": {
+    "message": "Paus"
+  },
+  "controlPlay": {
+    "message": "Spela"
+  },
+  "working": {
+    "message": "Förbereder..."
+  },
+  "helpSwitchingIntro": {
+    "message": "Hur länge varje flik stannar på skärmen och hur bytet mellan flikar ser ut."
+  },
+  "helpSwitchingSeconds": {
+    "message": "1 till 3600. Musrörelse eller en tangent pausar växlingen i 3 sekunder. Sedan börjar hela tiden om på den aktuella fliken."
+  },
+  "helpSwitchingTransition": {
+    "message": "Ingen är ett direkt klipp. Alla andra val animerar bytet. Övergångar passar bäst för instrumentpaneler, bilder, video och statiska webbsidor. En tung webbsida vars innehåll fortsätter att ändras kan blinka. Välj Ingen för den sortens sida. På Chromes egna sidor, som den nya fliken, är bytet alltid ett klipp."
+  },
+  "helpSwitchingLength": {
+    "message": "1 till 10 sekunder, i steg om 0,5. Gråmarkerad så länge Ingen är valt."
+  },
+  "helpSwitchingReload": {
+    "message": "Läser in fliken du just lämnade i bakgrunden, så att den är uppdaterad när den kommer tillbaka. Med en övergång sker det alltid, eftersom en dold flik annars skulle visa den sista bilden av övergången ett ögonblick."
+  },
+  "helpTransitionIntro": {
+    "message": "Hur bytet från en flik till nästa ser ut."
+  },
+  "helpTransitionNone": {
+    "message": "Ett direkt klipp, utan animering. Förhandsvisningen nedan börjar på den valda effekten, eller på Pardörrar när Ingen eller Slumpmässig är valt."
+  },
+  "helpPopupNone": {
+    "message": "Ett direkt klipp, utan animering."
+  },
+  "helpResistIntro": {
+    "message": "För skärmar som människor kan nå, till exempel en lobby eller en disk."
+  },
+  "helpResistWhatTitle": {
+    "message": "Vad det gör"
+  },
+  "helpResistWhat": {
+    "message": "Normalt pausar varje musrörelse växlingen i 3 sekunder. Med det här påslaget krävs flera rörelser inom 2 sekunder, så en stöt eller en hand som passerar gör ingenting."
+  },
+  "helpResistChangeTitle": {
+    "message": "Ändra något"
+  },
+  "helpResistChange": {
+    "message": "Rör musen stadigt en stund. Växlingen pausar och förblir pausad så länge du fortsätter. Använd sedan sidan som vanligt."
+  },
+  "helpResistCursorTitle": {
+    "message": "Dold pekare"
+  },
+  "helpResistCursor": {
+    "message": "Med Dölj pekaren på lämnar en enda stöt pekaren dold. Den kommer tillbaka när pausen börjar."
+  },
+  "helpRandomIntro": {
+    "message": "Vilka effekter Slumpmässig får välja. Listan visas bara medan Slumpmässig är valt."
+  },
+  "helpRandomHowTitle": {
+    "message": "Hur det väljer"
+  },
+  "helpRandomHow": {
+    "message": "Varje markerad effekt kan spelas upp till två gånger innan varje markerad effekt har spelats en gång. Sedan börjar en ny runda. Samma effekt spelas inte två gånger i rad när det finns ett annat val."
+  },
+  "helpRandomOneTitle": {
+    "message": "Minst en"
+  },
+  "helpRandomOne": {
+    "message": "Slumpmässig behöver en effekt, så den sista rutan kan inte avmarkeras. Inga lämnar bara Pardörrar markerat, om inte en effekt redan är den enda."
+  },
+  "helpDisplayIntro": {
+    "message": "Hur skärmen beter sig under växlingen."
+  },
+  "helpDisplayAwake": {
+    "message": "Hindrar skärmen från att somna medan växlingen är på."
+  },
+  "helpDisplayFull": {
+    "message": "Gör fönstret helskärm när du trycker på Starta, eller när Starta när webbläsaren öppnas startar det. Om du lämnar helskärm medan skärmen är pausad sätter Spela tillbaka den."
+  },
+  "helpDisplayStartup": {
+    "message": "När Chrome öppnas startar växlingen i fönstret som har fokus. Förvalet du senast sparade eller läste in tillämpas först. Utan förval startar den med inställningarna som redan finns på den här datorn. Användbart för lobby- och NOC-skärmar som startar om för uppdateringar."
+  },
+  "helpDisplayCursor": {
+    "message": "Döljer pekaren på sidan under växlingen, tills du rör musen eller trycker på en tangent. Fungerar bara i ett helskärmsfönster."
+  },
+  "helpDisplayWhite": {
+    "message": "Färgen bakom en bild eller video, och mellanrummen i Flip- och Cube-övergångar. En egen färg kan skrivas, till exempel #3a7d8c. Svart är standard. Ett fönster och helskärm använder samma färg."
+  },
+  "helpPopupImageBg": {
+    "message": "Färgen bakom en bild eller video, och mellanrummen i Flip- och Cube-övergångar."
+  },
+  "helpDisplayMute": {
+    "message": "Stänger av ljudet på varje flik i fönstret som växlar så länge växlingen är på, även flikar som öppnas senare. Stoppa slår på ljudet igen på de flikar som den här inställningen tystade. En flik du själv tystade förblir tyst."
+  },
+  "helpTabsIntro": {
+    "message": "Välj sidorna den här skärmen visar och hur länge varje sida ligger kvar."
+  },
+  "helpTabsListTitle": {
+    "message": "Listan"
+  },
+  "helpTabsList": {
+    "message": "Den börjar som webbsidorna som är öppna nu. Växlingen fortsätter använda varje flik i fönstret tills du ändrar listan. Därefter använder den bara de här sidorna, i den här ordningen, och öppnar sidor som stängs medan växlingen är på."
+  },
+  "helpTabsOrderTitle": {
+    "message": "Ordning"
+  },
+  "helpTabsOrder": {
+    "message": "Dra punkterna till vänster om en rad för att flytta den sidan upp eller ned. Med punkterna markerade flyttar upp- och nedpilarna den också. Växlingen följer den här ordningen, uppifrån och ned, och börjar sedan om. Flikarna i webbläsaren flyttas så att de stämmer. Dubbelklicka på talet, eller markera det och tryck på Enter, för att skriva en ny plats."
+  },
+  "helpTabsTimeTitle": {
+    "message": "Tid"
+  },
+  "helpTabsTime": {
+    "message": "En tom tid använder sekunderna ovan. Skriv ett tal för att låta den sidan ligga en annan tid. Sidor med samma adress delar en rad."
+  },
+  "zoomFor": {
+    "message": "Zoom för $TITLE$, $PERCENT$",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      },
+      "percent": {
+        "content": "$2"
+      }
+    }
+  },
+  "zoomDefault": {
+    "message": "Använd standard"
+  },
+  "zoomNote": {
+    "message": "Gäller bara medan det här fönstret växlar. Chromes egen zoom för webbplatsen ändras inte."
+  },
+  "zoomMedia": {
+    "message": "Bilder och videor anpassas till skärmen."
+  },
+  "helpTabsZoomTitle": {
+    "message": "Zoom"
+  },
+  "helpTabsZoom": {
+    "message": "Välj \"Välj zoom för varje sida\" för zoom per sida. 100 % lämnar den på Chromes egen zoom. Två sidor på samma webbplats kan ha olika storlek. (Chrome kan inte detta av sig självt) Chromes egen zoom för webbplatsen ändras inte."
+  },
+  "guideZoom": {
+    "message": "Markera *Välj zoom för varje sida* för att visa en zoomknapp på varje rad. Om du avmarkerar sparas storlekarna och Chromes egen zoom används tills du markerar igen. Zoomknappen på en rad bestämmer hur stor sidan ser ut medan den växlar. 100 % lämnar sidan på Chromes egen zoom. Två sidor på samma webbplats kan ha olika storlek. Stopp ställer tillbaka varje sida. En bild eller en video har ingen zoomknapp, eftersom de anpassas till skärmen."
+  },
+  "helpTabsAddTitle": {
+    "message": "Lägga till och ta bort"
+  },
+  "helpTabsAdd": {
+    "message": "Lägg till tar en webbadress. Dubbelklicka på en adress på en rad för att ändra den. Bildknappen lägger till bilder (JPEG, PNG, GIF eller WebP, upp till 30 MB) eller videor (MP4, MOV eller WebM, upp till 1 minut, 400 MB och 4K). En kopia sparas på den här datorn. Samma filnamn är en rad, och den sist valda visas. Ta bort tar bort den raden och stänger fliken. Bildknappen på en bild- eller videorad byter ut den filen, även när den fungerar."
+  },
+  "helpTabsImageTitle": {
+    "message": "Hur en bild visas"
+  },
+  "helpTabsImage": {
+    "message": "En bild som är större än fönstret skalas ned tills den får plats, i helskärm eller inte. En mindre bild behåller sin storlek, centrerad. En bred bild har bakgrundsfärg ovanför och under. En hög bild har bakgrundsfärg på sidorna."
+  },
+  "helpTabsSavedTitle": {
+    "message": "Vad som sparas"
+  },
+  "helpTabsSaved": {
+    "message": "Den första ändringen som innehåller en webbadress frågar innan adressen sparas. Adresser och bildfilnamn stannar på den här datorn och skickas aldrig någonstans. Om du tar bort tillägget raderas de. Bildfilen raderas inte. Om du tar bort tillägget raderas även kopiorna av bilder och videor."
+  },
+  "helpHoursIntro": {
+    "message": "Kör bara under angivna tider, till exempel öppettider för en lobbyskärm."
+  },
+  "helpHoursOutsideTitle": {
+    "message": "Utanför tiderna"
+  },
+  "helpHoursOutside": {
+    "message": "Skärmen tonar till svart och växlingen stannar. Chrome kan inte stänga av en bildskärm, så den visar svart."
+  },
+  "helpHoursDayTitle": {
+    "message": "Varje dag"
+  },
+  "helpHoursDay": {
+    "message": "Varje dag har en egen brytare och egna tider, till exempel en kort lördag och en stängd söndag. En dag som är av förblir av."
+  },
+  "helpHoursMidnightTitle": {
+    "message": "Efter midnatt"
+  },
+  "helpHoursMidnight": {
+    "message": "Sluttiden måste vara senare än starten. 00:00 som slut betyder till midnatt, och nästa dag börjar klockan 00:00 för att fortsätta. Båda tiderna på 00:00 betyder hela den dagen. 08:00 till 08:00 är inget fönster."
+  },
+  "helpHoursWorkTitle": {
+    "message": "Arbeta på datorn"
+  },
+  "helpHoursWork": {
+    "message": "Rör musen eller tryck på en tangent så kommer sidan tillbaka. Med Motstå musrörelser på krävs en stadig rörelse, inte en enda stöt. Växlingen förblir av. Efter 60 sekunder utan inmatning blir skärmen svart igen."
+  },
+  "helpHoursBeginTitle": {
+    "message": "När tiderna börjar"
+  },
+  "helpHoursBegin": {
+    "message": "Varje flik läses in igen, skärmen tonar tillbaka och växlingen fortsätter."
+  },
+  "helpPresetsIntro": {
+    "message": "Spara en namngiven kopia av alla inställningar på den här sidan."
+  },
+  "helpPresetsSavedTitle": {
+    "message": "Vad som sparas"
+  },
+  "helpPresetsSaved": {
+    "message": "Sekunderna, övergången och dess längd, listan för Slumpmässig, Bildskärm, Öppettider och den sparade listan med Flikar med eventuella tider. Den kommer inte ihåg om växlingen är på, eller i vilket fönster den körs. Ljudavstängningen och zoomen för varje rad sparas också."
+  },
+  "helpPresetsActionsTitle": {
+    "message": "Spara, läs in, ta bort"
+  },
+  "helpPresetsActions": {
+    "message": "Spara förval lagrar inställningarna som de är nu. Att spara samma namn ersätter det förvalet. Läs in tillämpar det. Ta bort tar bort förvalet och lämnar de aktuella inställningarna som de är. Välj Ingen och sedan Läs in för att rensa förvalet som används vid start."
+  },
+  "helpPresetsFileTitle": {
+    "message": "Förvalsfiler"
+  },
+  "helpPresetsFile": {
+    "message": "Spara till fil hämtar de här inställningarna som en YAML-fil med namnet på förvalet du skrev eller valde. Läs in från fil läser en fil du väljer, tillämpar den och sparar den i listan under namnet i filen, så att den finns kvar efter en omstart. Ett förval utan namn använder filnamnet. Ett förval med samma namn ersätts. En fil du redan har sparat ligger kvar där du lade den när tillägget tas bort. En fil med sidadresser frågar innan den första adressen sparas."
+  },
+  "helpPresetsWhereTitle": {
+    "message": "Var det stannar"
+  },
+  "helpPresetsWhere": {
+    "message": "Förval stannar på den här datorn och skickas aldrig någonstans. Det du senast sparade eller läste in är det som Starta när webbläsaren öppnas använder. Ett förval med sidadresser frågar innan den första adressen sparas, på samma sätt som Flikar."
+  },
+  "missingTitle": {
+    "message": "Vissa filer finns inte längre på den här datorn"
+  },
+  "missingIntro": {
+    "message": "Förinställningen läses in ändå. Skärmen hoppar över de här filerna tills du lägger till dem igen."
+  },
+  "missingProceed": {
+    "message": "Fortsätt"
+  },
+  "tabFileMissing": {
+    "message": "Saknas. Hoppas över tills du lägger till den igen."
+  },
+  "guideAdvPresetsMissing": {
+    "message": "Om en bild eller video i den förinställningen inte längre finns på den här datorn visar Läs in filnamnen. Fortsätt läser in förinställningen. Raden markeras, och skärmen hoppar över filen tills du lägger till den igen. Bildknappen på raden, eller den bredvid *Lägg till*, kopierar en fil du väljer till dess plats."
+  },
+  "guideLimitsHealTitle": {
+    "message": "Självläkning"
+  },
+  "guideLimitsHealPages": {
+    "message": "En sida som inte laddas hoppas över, och raden markeras. Skärmen försöker igen och visar sidan när den laddas."
+  },
+  "guideLimitsHealFiles": {
+    "message": "En bild eller en video kopieras när du lägger till den, och skärmen fortsätter att använda den kopian. Att ta bort originalet medan en visning pågår ändrar inte visningen. Om den cachade kopian saknas hoppas bilden över och raden markeras. Använd bildknappen på raden, eller den bredvid *Lägg till*, för att återställa en trasig bild eller video."
+  },
+  "guideLimitsUpgradeTitle": {
+    "message": "När ett annat verktyg passar"
+  },
+  "guideLimitsUpgrade": {
+    "message": "Det här tillägget kör ett Chrome-fönster på en dator. Det styr inte en grupp skärmar från ett ställe, för ingen logg och skickar inga aviseringar. Det passar en vägg av paneler, en lobby eller ett pausrum, och en enkel bildmeny: sidorna förblir inloggade på den maskinen, bilderna stannar på den datorn, och tiderna och en förinställning räcker för den enda skärmen. Skärmar som behöver fjärrövervakning och loggning, eller central hantering, behöver ett annat verktyg."
+  },
+  "replaceFile": {
+    "message": "Ersätt $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "editAddress": {
+    "message": "Dubbelklicka för att ändra den här adressen."
+  },
+  "addressOnList": {
+    "message": "Den adressen finns redan i listan."
+  },
+  "usingEvery": {
+    "message": "Alla öppna flikar används. Ingenting sparas."
+  },
+  "accessTitle": {
+    "message": "Ett steg till"
+  },
+  "accessWhy": {
+    "message": "För att lägga till övergångar och pausa när du rör musen behöver Chrome ditt OK. Klicka på Tillåt på nästa skärm."
+  },
+  "accessPrivate": {
+    "message": "Inget lämnar din dator."
+  },
+  "accessContinue": {
+    "message": "Fortsätt"
+  },
+  "accessLater": {
+    "message": "Inte nu"
+  }
+}

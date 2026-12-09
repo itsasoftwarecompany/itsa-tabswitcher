@@ -1,0 +1,1234 @@
+{
+  "extName": {
+    "message": "Itsa Tab Switcher"
+  },
+  "extDesc": {
+    "message": "Fait défiler les onglets d’une fenêtre Chrome à intervalle fixe, avec transitions et horaires. Pour murs NOC, halls et bornes."
+  },
+  "optionsTitle": {
+    "message": "Options avancées - Itsa Tab Switcher"
+  },
+  "seconds": {
+    "message": "Secondes"
+  },
+  "oneSecondMore": {
+    "message": "Une seconde de plus"
+  },
+  "oneSecondLess": {
+    "message": "Une seconde de moins"
+  },
+  "transition": {
+    "message": "Transition"
+  },
+  "transitionLength": {
+    "message": "Durée de la transition"
+  },
+  "halfSecondMore": {
+    "message": "Une demi-seconde de plus"
+  },
+  "halfSecondLess": {
+    "message": "Une demi-seconde de moins"
+  },
+  "keepAwake": {
+    "message": "Garder l’écran allumé"
+  },
+  "fullscreenOnStart": {
+    "message": "Plein écran au démarrage"
+  },
+  "hideCursor": {
+    "message": "Masquer le curseur"
+  },
+  "whiteImageBg": {
+    "message": "Fond blanc derrière les images et les vidéos."
+  },
+  "whiteImageBgDefault": {
+    "message": "(le noir est le défaut)"
+  },
+  "imageBg": {
+    "message": "Couleur de fond"
+  },
+  "bgCustom": {
+    "message": "Personnalisée"
+  },
+  "bgCustomCode": {
+    "message": "Code de couleur"
+  },
+  "bgCustomInvalid": {
+    "message": "Saisissez une couleur comme #3a7d8c."
+  },
+  "bg_black": {
+    "message": "Noir"
+  },
+  "bg_charcoal": {
+    "message": "Anthracite"
+  },
+  "bg_dark_gray": {
+    "message": "Gris foncé"
+  },
+  "bg_gray": {
+    "message": "Gris"
+  },
+  "bg_light_gray": {
+    "message": "Gris clair"
+  },
+  "bg_white": {
+    "message": "Blanc"
+  },
+  "bg_navy": {
+    "message": "Bleu marine"
+  },
+  "bg_dark_blue": {
+    "message": "Bleu foncé"
+  },
+  "bg_teal": {
+    "message": "Sarcelle"
+  },
+  "bg_forest": {
+    "message": "Vert forêt"
+  },
+  "bg_olive": {
+    "message": "Olive"
+  },
+  "bg_brown": {
+    "message": "Brun"
+  },
+  "bg_red": {
+    "message": "Rouge"
+  },
+  "bg_maroon": {
+    "message": "Bordeaux"
+  },
+  "bg_plum": {
+    "message": "Prune"
+  },
+  "bg_sky": {
+    "message": "Bleu ciel"
+  },
+  "bg_mint": {
+    "message": "Menthe"
+  },
+  "bg_sage": {
+    "message": "Sauge"
+  },
+  "bg_sand": {
+    "message": "Sable"
+  },
+  "bg_cream": {
+    "message": "Crème"
+  },
+  "bg_peach": {
+    "message": "Pêche"
+  },
+  "bg_rose": {
+    "message": "Rose"
+  },
+  "bg_lavender": {
+    "message": "Lavande"
+  },
+  "bg_steel": {
+    "message": "Bleu acier"
+  },
+  "requiresFullscreen": {
+    "message": "(nécessite le plein écran)"
+  },
+  "start": {
+    "message": "Démarrer"
+  },
+  "stop": {
+    "message": "Arrêter"
+  },
+  "advancedOptions": {
+    "message": "Options avancées"
+  },
+  "switching": {
+    "message": "Défilement"
+  },
+  "helpSwitching": {
+    "message": "Aide : Défilement"
+  },
+  "secondsOnEach": {
+    "message": "Secondes sur chaque onglet"
+  },
+  "defaultSeconds": {
+    "message": "Secondes par défaut"
+  },
+  "helpTransition": {
+    "message": "Aide : Transition"
+  },
+  "helpImageBg": {
+    "message": "Aide : Couleur de fond"
+  },
+  "fx_none": {
+    "message": "Aucun"
+  },
+  "fx_random": {
+    "message": "Aléatoire"
+  },
+  "fx_barn_doors": {
+    "message": "Portes"
+  },
+  "fx_blinds": {
+    "message": "Stores"
+  },
+  "fx_blur_fade": {
+    "message": "Flou et fondu"
+  },
+  "fx_clock": {
+    "message": "Horloge"
+  },
+  "fx_cube": {
+    "message": "Cube"
+  },
+  "fx_diamonds": {
+    "message": "Losanges"
+  },
+  "fx_dissolve": {
+    "message": "Fondu"
+  },
+  "fx_door": {
+    "message": "Porte"
+  },
+  "fx_fade_black": {
+    "message": "Fondu au noir"
+  },
+  "fx_fade_white": {
+    "message": "Fondu au blanc"
+  },
+  "fx_fall": {
+    "message": "Chute"
+  },
+  "fx_flip": {
+    "message": "Retournement"
+  },
+  "fx_iris": {
+    "message": "Iris"
+  },
+  "fx_pinch_whirl": {
+    "message": "Pincement et tourbillon"
+  },
+  "fx_push_left": {
+    "message": "Pousser à gauche"
+  },
+  "fx_push_right": {
+    "message": "Pousser à droite"
+  },
+  "fx_push_up": {
+    "message": "Pousser vers le haut"
+  },
+  "fx_shutters": {
+    "message": "Volets"
+  },
+  "fx_slide_left": {
+    "message": "Glisser à gauche"
+  },
+  "fx_slide_right": {
+    "message": "Glisser à droite"
+  },
+  "fx_slide_up": {
+    "message": "Glisser vers le haut"
+  },
+  "fx_slow_zoom": {
+    "message": "Zoom lent"
+  },
+  "fx_split": {
+    "message": "Séparation"
+  },
+  "fx_squares": {
+    "message": "Carrés"
+  },
+  "fx_swipe_down": {
+    "message": "Balayage vers le bas"
+  },
+  "fx_swipe_left": {
+    "message": "Balayage à gauche"
+  },
+  "fx_swipe_right": {
+    "message": "Balayage à droite"
+  },
+  "fx_swipe_up": {
+    "message": "Balayage vers le haut"
+  },
+  "fx_zoom_in": {
+    "message": "Zoom avant"
+  },
+  "fx_zoom_out": {
+    "message": "Zoom arrière"
+  },
+  "reloadLeave": {
+    "message": "Recharger chaque onglet après l’avoir quitté"
+  },
+  "reloadHintOn": {
+    "message": "(garde les pages à jour)"
+  },
+  "reloadHintOff": {
+    "message": "(activé par défaut avec une transition)"
+  },
+  "resistMouse": {
+    "message": "Résister à la souris"
+  },
+  "helpResist": {
+    "message": "Aide : Résister à la souris"
+  },
+  "randomHeading": {
+    "message": "L’aléatoire pioche parmi"
+  },
+  "randomAtLeast": {
+    "message": "(au moins un)"
+  },
+  "helpRandom": {
+    "message": "Aide : L’aléatoire pioche parmi"
+  },
+  "poolAll": {
+    "message": "Tous"
+  },
+  "poolNone": {
+    "message": "Aucun"
+  },
+  "display": {
+    "message": "Affichage"
+  },
+  "helpDisplay": {
+    "message": "Aide : Affichage"
+  },
+  "startOnStartup": {
+    "message": "Démarrer au lancement du navigateur"
+  },
+  "muteWindow": {
+    "message": "Couper le son de la fenêtre"
+  },
+  "tabs": {
+    "message": "Onglets"
+  },
+  "helpTabs": {
+    "message": "Aide : Onglets"
+  },
+  "tabHintOpen": {
+    "message": "Voici les pages web ouvertes maintenant. Faites glisser les points, ou double-cliquez un nombre, pour changer l’ordre. Un temps vide utilise les secondes ci-dessus. Modifier cette liste l’enregistre, et le défilement n’utilise plus que ces pages. Double-cliquez sur une adresse pour la modifier."
+  },
+  "tabHintSaved": {
+    "message": "Le défilement n’utilise que ces pages, dans cet ordre. Faites glisser les points, ou double-cliquez un nombre, pour changer l’ordre. Si vous fermez un onglet, cette page est retirée. Un temps vide utilise les secondes ci-dessus. Double-cliquez sur une adresse pour la modifier."
+  },
+  "tabPageOf": {
+    "message": "$PAGE$ sur $COUNT$",
+    "placeholders": {
+      "page": {
+        "content": "$1"
+      },
+      "count": {
+        "content": "$2"
+      }
+    }
+  },
+  "tabPagePrev": {
+    "message": "Précédent"
+  },
+  "tabPageNext": {
+    "message": "Suivant"
+  },
+  "consentTitle": {
+    "message": "Enregistrer ces adresses de pages sur cet ordinateur ?"
+  },
+  "consentBody": {
+    "message": "Pour rouvrir ces pages après un redémarrage ou une mise à jour de Chrome, Itsa Tab Switcher enregistre chaque adresse de cette liste."
+  },
+  "consentNoQuery": {
+    "message": "Sans la partie après le point d’interrogation"
+  },
+  "consentStays": {
+    "message": "Reste sur cet ordinateur et n’est jamais envoyé ailleurs"
+  },
+  "consentClear": {
+    "message": "Utiliser tous les onglets ouverts efface la liste à l’écran. Supprimer, sous Préréglages, retire une configuration enregistrée. Retirer l’extension efface les deux"
+  },
+  "consentFile": {
+    "message": "Enregistrer dans un fichier télécharge une copie. L’extension n’envoie pas ce fichier, et la retirer ne le supprime pas"
+  },
+  "allow": {
+    "message": "Autoriser"
+  },
+  "cancel": {
+    "message": "Annuler"
+  },
+  "pageAddress": {
+    "message": "Adresse de la page"
+  },
+  "add": {
+    "message": "Ajouter"
+  },
+  "addImage": {
+    "message": "Ajouter une image"
+  },
+  "useEveryTab": {
+    "message": "Utiliser tous les onglets ouverts"
+  },
+  "hoursTitle": {
+    "message": "Heures de fonctionnement"
+  },
+  "helpHours": {
+    "message": "Aide : Heures de fonctionnement"
+  },
+  "hoursOnly": {
+    "message": "Ne fonctionner qu’aux heures indiquées"
+  },
+  "hoursHint": {
+    "message": "L’heure de fin doit être après l’heure de début. Les deux à 00:00 signifient toute la journée. Pour continuer après minuit, terminez un jour à 00:00 et commencez le suivant à 00:00."
+  },
+  "hoursOrder": {
+    "message": "L’heure de fin doit être après l’heure de début. Pour toute la journée, mettez les deux à 00:00. Pour continuer après minuit, terminez ce jour à 00:00 et commencez le suivant à 00:00."
+  },
+  "endLater": {
+    "message": "La fin doit être après le début. Pour toute la journée, mettez les deux à 00:00."
+  },
+  "allDay": {
+    "message": "Toute la journée"
+  },
+  "untilMidnight": {
+    "message": "Jusqu’à minuit"
+  },
+  "hoursTo": {
+    "message": "à"
+  },
+  "dayFrom": {
+    "message": "$NAME$ de",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "dayTo": {
+    "message": "$NAME$ à",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "minutesLater": {
+    "message": "$LABEL$ : 15 minutes plus tard",
+    "placeholders": {
+      "label": {
+        "content": "$1"
+      }
+    }
+  },
+  "minutesEarlier": {
+    "message": "$LABEL$ : 15 minutes plus tôt",
+    "placeholders": {
+      "label": {
+        "content": "$1"
+      }
+    }
+  },
+  "presets": {
+    "message": "Préréglages"
+  },
+  "helpPresets": {
+    "message": "Aide : Préréglages"
+  },
+  "presetsHint": {
+    "message": "Enregistrez tous les réglages de cette page sous un nom, puis rechargez-les plus tard. Les préréglages restent sur cet ordinateur. Enregistrer dans un fichier télécharge le préréglage choisi, ou le nom saisi, en fichier YAML. Charger depuis un fichier l’applique et l’ajoute à la liste."
+  },
+  "presetNamePh": {
+    "message": "Nom du préréglage"
+  },
+  "presetName": {
+    "message": "Nom du préréglage"
+  },
+  "savePreset": {
+    "message": "Enregistrer le préréglage"
+  },
+  "savedPresets": {
+    "message": "Préréglages enregistrés"
+  },
+  "load": {
+    "message": "Charger"
+  },
+  "delete": {
+    "message": "Supprimer"
+  },
+  "saveToFile": {
+    "message": "Enregistrer dans un fichier"
+  },
+  "loadFromFile": {
+    "message": "Charger depuis un fichier"
+  },
+  "about": {
+    "message": "À propos"
+  },
+  "aboutBody": {
+    "message": "Les transitions sont faites pour des pages immobiles, comme les tableaux de bord et l’affichage. Une page animée, ou qui change au rechargement, peut scintiller. Avec une transition choisie, chaque onglet se recharge quand vous le quittez. Bouger la souris ou appuyer sur une touche met le défilement en pause pendant 3 secondes."
+  },
+  "guideTitle": {
+    "message": "Comment utiliser Itsa Tab Switcher"
+  },
+  "guideTocTitle": {
+    "message": "Sommaire"
+  },
+  "guideQuickTitle": {
+    "message": "Guide de démarrage"
+  },
+  "guideStartingTitle": {
+    "message": "Au démarrage"
+  },
+  "guideLead": {
+    "message": "Itsa Tab Switcher montre les pages d’une fenêtre Chrome, l’une après l’autre. Utilisez-le pour un mur de tableaux de bord, un hall ou une salle de pause, ou un menu simple d’images."
+  },
+  "guideStartTitle": {
+    "message": "Le mettre en marche"
+  },
+  "guideStep1": {
+    "message": "Ouvrez les pages que cet écran doit montrer, et connectez-vous à chacune."
+  },
+  "guideStep2": {
+    "message": "Cliquez sur l’icône Itsa Tab Switcher."
+  },
+  "guideStep3": {
+    "message": "Réglez *Secondes*. 10 est un bon début."
+  },
+  "guideStep4": {
+    "message": "Activez *Garder l’écran allumé* pour que l’écran ne se mette pas en veille."
+  },
+  "guideStep5": {
+    "message": "Pour un mur ou un hall, activez aussi *Plein écran au démarrage* et *Masquer le curseur*."
+  },
+  "guideStep6": {
+    "message": "Cliquez sur *Démarrer*. L’icône affiche ON en vert. Cliquez de nouveau sur l’icône, puis sur *Arrêter*, quand vous avez fini. La première fois que vous cliquez sur *Démarrer*, une courte note explique l’accès que Chrome demande ensuite. Choisissez *Continuer*, puis *Autoriser* dans Chrome."
+  },
+  "guideAccess": {
+    "message": "Sans cet accès, Itsa Tab Switcher ne peut pas faire défiler les onglets. Si vous choisissez *Plus tard* ou refusez dans Chrome, rien ne démarre, et le prochain *Démarrer* redemande l’accès. L’extension n’utilise cet accès que sur les pages de la fenêtre qui défile, et rien ne quitte cet ordinateur."
+  },
+  "guidePause": {
+    "message": "Bougez la souris ou appuyez sur une touche et l’écran se met en pause 3 secondes, pour que quelqu’un puisse utiliser l’ordinateur. Tant que vous utilisez l’ordinateur, il reste en pause. Une fois terminé, ne touchez plus à la souris ni au clavier : il reprend ensuite sur la page qui était affichée."
+  },
+  "guideControls": {
+    "message": "Pendant que l’écran est en pause, le coin inférieur droit affiche Précédente, Suivante, Pause et Lecture. Pause garde cette page jusqu’à Lecture. Précédente et Suivante sautent d’une page, sans animation, et restent en pause."
+  },
+  "guideTransition": {
+    "message": "*Transition* est l’animation entre les pages. Les transitions conviennent surtout aux pages statiques, aux tableaux de bord, aux images et aux vidéos. Si vous avez des pages au contenu dynamique, laissez *Aucun* pour une coupe nette."
+  },
+  "guidePagesTitle": {
+    "message": "Choisir les pages"
+  },
+  "guidePagesBody": {
+    "message": "Tant que vous ne changez pas la liste, les 60 premiers onglets de la fenêtre passent à leur tour. Ouvrez *Options avancées*, le lien sous *Démarrer*, quand l’écran doit montrer une liste fixe."
+  },
+  "guidePagesEdit": {
+    "message": "Ajoutez une page, retirez-en une, faites glisser une ligne, ou double-cliquez son nombre et saisissez une nouvelle place. Laissez le temps vide pour utiliser *Secondes*. Saisissez un nombre pour garder cette page un autre temps. Double-cliquez sur une adresse pour la modifier."
+  },
+  "guidePagesAllow": {
+    "message": "La première fois que vous enregistrez l’adresse d’une page, choisissez *Autoriser*. La liste reste sur cet ordinateur."
+  },
+  "guidePictures": {
+    "message": "Le bouton d’image à côté de *Ajouter* ajoute une ou plusieurs images (JPEG, PNG, GIF ou WebP) ou des vidéos (MP4, MOV ou WebM). Chaque fichier a sa propre ligne. Une grande image rétrécit pour tenir dans l’écran. Une petite garde sa taille. Une vidéo se lit depuis le début et ne boucle pas."
+  },
+  "guideReload": {
+    "message": "Pour un tableau de bord qui doit rester à jour, activez *Recharger chaque onglet après l’avoir quitté*."
+  },
+  "guideLeaveTitle": {
+    "message": "Le laisser tourner"
+  },
+  "guideStartup": {
+    "message": "*Démarrer au lancement du navigateur*, dans *Options avancées*, relance l’écran quand Chrome s’ouvre. Enregistrez un préréglage une fois l’écran comme vous le voulez. C’est celui que le démarrage utilise."
+  },
+  "guideHours": {
+    "message": "*Ne fonctionner qu’aux heures indiquées* passe l’écran au noir en dehors de ces heures et le ramène quand les heures commencent."
+  },
+  "guideSound": {
+    "message": "*Couper le son de la fenêtre* si une page a du son. Le haut-parleur d’une ligne coupe seulement cette page. Une image n’a pas de haut-parleur, car elle est silencieuse. Une vidéo en garde un."
+  },
+  "guideResist": {
+    "message": "Si des gens peuvent atteindre l’écran, activez *Résister à la souris* pour qu’un choc ne le mette pas en pause."
+  },
+  "guideFailed": {
+    "message": "Si une page ne se charge pas, par exemple parce que le réseau est en panne, l’écran l’ignore et affiche la suivante. Il réessaie de temps en temps et la remet dès qu’elle se charge. Une page ignorée est signalée dans la liste sous *Options avancées*."
+  },
+  "guideStartingPass": {
+    "message": "Quand vous cliquez sur *Démarrer* avec une *Transition* autre que *Aucun*, l’écran montre chaque page une fois et revient à la page de départ. Le coin de la page indique « Préparation... » pendant ce passage. Les pages se relaient ensuite. Avec *Aucun*, elles se relaient tout de suite."
+  },
+  "guideStartingStill": {
+    "message": "*Transition* est faite pour des pages immobiles, comme les tableaux de bord et les menus. Une page qui bouge, ou qui change après un rechargement, peut scintiller. Toute transition autre que *Aucun* recharge une page après que vous l’avez quittée. *Aucun* laisse la page tranquille, sauf si *Recharger chaque onglet après l’avoir quitté* est activé."
+  },
+  "guideAdvOwn": {
+    "message": "La page *Options avancées* ne passe jamais à son tour, vous pouvez donc la laisser ouverte et changer les réglages quand vous en avez besoin."
+  },
+  "guideAdvSwitch": {
+    "message": "*Défilement* règle combien de temps chaque page reste, et à quoi ressemble le passage à la suivante."
+  },
+  "guideAdvSeconds": {
+    "message": "*Secondes sur chaque onglet* est le temps de chaque page. Une ligne sous *Onglets* peut donner à une page son propre temps."
+  },
+  "guideAdvTransition": {
+    "message": "*Transition* est l’animation entre les pages. *Aucun* est une coupe nette. *Aléatoire* utilise les effets que vous cochez sous *L’aléatoire pioche parmi*. Cochez-en au moins un. Le ? à côté de *Transition* peut lancer un aperçu."
+  },
+  "guideAdvLength": {
+    "message": "*Durée de la transition* est la durée de cette animation. Le champ reste gris tant que *Aucun* est choisi."
+  },
+  "guideAdvReload": {
+    "message": "*Recharger chaque onglet après l’avoir quitté* actualise une page après le passage à la suivante, pour qu’un tableau de bord reste à jour. Avec une transition choisie, les pages s’actualisent déjà ainsi."
+  },
+  "guideAdvResist": {
+    "message": "*Résister à la souris* est pour un écran à portée de main. Un choc ne met pas l’écran en pause. Une touche le fait encore."
+  },
+  "guideAdvDisplay": {
+    "message": "*Affichage* est ce que fait l’écran pendant qu’il tourne. Les mêmes cases sont dans la fenêtre de l’icône, sauf *Démarrer au lancement du navigateur* et *Couper le son de la fenêtre*, qui sont seulement ici."
+  },
+  "guideAdvAwake": {
+    "message": "*Garder l’écran allumé* empêche l’écran de se mettre en veille."
+  },
+  "guideAdvFull": {
+    "message": "*Plein écran au démarrage* remplit l’écran quand vous appuyez sur *Démarrer*, et quand l’écran démarre avec Chrome. Si vous quittez le plein écran pendant que l’écran est en pause, *Lire* le rétablit."
+  },
+  "guideAdvStartup": {
+    "message": "*Démarrer au lancement du navigateur* lance l’écran quand Chrome s’ouvre. Il utilise le préréglage enregistré ou chargé en dernier. Enregistrez-le de nouveau après un changement."
+  },
+  "guideAdvCursor": {
+    "message": "*Masquer le curseur* cache le pointeur jusqu’à ce que quelqu’un bouge la souris ou appuie sur une touche. Cela ne marche qu’en plein écran."
+  },
+  "guideAdvWhite": {
+    "message": "*Couleur de fond* est la couleur derrière une image ou une vidéo, et les vides des transitions Flip et Cube. Le bouton montre la couleur actuelle ; cliquez dessus pour changer la couleur. Une couleur personnalisée peut être saisie, comme #3a7d8c. Le noir est la valeur par défaut."
+  },
+  "guideAdvMute": {
+    "message": "*Couper le son de la fenêtre* coupe le son de toutes les pages pendant que l’écran tourne. *Arrêter* rétablit le son. Une page que vous avez coupée vous-même reste silencieuse."
+  },
+  "guideAdvTabs": {
+    "message": "*Onglets* est la liste des pages que l’écran montre."
+  },
+  "guideAdvTabsList": {
+    "message": "Tant que vous ne changez pas la liste, les 60 premiers onglets ouverts passent à leur tour. Ajoutez une page, retirez-en une, faites glisser une ligne, ou double-cliquez son nombre et saisissez une nouvelle place, et la liste est enregistrée. La première fois, choisissez *Autoriser*. La liste reste sur cet ordinateur. L’adresse enregistrée laisse de côté tout ce qui suit un point d’interrogation. Double-cliquez sur une adresse pour la modifier."
+  },
+  "guideAdvTabsTime": {
+    "message": "Laissez le temps d’une ligne vide pour utiliser les secondes du dessus. Saisissez un nombre pour garder cette page un autre temps."
+  },
+  "guideAdvTabsImage": {
+    "message": "Le bouton d’image à côté de *Ajouter* ajoute une ou plusieurs images (JPEG, PNG, GIF ou WebP) ou des vidéos (MP4, MOV ou WebM). Chaque fichier a sa propre ligne. Une grande image rétrécit pour tenir. Une petite garde sa taille. Une vidéo se lit depuis le début et ne boucle pas. Le bouton image de cette ligne, ou celui à côté de *Ajouter*, copie un fichier que vous choisissez à sa place. Le bouton image d'une ligne d'image ou de vidéo remplace ce fichier, même s'il fonctionne."
+  },
+  "guideAdvTabsSound": {
+    "message": "Le haut-parleur d’une ligne coupe le son de cette page. *Couper le son de la fenêtre* montre toutes les lignes comme coupées. Réactiver une ligne désactive *Couper le son de la fenêtre* et laisse les autres lignes coupées. Une image n’a pas de commande audio, car elle est silencieuse."
+  },
+  "guideAdvTabsReset": {
+    "message": "*Utiliser tous les onglets ouverts* efface la liste et revient à ce qui est ouvert. Cela ne supprime pas les préréglages."
+  },
+  "guideAdvHours": {
+    "message": "Utilisez *Heures de fonctionnement* quand l’écran ne doit tourner qu’une partie de la journée."
+  },
+  "guideAdvHoursOn": {
+    "message": "Cochez *Ne fonctionner qu’aux heures indiquées*. Chaque jour a son propre interrupteur et ses propres heures de début et de fin. En dehors de ces heures, l’écran passe au noir jusqu’à ce qu’elles commencent. L’écran reste allumé, prêt quand les heures commencent. Quand les heures commencent, chaque onglet se recharge et l’alternance reprend."
+  },
+  "guideAdvHoursWork": {
+    "message": "Bougez la souris ou appuyez sur une touche et la page revient, pour que l’ordinateur puisse servir. Après une minute sans rien toucher, l’écran repasse au noir. Avec *Résister à la souris* activé, un seul coup ne suffit pas."
+  },
+  "guideAdvHoursMidnight": {
+    "message": "L’heure de fin doit être après l’heure de début. Les deux à 00:00 signifient toute la journée. Pour continuer après minuit, terminez un jour à 00:00 et commencez le suivant à 00:00."
+  },
+  "guideAdvPresets": {
+    "message": "Un préréglage est cette page enregistrée sous un nom : les durées, la transition, les cases d’affichage, les heures et la liste des pages. Le silence de chaque ligne est aussi conservé."
+  },
+  "guideAdvPresetsUse": {
+    "message": "Saisissez un nom et choisissez *Enregistrer le préréglage*. *Charger* remet cette configuration. *Supprimer* l’enlève et laisse l’écran tel quel."
+  },
+  "guideAdvPresetsStartup": {
+    "message": "Le préréglage enregistré ou chargé en dernier est celui qu’utilise *Démarrer au lancement du navigateur*."
+  },
+  "guideAdvPresetsNone": {
+    "message": "Choisissez *Aucun*, puis *Charger*, pour effacer le préréglage utilisé au démarrage."
+  },
+  "guideAdvPresetsFile": {
+    "message": "*Enregistrer dans un fichier* télécharge une copie à emporter sur un autre ordinateur. *Charger depuis un fichier* remet cette copie. Choisissez de nouveau les images et les vidéos là-bas. Les connexions ne suivent pas."
+  },
+  "guideLimitsTitle": {
+    "message": "Limites"
+  },
+  "guideLimitsImagesTitle": {
+    "message": "Images"
+  },
+  "guideLimitsTabs": {
+    "message": "La liste contient jusqu’à 60 onglets ou pages. Les images et les vidéos comptent dans ces 60. Si un ajout dépassait 60, rien de cet ajout n’est mis dans la liste. Sans liste enregistrée, l’écran utilise les 60 premiers onglets de la fenêtre. Le temps d’une ligne peut aller de 1 à 3600 secondes, soit une heure. Le temps de chaque page utilise la même plage."
+  },
+  "guideLimitsImages": {
+    "message": "Une image est un fichier JPEG, PNG, GIF ou WebP, jusqu’à 30 Mo. Un fichier plus gros, vide ou d’un autre type n’est pas ajouté. Deux fichiers du même nom font une seule ligne."
+  },
+  "guideLimitsVideo": {
+    "message": "Une vidéo est un fichier MP4, MOV ou WebM. Elle doit durer 1 minute ou moins, peser 400 Mo ou moins et ne pas dépasser la 4K. Les MKV et AVI ne sont pas acceptés, car Chrome ne peut pas les lire."
+  },
+  "guideLimitsVideoTime": {
+    "message": "Les secondes d’une ligne vidéo partent de la durée du clip, arrondie à la seconde entière supérieure, et ne dépassent jamais 60. Vous pouvez baisser ce nombre. Vous ne pouvez pas le monter au-delà de la durée du clip."
+  },
+  "guideLimitsTransitionsTitle": {
+    "message": "Transitions"
+  },
+  "guideLimitsTransitions": {
+    "message": "Les transitions conviennent mieux aux tableaux de bord, aux images, à la vidéo et aux pages web statiques. Une page web lourde dont le contenu continue de changer peut clignoter. Choisissez *Aucun* pour ces types de pages."
+  },
+  "guideBackToTop": {
+    "message": "Retour en haut"
+  },
+  "preview": {
+    "message": "Aperçu"
+  },
+  "transitionPreview": {
+    "message": "Aperçu de la transition"
+  },
+  "previewFrame": {
+    "message": "Aperçu de la transition"
+  },
+  "previewSelect": {
+    "message": "Transition à prévisualiser"
+  },
+  "play": {
+    "message": "Lire"
+  },
+  "previewLength": {
+    "message": "Se joue à la durée de transition réglée sous Défilement."
+  },
+  "close": {
+    "message": "Fermer"
+  },
+  "page1": {
+    "message": "Page 1"
+  },
+  "page2": {
+    "message": "Page 2"
+  },
+  "image": {
+    "message": "Image"
+  },
+  "video": {
+    "message": "Vidéo"
+  },
+  "secondsOnTitle": {
+    "message": "Secondes sur $TITLE$",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "zoomEach": {
+    "message": "Régler le zoom de chaque page."
+  },
+  "secUnit": {
+    "message": "s"
+  },
+  "remove": {
+    "message": "Retirer"
+  },
+  "removeName": {
+    "message": "Retirer $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "muteName": {
+    "message": "Couper le son de $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "unmuteName": {
+    "message": "Rétablir le son de $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "orderPlace": {
+    "message": "Position de $TITLE$. Double-cliquez pour saisir une nouvelle place.",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "moveTitle": {
+    "message": "Déplacer $TITLE$. Faites glisser, ou utilisez les flèches haut et bas.",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "noPresets": {
+    "message": "Aucun préréglage pour l’instant"
+  },
+  "namePreset": {
+    "message": "Nommez le préréglage."
+  },
+  "updatedName": {
+    "message": "Mis à jour : $NAME$.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "savedName": {
+    "message": "Enregistré : $NAME$.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "loadedName": {
+    "message": "Chargé : $NAME$.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "loadedNone": {
+    "message": "Le démarrage utilisera les réglages déjà présents sur cet ordinateur."
+  },
+  "savedFile": {
+    "message": "Enregistré : $NAME$.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "nameBeforeFile": {
+    "message": "Nommez le préréglage, ou choisissez-en un, avant d’enregistrer un fichier."
+  },
+  "fileTooLarge": {
+    "message": "Ce fichier est trop volumineux."
+  },
+  "fileNotConfig": {
+    "message": "Ce fichier n’est pas une configuration."
+  },
+  "imported": {
+    "message": "Importé"
+  },
+  "loadedReplaced": {
+    "message": "Chargé : $NAME$. Il a remplacé le préréglage de ce nom.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "loadedListed": {
+    "message": "Chargé : $NAME$. Il est dans la liste des préréglages.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "deletedName": {
+    "message": "Supprimé : $NAME$.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "tabsListFailed": {
+    "message": "Chrome n’a pas pu lister les onglets de cette fenêtre."
+  },
+  "tabFailed": {
+    "message": "Page cassée. Nouvel essai au prochain passage."
+  },
+  "noPagesOpen": {
+    "message": "Aucune page web n’est ouverte dans cette fenêtre."
+  },
+  "noPagesListed": {
+    "message": "Aucune page dans la liste. Ajoutez-en une ci-dessous."
+  },
+  "pickerFailed": {
+    "message": "Chrome n’a pas pu ouvrir le sélecteur de fichiers."
+  },
+  "fileUnreadable": {
+    "message": "$NAME$ n’a pas pu être lu.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "thatFile": {
+    "message": "Ce fichier"
+  },
+  "imageRejected": {
+    "message": "$NAME$ : $PROBLEM$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "problem": {
+        "content": "$2"
+      }
+    }
+  },
+  "imageType": {
+    "message": "Utilisez une image JPEG, PNG, GIF ou WebP."
+  },
+  "skippedOne": {
+    "message": "1 autre a été ignoré."
+  },
+  "skippedMany": {
+    "message": "$COUNT$ autres ont été ignorés.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "imagesFailed": {
+    "message": "Chrome n’a pas pu ouvrir ces images."
+  },
+  "copyFailed": {
+    "message": "Chrome n’a pas pu en conserver une copie."
+  },
+  "listAddDenied": {
+    "message": "Cela dépasserait $COUNT$ pages, donc cela n’a pas été ajouté.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "listShows": {
+    "message": "La liste affiche les $COUNT$ premières pages.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "enterAddress": {
+    "message": "Saisissez une adresse web, comme example.com."
+  },
+  "chooseImage": {
+    "message": "Choisissez un fichier image."
+  },
+  "fileEmpty": {
+    "message": "Ce fichier est vide."
+  },
+  "imageTooBig": {
+    "message": "Cette image dépasse 30 Mo."
+  },
+  "addMedia": {
+    "message": "Ajouter une image ou une vidéo"
+  },
+  "mediaType": {
+    "message": "Utilisez une image JPEG, PNG, GIF ou WebP, ou une vidéo MP4, MOV ou WebM."
+  },
+  "videoTooBig": {
+    "message": "Cette vidéo dépasse 400 Mo."
+  },
+  "videoTooLong": {
+    "message": "Cette vidéo dure plus de 1 minute."
+  },
+  "videoTooLarge": {
+    "message": "Cette vidéo est plus grande que la 4K."
+  },
+  "videoCantPlay": {
+    "message": "Chrome ne peut pas lire cette vidéo. Enregistrez-la au format MP4 et réessayez."
+  },
+  "slideMissing": {
+    "message": "Cette diapositive n’a pas d’image."
+  },
+  "slideAgain": {
+    "message": "Ajoutez de nouveau ce fichier dans Options avancées."
+  },
+  "paused": {
+    "message": "En pause"
+  },
+  "controlPrev": {
+    "message": "Page précédente"
+  },
+  "controlNext": {
+    "message": "Page suivante"
+  },
+  "controlHold": {
+    "message": "Pause"
+  },
+  "controlPlay": {
+    "message": "Lecture"
+  },
+  "working": {
+    "message": "Préparation..."
+  },
+  "helpSwitchingIntro": {
+    "message": "Combien de temps chaque onglet reste à l’écran, et à quoi ressemble le passage d’un onglet à l’autre."
+  },
+  "helpSwitchingSeconds": {
+    "message": "De 1 à 3600. Bouger la souris ou appuyer sur une touche met le défilement en pause pendant 3 secondes. Ensuite, la durée complète recommence sur l’onglet affiché."
+  },
+  "helpSwitchingTransition": {
+    "message": "Aucun est une coupe instantanée. Tout autre choix anime le passage. Les transitions conviennent mieux aux tableaux de bord, aux images, à la vidéo et aux pages web statiques. Une page web lourde dont le contenu continue de changer peut clignoter. Choisissez Aucun pour ce type de page. Sur les pages de Chrome, comme le nouvel onglet, le passage est toujours une coupe."
+  },
+  "helpSwitchingLength": {
+    "message": "De 1 à 10 secondes, par pas de 0,5. Grisé tant que Aucun est choisi."
+  },
+  "helpSwitchingReload": {
+    "message": "Recharge en arrière-plan l’onglet que vous venez de quitter, pour qu’il soit à jour à son retour. Avec une transition cela se produit toujours, sinon un onglet masqué afficherait un instant la dernière image de la transition."
+  },
+  "helpTransitionIntro": {
+    "message": "À quoi ressemble le passage d’un onglet au suivant."
+  },
+  "helpTransitionNone": {
+    "message": "Une coupe instantanée, sans animation. L’aperçu ci-dessous commence sur l’effet choisi, ou sur Portes si Aucun ou Aléatoire est choisi."
+  },
+  "helpPopupNone": {
+    "message": "Une coupe instantanée, sans animation."
+  },
+  "helpResistIntro": {
+    "message": "Pour les écrans à portée de main, comme un hall ou un comptoir."
+  },
+  "helpResistWhatTitle": {
+    "message": "Ce que cela fait"
+  },
+  "helpResistWhat": {
+    "message": "D’ordinaire, tout mouvement de la souris met le défilement en pause pendant 3 secondes. Avec cette option, il faut plusieurs mouvements en 2 secondes, donc un choc ou une main qui passe ne fait rien."
+  },
+  "helpResistChangeTitle": {
+    "message": "Modifier quelque chose"
+  },
+  "helpResistChange": {
+    "message": "Bougez la souris de façon continue un instant. Le défilement se met en pause et le reste tant que vous continuez. Ensuite, utilisez la page comme d’habitude."
+  },
+  "helpResistCursorTitle": {
+    "message": "Curseur masqué"
+  },
+  "helpResistCursor": {
+    "message": "Avec Masquer le curseur, un seul choc laisse le pointeur masqué. Il revient quand la pause commence."
+  },
+  "helpRandomIntro": {
+    "message": "Quels effets Aléatoire peut choisir. Cette liste n’apparaît que tant qu’Aléatoire est choisi."
+  },
+  "helpRandomHowTitle": {
+    "message": "Comment il choisit"
+  },
+  "helpRandomHow": {
+    "message": "Chaque effet coché peut jouer jusqu’à deux fois avant que chaque effet coché ait joué une fois. Ensuite une nouvelle série commence. Le même effet ne joue pas deux fois de suite s’il existe un autre choix."
+  },
+  "helpRandomOneTitle": {
+    "message": "Au moins un"
+  },
+  "helpRandomOne": {
+    "message": "Aléatoire a besoin d’un effet, donc la dernière case ne peut pas être décochée. Aucun ne laisse cochées que les Portes, sauf si un effet est déjà le seul coché."
+  },
+  "helpDisplayIntro": {
+    "message": "Comment l’écran se comporte pendant le défilement."
+  },
+  "helpDisplayAwake": {
+    "message": "Empêche l’écran de se mettre en veille tant que le défilement est en marche."
+  },
+  "helpDisplayFull": {
+    "message": "Met la fenêtre en plein écran quand vous appuyez sur Démarrer, ou quand Démarrer au lancement du navigateur la lance. Si vous quittez le plein écran pendant que l’écran est en pause, Lire le rétablit."
+  },
+  "helpDisplayStartup": {
+    "message": "Quand Chrome s’ouvre, le défilement démarre dans la fenêtre qui a le focus. Le préréglage enregistré ou chargé en dernier est appliqué d’abord. Sans préréglage, il démarre avec les réglages déjà présents sur cet ordinateur. Utile pour les écrans de hall et de supervision qui redémarrent pour les mises à jour."
+  },
+  "helpDisplayCursor": {
+    "message": "Masque le pointeur sur la page pendant le défilement, jusqu’à ce que vous bougiez la souris ou appuyiez sur une touche. Fonctionne seulement dans une fenêtre en plein écran."
+  },
+  "helpDisplayWhite": {
+    "message": "La couleur derrière une image ou une vidéo, et les vides des transitions Flip et Cube. Une couleur personnalisée peut être saisie, comme #3a7d8c. Le noir est la valeur par défaut. Une fenêtre et le plein écran utilisent la même couleur."
+  },
+  "helpPopupImageBg": {
+    "message": "La couleur derrière une image ou une vidéo, et les vides des transitions Flip et Cube."
+  },
+  "helpDisplayMute": {
+    "message": "Coupe le son de chaque onglet de la fenêtre en défilement tant que le défilement est en marche, y compris les onglets ouverts ensuite. Arrêter rétablit le son des onglets coupés par ce réglage. Un onglet que vous avez coupé vous-même reste silencieux."
+  },
+  "helpTabsIntro": {
+    "message": "Choisissez les pages que cet écran affiche, et combien de temps chacune reste."
+  },
+  "helpTabsListTitle": {
+    "message": "La liste"
+  },
+  "helpTabsList": {
+    "message": "Elle commence par les pages web ouvertes maintenant. Le défilement continue d’utiliser chaque onglet de la fenêtre jusqu’à ce que vous changiez la liste. Ensuite, il n’utilise que ces pages, dans cet ordre, et rouvre celles qui sont fermées tant que le défilement est en marche."
+  },
+  "helpTabsOrderTitle": {
+    "message": "Ordre"
+  },
+  "helpTabsOrder": {
+    "message": "Faites glisser les points à gauche d’une ligne pour monter ou descendre cette page. Avec les points sélectionnés, les flèches haut et bas la déplacent aussi. Le défilement suit cet ordre, de haut en bas, puis recommence. Les onglets du navigateur se placent de la même façon. Double-cliquez le nombre, ou sélectionnez-le et appuyez sur Entrée, pour saisir une nouvelle place."
+  },
+  "helpTabsTimeTitle": {
+    "message": "Durée"
+  },
+  "helpTabsTime": {
+    "message": "Un temps vide utilise les secondes ci-dessus. Saisissez un nombre pour laisser cette page plus ou moins longtemps. Les pages de même adresse partagent une ligne."
+  },
+  "zoomFor": {
+    "message": "Zoom de $TITLE$, $PERCENT$",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      },
+      "percent": {
+        "content": "$2"
+      }
+    }
+  },
+  "zoomDefault": {
+    "message": "Utiliser le réglage par défaut"
+  },
+  "zoomNote": {
+    "message": "S’applique seulement pendant que cette fenêtre défile. Le zoom de Chrome pour le site n’est pas modifié."
+  },
+  "zoomMedia": {
+    "message": "Les images et les vidéos sont ajustées à l’écran."
+  },
+  "helpTabsZoomTitle": {
+    "message": "Zoom"
+  },
+  "helpTabsZoom": {
+    "message": "Sélectionnez « Régler le zoom de chaque page » pour un zoom par page. 100 % la laisse au zoom de Chrome. Deux pages du même site peuvent avoir des tailles différentes. (Chrome ne peut pas le faire tout seul) Le zoom de Chrome pour le site n’est pas modifié."
+  },
+  "guideZoom": {
+    "message": "Cochez *Régler le zoom de chaque page* pour afficher un bouton de zoom sur chaque ligne. Décocher la case conserve ces tailles et utilise le zoom de Chrome jusqu'à ce que vous la cochiez de nouveau. Le bouton de zoom d’une ligne règle la taille de la page pendant le défilement. 100 % laisse la page au zoom de Chrome. Deux pages du même site peuvent avoir des tailles différentes. Arrêter remet chaque page. Une image ou une vidéo n’a pas de bouton de zoom, car elles sont ajustées à l’écran."
+  },
+  "helpTabsAddTitle": {
+    "message": "Ajouter et retirer"
+  },
+  "helpTabsAdd": {
+    "message": "Ajouter prend une adresse web. Double-cliquez sur l'adresse d'une ligne pour la modifier. Le bouton image ajoute des images (JPEG, PNG, GIF ou WebP, jusqu’à 30 Mo) ou des vidéos (MP4, MOV ou WebM, jusqu’à 1 minute, 400 Mo et 4K). Une copie est conservée sur cet ordinateur. Le même nom de fichier est une ligne, et le dernier choisi s’affiche. Retirer enlève cette ligne et ferme son onglet. Le bouton image d'une ligne d'image ou de vidéo remplace ce fichier, même s'il fonctionne."
+  },
+  "helpTabsImageTitle": {
+    "message": "Comment une image est affichée"
+  },
+  "helpTabsImage": {
+    "message": "Une image plus grande que la fenêtre est réduite jusqu’à tenir, en plein écran ou non. Une image plus petite garde sa taille, centrée. Une image large a la couleur de fond au-dessus et en dessous. Une image haute a la couleur de fond sur les côtés."
+  },
+  "helpTabsSavedTitle": {
+    "message": "Ce qui est enregistré"
+  },
+  "helpTabsSaved": {
+    "message": "Le premier changement qui comprend une adresse web demande avant d’enregistrer cette adresse. Les adresses et les noms de fichiers image restent sur cet ordinateur et ne sont jamais envoyés ailleurs. Retirer l’extension les efface. Cela ne supprime pas le fichier image. Retirer l’extension efface aussi les copies des images et des vidéos."
+  },
+  "helpHoursIntro": {
+    "message": "Ne fonctionner qu’à des heures fixées, comme les heures d’ouverture d’un écran de hall."
+  },
+  "helpHoursOutsideTitle": {
+    "message": "Hors des heures"
+  },
+  "helpHoursOutside": {
+    "message": "L’écran passe au noir et le défilement s’arrête. Chrome ne peut pas éteindre un moniteur, donc il affiche du noir."
+  },
+  "helpHoursDayTitle": {
+    "message": "Chaque jour"
+  },
+  "helpHoursDay": {
+    "message": "Chaque jour a son interrupteur et ses heures, par exemple un samedi court et un dimanche fermé. Un jour désactivé reste désactivé."
+  },
+  "helpHoursMidnightTitle": {
+    "message": "Après minuit"
+  },
+  "helpHoursMidnight": {
+    "message": "L’heure de fin doit être après l’heure de début. 00:00 comme fin signifie jusqu’à minuit, et le jour suivant commence à 00:00 pour continuer. Les deux heures à 00:00 signifient toute cette journée. De 08:00 à 08:00 n’est pas une plage."
+  },
+  "helpHoursWorkTitle": {
+    "message": "Travailler sur la machine"
+  },
+  "helpHoursWork": {
+    "message": "Bougez la souris ou appuyez sur une touche et la page revient. Avec Résister à la souris, il faut un mouvement continu, pas un seul choc. Le défilement reste arrêté. Après 60 secondes sans action, l’écran redevient noir."
+  },
+  "helpHoursBeginTitle": {
+    "message": "Quand les heures commencent"
+  },
+  "helpHoursBegin": {
+    "message": "Chaque onglet se recharge, l’écran revient, et le défilement reprend."
+  },
+  "helpPresetsIntro": {
+    "message": "Gardez une copie nommée de tous les réglages de cette page."
+  },
+  "helpPresetsSavedTitle": {
+    "message": "Ce qui est enregistré"
+  },
+  "helpPresetsSaved": {
+    "message": "Les secondes, la transition et sa durée, la liste d’Aléatoire, Affichage, Heures de fonctionnement, et la liste enregistrée des Onglets avec les durées. Il ne retient pas si le défilement est en marche, ni dans quelle fenêtre. Le silence et le zoom de chaque ligne sont aussi conservés."
+  },
+  "helpPresetsActionsTitle": {
+    "message": "Enregistrer, charger, supprimer"
+  },
+  "helpPresetsActions": {
+    "message": "Enregistrer le préréglage garde les réglages tels qu’ils sont. Enregistrer le même nom remplace ce préréglage. Charger l’applique. Supprimer retire le préréglage et laisse les réglages actuels en place. Choisissez Aucun, puis Charger, pour effacer le préréglage utilisé au démarrage."
+  },
+  "helpPresetsFileTitle": {
+    "message": "Fichiers de préréglages"
+  },
+  "helpPresetsFile": {
+    "message": "Enregistrer dans un fichier télécharge ces réglages en fichier YAML nommé d’après le préréglage saisi ou choisi. Charger depuis un fichier lit un fichier que vous choisissez, l’applique et l’enregistre dans la liste sous le nom contenu dans le fichier, pour qu’il soit encore là après un redémarrage. Un préréglage sans nom utilise son nom de fichier. Un préréglage du même nom est remplacé. Un fichier déjà enregistré reste où vous l’avez mis quand l’extension est retirée. Un fichier avec des adresses de pages demande avant d’enregistrer la première adresse."
+  },
+  "helpPresetsWhereTitle": {
+    "message": "Où cela reste"
+  },
+  "helpPresetsWhere": {
+    "message": "Les préréglages restent sur cet ordinateur et ne sont jamais envoyés ailleurs. Celui enregistré ou chargé en dernier est celui qu’utilise Démarrer au lancement du navigateur. Un préréglage avec des adresses de pages demande avant d’enregistrer la première adresse, comme Onglets."
+  },
+  "missingTitle": {
+    "message": "Certains fichiers ne sont plus sur cet ordinateur"
+  },
+  "missingIntro": {
+    "message": "Le préréglage sera tout de même chargé. L'écran ignore ces fichiers jusqu'à ce que vous les ajoutiez de nouveau."
+  },
+  "missingProceed": {
+    "message": "Continuer"
+  },
+  "tabFileMissing": {
+    "message": "Manquant. Ignoré jusqu'à ce que vous l'ajoutiez de nouveau."
+  },
+  "guideAdvPresetsMissing": {
+    "message": "Si une image ou une vidéo de ce préréglage n'est plus sur cet ordinateur, Charger affiche les noms des fichiers. Continuer charge le préréglage. La ligne est marquée, et l'écran ignore ce fichier jusqu'à ce que vous l'ajoutiez de nouveau. Le bouton image de cette ligne, ou celui à côté de *Ajouter*, copie un fichier que vous choisissez à sa place."
+  },
+  "guideLimitsHealTitle": {
+    "message": "Autoréparation"
+  },
+  "guideLimitsHealPages": {
+    "message": "Une page qui ne se charge pas est ignorée, et sa ligne est marquée. L'écran réessaie et l'affiche dès qu'elle se charge."
+  },
+  "guideLimitsHealFiles": {
+    "message": "Une image ou une vidéo est copiée lorsque vous l'ajoutez, et l'écran continue d'utiliser cette copie. Supprimer l'original pendant la lecture ne change pas la lecture. Si la copie en cache manque, la diapositive est ignorée et la ligne est marquée. Utilisez le bouton image de cette ligne, ou celui à côté de *Ajouter*, pour rétablir une image ou une vidéo endommagée."
+  },
+  "guideLimitsUpgradeTitle": {
+    "message": "Quand changer d'outil"
+  },
+  "guideLimitsUpgrade": {
+    "message": "Cette extension fait tourner une fenêtre Chrome sur un seul ordinateur. Elle ne gère pas un parc d'écrans depuis un seul endroit, ne tient pas de journal et n'envoie pas d'alerte. Elle convient à un mur de tableaux de bord, à un hall ou une salle de pause, et à un simple menu d'images : les pages restent connectées sur cette machine, les images restent sur cet ordinateur, et les horaires et un préréglage suffisent pour cet écran. Des écrans qui demandent une surveillance à distance et un journal, ou une gestion centralisée, demandent un autre outil."
+  },
+  "replaceFile": {
+    "message": "Remplacer $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "editAddress": {
+    "message": "Double-cliquez pour modifier cette adresse."
+  },
+  "addressOnList": {
+    "message": "Cette adresse est déjà dans la liste."
+  },
+  "usingEvery": {
+    "message": "Utilisation de tous les onglets ouverts. Rien n’est enregistré."
+  },
+  "accessTitle": {
+    "message": "Encore une étape"
+  },
+  "accessWhy": {
+    "message": "Pour ajouter des transitions et faire une pause quand vous bougez la souris, Chrome a besoin de votre accord. Cliquez sur Autoriser à l’écran suivant."
+  },
+  "accessPrivate": {
+    "message": "Rien ne quitte votre ordinateur."
+  },
+  "accessContinue": {
+    "message": "Continuer"
+  },
+  "accessLater": {
+    "message": "Plus tard"
+  }
+}

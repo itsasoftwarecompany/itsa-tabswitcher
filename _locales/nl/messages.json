@@ -1,0 +1,1234 @@
+{
+  "extName": {
+    "message": "Itsa Tab Switcher"
+  },
+  "extDesc": {
+    "message": "Wisselt de tabbladen van één Chrome-venster op een timer, met overgangen en openingstijden. Voor NOC-wanden, lobby's en kiosken."
+  },
+  "optionsTitle": {
+    "message": "Geavanceerde opties - Itsa Tab Switcher"
+  },
+  "seconds": {
+    "message": "Seconden"
+  },
+  "oneSecondMore": {
+    "message": "Eén seconde meer"
+  },
+  "oneSecondLess": {
+    "message": "Eén seconde minder"
+  },
+  "transition": {
+    "message": "Overgang"
+  },
+  "transitionLength": {
+    "message": "Overgangsduur"
+  },
+  "halfSecondMore": {
+    "message": "Een halve seconde meer"
+  },
+  "halfSecondLess": {
+    "message": "Een halve seconde minder"
+  },
+  "keepAwake": {
+    "message": "Houd het scherm wakker"
+  },
+  "fullscreenOnStart": {
+    "message": "Volledig scherm bij start"
+  },
+  "hideCursor": {
+    "message": "Cursor verbergen"
+  },
+  "whiteImageBg": {
+    "message": "Witte achtergrond achter afbeeldingen en video."
+  },
+  "whiteImageBgDefault": {
+    "message": "(standaard is zwart)"
+  },
+  "imageBg": {
+    "message": "Achtergrondkleur"
+  },
+  "bgCustom": {
+    "message": "Eigen"
+  },
+  "bgCustomCode": {
+    "message": "Eigen kleurcode"
+  },
+  "bgCustomInvalid": {
+    "message": "Typ een kleur zoals #3a7d8c."
+  },
+  "bg_black": {
+    "message": "Zwart"
+  },
+  "bg_charcoal": {
+    "message": "Houtskool"
+  },
+  "bg_dark_gray": {
+    "message": "Donkergrijs"
+  },
+  "bg_gray": {
+    "message": "Grijs"
+  },
+  "bg_light_gray": {
+    "message": "Lichtgrijs"
+  },
+  "bg_white": {
+    "message": "Wit"
+  },
+  "bg_navy": {
+    "message": "Marineblauw"
+  },
+  "bg_dark_blue": {
+    "message": "Donkerblauw"
+  },
+  "bg_teal": {
+    "message": "Blauwgroen"
+  },
+  "bg_forest": {
+    "message": "Bosgroen"
+  },
+  "bg_olive": {
+    "message": "Olijf"
+  },
+  "bg_brown": {
+    "message": "Bruin"
+  },
+  "bg_red": {
+    "message": "Rood"
+  },
+  "bg_maroon": {
+    "message": "Bordeaux"
+  },
+  "bg_plum": {
+    "message": "Pruim"
+  },
+  "bg_sky": {
+    "message": "Hemelblauw"
+  },
+  "bg_mint": {
+    "message": "Munt"
+  },
+  "bg_sage": {
+    "message": "Salie"
+  },
+  "bg_sand": {
+    "message": "Zand"
+  },
+  "bg_cream": {
+    "message": "Crème"
+  },
+  "bg_peach": {
+    "message": "Perzik"
+  },
+  "bg_rose": {
+    "message": "Roze"
+  },
+  "bg_lavender": {
+    "message": "Lavendel"
+  },
+  "bg_steel": {
+    "message": "Staalblauw"
+  },
+  "requiresFullscreen": {
+    "message": "(vereist volledig scherm)"
+  },
+  "start": {
+    "message": "Starten"
+  },
+  "stop": {
+    "message": "Stoppen"
+  },
+  "advancedOptions": {
+    "message": "Geavanceerde opties"
+  },
+  "switching": {
+    "message": "Wisselen"
+  },
+  "helpSwitching": {
+    "message": "Help: Wisselen"
+  },
+  "secondsOnEach": {
+    "message": "Seconden per tabblad"
+  },
+  "defaultSeconds": {
+    "message": "Standaardseconden"
+  },
+  "helpTransition": {
+    "message": "Help: Overgang"
+  },
+  "helpImageBg": {
+    "message": "Help: Achtergrondkleur"
+  },
+  "fx_none": {
+    "message": "Geen"
+  },
+  "fx_random": {
+    "message": "Willekeurig"
+  },
+  "fx_barn_doors": {
+    "message": "Openslaande deuren"
+  },
+  "fx_blinds": {
+    "message": "Jaloezieën"
+  },
+  "fx_blur_fade": {
+    "message": "Vervagen en ineenvloeien"
+  },
+  "fx_clock": {
+    "message": "Klok"
+  },
+  "fx_cube": {
+    "message": "Kubus"
+  },
+  "fx_diamonds": {
+    "message": "Ruiten"
+  },
+  "fx_dissolve": {
+    "message": "Overvloeien"
+  },
+  "fx_door": {
+    "message": "Deur"
+  },
+  "fx_fade_black": {
+    "message": "Via zwart"
+  },
+  "fx_fade_white": {
+    "message": "Via wit"
+  },
+  "fx_fall": {
+    "message": "Vallen"
+  },
+  "fx_flip": {
+    "message": "Omdraaien"
+  },
+  "fx_iris": {
+    "message": "Iris"
+  },
+  "fx_pinch_whirl": {
+    "message": "Knijpen en wervelen"
+  },
+  "fx_push_left": {
+    "message": "Naar links duwen"
+  },
+  "fx_push_right": {
+    "message": "Naar rechts duwen"
+  },
+  "fx_push_up": {
+    "message": "Omhoog duwen"
+  },
+  "fx_shutters": {
+    "message": "Luiken"
+  },
+  "fx_slide_left": {
+    "message": "Naar links schuiven"
+  },
+  "fx_slide_right": {
+    "message": "Naar rechts schuiven"
+  },
+  "fx_slide_up": {
+    "message": "Omhoog schuiven"
+  },
+  "fx_slow_zoom": {
+    "message": "Langzame zoom"
+  },
+  "fx_split": {
+    "message": "Splitsen"
+  },
+  "fx_squares": {
+    "message": "Vierkanten"
+  },
+  "fx_swipe_down": {
+    "message": "Vegen omlaag"
+  },
+  "fx_swipe_left": {
+    "message": "Vegen naar links"
+  },
+  "fx_swipe_right": {
+    "message": "Vegen naar rechts"
+  },
+  "fx_swipe_up": {
+    "message": "Vegen omhoog"
+  },
+  "fx_zoom_in": {
+    "message": "Inzoomen"
+  },
+  "fx_zoom_out": {
+    "message": "Uitzoomen"
+  },
+  "reloadLeave": {
+    "message": "Elk tabblad opnieuw laden nadat je het verlaat"
+  },
+  "reloadHintOn": {
+    "message": "(houdt pagina’s bijgewerkt)"
+  },
+  "reloadHintOff": {
+    "message": "(standaard aan bij overgangen)"
+  },
+  "resistMouse": {
+    "message": "Muisinvoer weerstaan"
+  },
+  "helpResist": {
+    "message": "Help: Muisinvoer weerstaan"
+  },
+  "randomHeading": {
+    "message": "Willekeurig kiest uit"
+  },
+  "randomAtLeast": {
+    "message": "(minstens één)"
+  },
+  "helpRandom": {
+    "message": "Help: Willekeurig kiest uit"
+  },
+  "poolAll": {
+    "message": "Alle"
+  },
+  "poolNone": {
+    "message": "Geen"
+  },
+  "display": {
+    "message": "Beeld"
+  },
+  "helpDisplay": {
+    "message": "Help: Beeld"
+  },
+  "startOnStartup": {
+    "message": "Starten bij het openen van de browser"
+  },
+  "muteWindow": {
+    "message": "Het venster dempen"
+  },
+  "tabs": {
+    "message": "Tabbladen"
+  },
+  "helpTabs": {
+    "message": "Help: Tabbladen"
+  },
+  "tabHintOpen": {
+    "message": "Dit zijn de webpagina’s die nu openstaan. Sleep de stippen, of dubbelklik een nummer, om de volgorde te wijzigen. Een lege tijd gebruikt de seconden hierboven. Deze lijst wijzigen slaat hem op, en wisselen gebruikt daarna alleen deze pagina’s. Dubbelklik op een adres om het te wijzigen."
+  },
+  "tabHintSaved": {
+    "message": "Wisselen gebruikt alleen deze pagina’s, in deze volgorde. Sleep de stippen, of dubbelklik een nummer, om de volgorde te wijzigen. Een tabblad sluiten haalt die pagina weg. Een lege tijd gebruikt de seconden hierboven. Dubbelklik op een adres om het te wijzigen."
+  },
+  "tabPageOf": {
+    "message": "$PAGE$ van $COUNT$",
+    "placeholders": {
+      "page": {
+        "content": "$1"
+      },
+      "count": {
+        "content": "$2"
+      }
+    }
+  },
+  "tabPagePrev": {
+    "message": "Vorige"
+  },
+  "tabPageNext": {
+    "message": "Volgende"
+  },
+  "consentTitle": {
+    "message": "Deze pagina-adressen op deze computer opslaan?"
+  },
+  "consentBody": {
+    "message": "Om deze pagina’s opnieuw te openen nadat Chrome herstart of wordt bijgewerkt, slaat Itsa Tab Switcher elk adres op deze lijst op."
+  },
+  "consentNoQuery": {
+    "message": "Zonder het deel na het vraagteken"
+  },
+  "consentStays": {
+    "message": "Blijft op deze computer en wordt nergens naartoe gestuurd"
+  },
+  "consentClear": {
+    "message": "Alle open tabbladen gebruiken wist de lijst op het scherm. Verwijderen, onder Voorinstellingen, haalt één opgeslagen configuratie weg. De extensie verwijderen wist beide"
+  },
+  "consentFile": {
+    "message": "Opslaan als bestand downloadt een kopie. De extensie verstuurt dat bestand niet, en verwijderen van de extensie wist het niet"
+  },
+  "allow": {
+    "message": "Toestaan"
+  },
+  "cancel": {
+    "message": "Annuleren"
+  },
+  "pageAddress": {
+    "message": "Pagina-adres"
+  },
+  "add": {
+    "message": "Toevoegen"
+  },
+  "addImage": {
+    "message": "Afbeelding toevoegen"
+  },
+  "useEveryTab": {
+    "message": "Alle open tabbladen gebruiken"
+  },
+  "hoursTitle": {
+    "message": "Openingstijden"
+  },
+  "helpHours": {
+    "message": "Help: Openingstijden"
+  },
+  "hoursOnly": {
+    "message": "Alleen tijdens de ingestelde uren laten lopen"
+  },
+  "hoursHint": {
+    "message": "De eindtijd moet later zijn dan de starttijd. Beide op 00:00 betekent de hele dag. Om na middernacht door te gaan, eindigt de ene dag om 00:00 en begint de volgende om 00:00."
+  },
+  "hoursOrder": {
+    "message": "De eindtijd moet later zijn dan de starttijd. Voor de hele dag zet u beide op 00:00. Om na middernacht door te gaan, eindigt deze dag om 00:00 en begint de volgende om 00:00."
+  },
+  "endLater": {
+    "message": "Het einde moet later zijn dan de start. Voor de hele dag zet u beide op 00:00."
+  },
+  "allDay": {
+    "message": "Hele dag"
+  },
+  "untilMidnight": {
+    "message": "Tot middernacht"
+  },
+  "hoursTo": {
+    "message": "tot"
+  },
+  "dayFrom": {
+    "message": "$NAME$ van",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "dayTo": {
+    "message": "$NAME$ tot",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "minutesLater": {
+    "message": "$LABEL$: 15 minuten later",
+    "placeholders": {
+      "label": {
+        "content": "$1"
+      }
+    }
+  },
+  "minutesEarlier": {
+    "message": "$LABEL$: 15 minuten eerder",
+    "placeholders": {
+      "label": {
+        "content": "$1"
+      }
+    }
+  },
+  "presets": {
+    "message": "Voorinstellingen"
+  },
+  "helpPresets": {
+    "message": "Help: Voorinstellingen"
+  },
+  "presetsHint": {
+    "message": "Sla elke instelling op deze pagina op onder een naam en laad die later. Voorinstellingen blijven op deze computer. Opslaan als bestand downloadt de gekozen voorinstelling, of de naam die u typte, als YAML-bestand. Laden uit bestand past hem toe en voegt hem aan de lijst toe."
+  },
+  "presetNamePh": {
+    "message": "Naam van de voorinstelling"
+  },
+  "presetName": {
+    "message": "Naam van de voorinstelling"
+  },
+  "savePreset": {
+    "message": "Voorinstelling opslaan"
+  },
+  "savedPresets": {
+    "message": "Opgeslagen voorinstellingen"
+  },
+  "load": {
+    "message": "Laden"
+  },
+  "delete": {
+    "message": "Verwijderen"
+  },
+  "saveToFile": {
+    "message": "Opslaan als bestand"
+  },
+  "loadFromFile": {
+    "message": "Laden uit bestand"
+  },
+  "about": {
+    "message": "Info"
+  },
+  "aboutBody": {
+    "message": "Overgangen zijn voor pagina’s die stilstaan, zoals dashboards en bewegwijzering. Een pagina die beweegt, of die er na het herladen anders uitziet, kan flikkeren. Met een overgang wordt elk tabblad opnieuw geladen nadat je het verlaat. De muis bewegen of een toets indrukken pauzeert het wisselen 3 seconden."
+  },
+  "guideTitle": {
+    "message": "Itsa Tab Switcher gebruiken"
+  },
+  "guideTocTitle": {
+    "message": "Inhoud"
+  },
+  "guideQuickTitle": {
+    "message": "Snelstart"
+  },
+  "guideStartingTitle": {
+    "message": "Bij het starten"
+  },
+  "guideLead": {
+    "message": "Itsa Tab Switcher toont de pagina’s van één Chrome-venster, de een na de ander. Gebruik het voor een wand van dashboards, een hal of pauzehoek, of een eenvoudig menu van afbeeldingen."
+  },
+  "guideStartTitle": {
+    "message": "Aan de slag"
+  },
+  "guideStep1": {
+    "message": "Open de pagina’s die dit scherm moet tonen en meld je op elk aan."
+  },
+  "guideStep2": {
+    "message": "Klik op het pictogram van Itsa Tab Switcher."
+  },
+  "guideStep3": {
+    "message": "Stel *Seconden* in. 10 is een goed begin."
+  },
+  "guideStep4": {
+    "message": "Zet *Houd het scherm wakker* aan, zodat het scherm niet slaapt."
+  },
+  "guideStep5": {
+    "message": "Voor een wand of een hal zet je ook *Volledig scherm bij start* en *Cursor verbergen* aan."
+  },
+  "guideStep6": {
+    "message": "Klik op *Starten*. Het pictogram toont een groene ON. Klik nog eens op het pictogram en daarna op *Stoppen* als je klaar bent. De eerste keer dat je op *Starten* klikt, legt een korte notitie uit om welke toegang Chrome daarna vraagt. Kies *Doorgaan* en daarna *Toestaan* in Chrome."
+  },
+  "guideAccess": {
+    "message": "Zonder deze toegang kan Itsa Tab Switcher geen tabbladen wisselen. Als je *Nu niet* kiest of in Chrome weigert, start er niets, en de volgende *Starten* vraagt het opnieuw. De extensie gebruikt deze toegang alleen op de pagina’s in het wisselende venster, en er gaat niets van deze computer af."
+  },
+  "guidePause": {
+    "message": "Beweeg de muis of druk op een toets en het scherm pauzeert 3 seconden, zodat iemand de computer kan gebruiken. Zolang u met de computer werkt, blijft het gepauzeerd. Als u klaar bent, laat u muis en toetsenbord met rust, en dan gaat het verder op de pagina die in beeld was."
+  },
+  "guideControls": {
+    "message": "Terwijl het scherm gepauzeerd is, toont rechtsonder Vorige, Volgende, Pauze en Afspelen. Pauze houdt deze pagina vast tot Afspelen. Vorige en Volgende springen één pagina, zonder animatie, en blijven gepauzeerd."
+  },
+  "guideTransition": {
+    "message": "*Overgang* is de animatie tussen pagina’s. Overgangen werken het best bij statische pagina’s, dashboards, afbeeldingen en video’s. Heeft u pagina’s met dynamische inhoud, laat dan *Geen* staan voor een harde overgang."
+  },
+  "guidePagesTitle": {
+    "message": "De pagina’s kiezen"
+  },
+  "guidePagesBody": {
+    "message": "Tot je de lijst wijzigt, komt de eerste 60 tabbladen in het venster aan de beurt. Open *Geavanceerde opties*, de koppeling onder *Starten*, wanneer het scherm een vaste lijst moet tonen."
+  },
+  "guidePagesEdit": {
+    "message": "Voeg een pagina toe, haal er een weg sleep een rij, of dubbelklik het nummer en typ een nieuwe plaats. Laat de tijd leeg om *Seconden* te gebruiken. Typ een getal om die pagina een andere tijd te laten staan. Dubbelklik op een adres om het te wijzigen."
+  },
+  "guidePagesAllow": {
+    "message": "De eerste keer dat je een pagina-adres opslaat, kies je *Toestaan*. De lijst blijft op deze computer."
+  },
+  "guidePictures": {
+    "message": "De afbeeldingsknop naast *Toevoegen* voegt één of meer afbeeldingen toe (JPEG, PNG, GIF of WebP) of video's (MP4, MOV of WebM). Elk bestand is een eigen rij. Een grote afbeelding wordt kleiner tot ze op het scherm past. Een kleine houdt haar eigen grootte. Een video speelt vanaf het begin en herhaalt zich niet."
+  },
+  "guideReload": {
+    "message": "Voor een dashboard dat actueel moet blijven, zet je *Elk tabblad opnieuw laden nadat je het verlaat* aan."
+  },
+  "guideLeaveTitle": {
+    "message": "Laten doorlopen"
+  },
+  "guideStartup": {
+    "message": "*Starten bij het openen van de browser*, in *Geavanceerde opties*, start het scherm opnieuw wanneer Chrome opent. Sla een voorinstelling op zodra het scherm is zoals je het wilt. Die gebruikt het opstarten."
+  },
+  "guideHours": {
+    "message": "*Alleen tijdens de ingestelde uren laten lopen* maakt het scherm zwart buiten die uren en haalt het terug wanneer de uren beginnen."
+  },
+  "guideSound": {
+    "message": "*Het venster dempen* als een pagina geluid heeft. De luidspreker van een rij dempt alleen die pagina. Een afbeelding heeft geen luidspreker, omdat die stil is. Een video houdt er een."
+  },
+  "guideResist": {
+    "message": "Als mensen bij het scherm kunnen, zet je *Muisinvoer weerstaan* aan zodat een stoot het niet pauzeert."
+  },
+  "guideFailed": {
+    "message": "Als een pagina niet laadt, bijvoorbeeld omdat het netwerk uitvalt, slaat het scherm die over en toont de volgende. Het probeert die pagina af en toe opnieuw en zet haar terug zodra ze laadt. Een overgeslagen pagina is gemarkeerd in de lijst onder *Geavanceerde opties*."
+  },
+  "guideStartingPass": {
+    "message": "Als je op *Starten* klikt met een *Overgang* anders dan *Geen*, toont het scherm elke pagina één keer en keert terug naar de pagina waarop je begon. De hoek van de pagina zegt „Bezig...” terwijl dat gebeurt. Daarna wisselen de pagina’s elkaar af. Met *Geen* wisselen ze meteen."
+  },
+  "guideStartingStill": {
+    "message": "*Overgang* is voor pagina’s die stilstaan, zoals dashboards en menu’s. Een pagina die beweegt, of die er na het herladen anders uitziet, kan flikkeren. Elke overgang anders dan *Geen* laadt een pagina opnieuw nadat je haar verlaat. *Geen* laat de pagina met rust, tenzij *Elk tabblad opnieuw laden nadat je het verlaat* aan staat."
+  },
+  "guideAdvOwn": {
+    "message": "De pagina *Geavanceerde opties* komt nooit aan de beurt, zodat je hem open kunt laten en de instellingen kunt wijzigen wanneer dat nodig is."
+  },
+  "guideAdvSwitch": {
+    "message": "*Wisselen* is hoe lang elke pagina blijft en hoe de wissel naar de volgende eruitziet."
+  },
+  "guideAdvSeconds": {
+    "message": "*Seconden per tabblad* is de tijd voor elke pagina. Een rij onder *Tabbladen* kan één pagina een eigen tijd geven."
+  },
+  "guideAdvTransition": {
+    "message": "*Overgang* is de animatie tussen pagina’s. *Geen* is een harde overgang. *Willekeurig* gebruikt de effecten die je aanvinkt onder *Willekeurig kiest uit*. Vink er minstens één aan. De ? naast *Overgang* kan een voorbeeld afspelen."
+  },
+  "guideAdvLength": {
+    "message": "*Overgangsduur* is hoe lang die animatie duurt. Het veld blijft grijs zolang *Geen* is gekozen."
+  },
+  "guideAdvReload": {
+    "message": "*Elk tabblad opnieuw laden nadat je het verlaat* ververst een pagina nadat het scherm verdergaat, zodat een dashboard actueel blijft. Met een gekozen overgang verversen pagina’s al zo."
+  },
+  "guideAdvResist": {
+    "message": "*Muisinvoer weerstaan* is voor een scherm dat mensen kunnen aanraken. Een stoot pauzeert het scherm niet. Een toets doet dat nog wel."
+  },
+  "guideAdvDisplay": {
+    "message": "*Beeld* is wat het scherm doet terwijl het loopt. Dezelfde vakjes staan in het menu van het pictogram, behalve *Starten bij het openen van de browser* en *Het venster dempen*, die alleen hier staan."
+  },
+  "guideAdvAwake": {
+    "message": "*Houd het scherm wakker* houdt het scherm wakker."
+  },
+  "guideAdvFull": {
+    "message": "*Volledig scherm bij start* vult het scherm wanneer je op *Starten* drukt en wanneer het scherm met Chrome start. Als je het volledige scherm verlaat terwijl het scherm gepauzeerd is, zet *Afspelen* het terug."
+  },
+  "guideAdvStartup": {
+    "message": "*Starten bij het openen van de browser* start het scherm wanneer Chrome opent. Het gebruikt de voorinstelling die je het laatst hebt opgeslagen of geladen. Sla de voorinstelling opnieuw op nadat je iets wijzigt."
+  },
+  "guideAdvCursor": {
+    "message": "*Cursor verbergen* verbergt de aanwijzer tot iemand de muis beweegt of een toets indrukt. Het werkt alleen op volledig scherm."
+  },
+  "guideAdvWhite": {
+    "message": "*Achtergrondkleur* is de kleur achter een afbeelding of video, en de gaten in Flip- en Cube-overgangen. De knop toont de huidige kleur; klik erop om de kleur te wijzigen. Een eigen kleur kan worden getypt, zoals #3a7d8c. Zwart is de standaard."
+  },
+  "guideAdvMute": {
+    "message": "*Het venster dempen* dempt elke pagina terwijl het scherm loopt. *Stoppen* brengt het geluid terug. Een pagina die je zelf dempte, blijft stil."
+  },
+  "guideAdvTabs": {
+    "message": "*Tabbladen* is de lijst met pagina’s die het scherm toont."
+  },
+  "guideAdvTabsList": {
+    "message": "Tot je de lijst wijzigt, komt de eerste 60 open tabbladen aan de beurt. Voeg een pagina toe, haal er een weg sleep een rij, of dubbelklik het nummer en typ een nieuwe plaats, en de lijst wordt opgeslagen. Kies de eerste keer *Toestaan*. De lijst blijft op deze computer. Het opgeslagen adres laat alles na een vraagteken weg. Dubbelklik op een adres om het te wijzigen."
+  },
+  "guideAdvTabsTime": {
+    "message": "Laat de tijd van een rij leeg om de seconden bovenaan te gebruiken. Typ een getal om die pagina een andere tijd te laten staan."
+  },
+  "guideAdvTabsImage": {
+    "message": "De afbeeldingsknop naast *Toevoegen* voegt één of meer afbeeldingen toe (JPEG, PNG, GIF of WebP) of video's (MP4, MOV of WebM). Elk bestand is een eigen rij. Een grote afbeelding wordt kleiner tot ze past. Een kleine houdt haar eigen grootte. Een video speelt vanaf het begin en herhaalt zich niet. De afbeeldingsknop op die rij, of die naast *Toevoegen*, kopieert een bestand dat je kiest op die plek. De afbeeldingsknop op een afbeeldings- of videorij vervangt dat bestand, ook als het werkt."
+  },
+  "guideAdvTabsSound": {
+    "message": "De luidspreker van een rij dempt die pagina. *Het venster dempen* toont elke rij als gedempt. Eén rij weer aanzetten schakelt *Het venster dempen* uit en laat de andere rijen gedempt. Een afbeelding heeft geen geluidsbediening, omdat die stil is."
+  },
+  "guideAdvTabsReset": {
+    "message": "*Alle open tabbladen gebruiken* wist de lijst en gaat terug naar wat open is. Voorinstellingen worden niet verwijderd."
+  },
+  "guideAdvHours": {
+    "message": "Gebruik *Openingstijden* wanneer het scherm maar een deel van de dag moet lopen."
+  },
+  "guideAdvHoursOn": {
+    "message": "Vink *Alleen tijdens de ingestelde uren laten lopen* aan. Elke dag heeft een eigen schakelaar en een eigen begin en einde. Buiten die uren wordt het scherm zwart tot de uren beginnen. Het scherm blijft wakker, klaar wanneer de uren starten. Wanneer de uren beginnen, worden alle tabbladen opnieuw geladen en gaat het wisselen verder."
+  },
+  "guideAdvHoursWork": {
+    "message": "Beweeg de muis of druk op een toets en de pagina komt terug, zodat de computer gebruikt kan worden. Na een minuut zonder aanraking wordt het scherm weer zwart. Met *Muisinvoer weerstaan* aan, is één duw niet genoeg."
+  },
+  "guideAdvHoursMidnight": {
+    "message": "De eindtijd moet later zijn dan de starttijd. Beide op 00:00 betekent de hele dag. Om na middernacht door te gaan, eindigt de ene dag om 00:00 en begint de volgende om 00:00."
+  },
+  "guideAdvPresets": {
+    "message": "Een voorinstelling is deze pagina opgeslagen onder een naam: de tijden, de overgang, de beeldvakjes, de uren en de paginalijst. De demping van elke rij wordt ook opgeslagen."
+  },
+  "guideAdvPresetsUse": {
+    "message": "Typ een naam en kies *Voorinstelling opslaan*. *Laden* zet die instelling terug. *Verwijderen* haalt hem weg en laat wat op het scherm staat zoals het is."
+  },
+  "guideAdvPresetsStartup": {
+    "message": "De voorinstelling die je het laatst hebt opgeslagen of geladen, is de voorinstelling die *Starten bij het openen van de browser* gebruikt."
+  },
+  "guideAdvPresetsNone": {
+    "message": "Kies *Geen* en daarna *Laden* om de voorinstelling te wissen die bij het starten wordt gebruikt."
+  },
+  "guideAdvPresetsFile": {
+    "message": "*Opslaan als bestand* downloadt een kopie die je naar een andere computer kunt meenemen. *Laden uit bestand* zet die kopie terug. Kies de afbeeldingen en video's daar opnieuw. Aanmeldingen gaan niet mee."
+  },
+  "guideLimitsTitle": {
+    "message": "Grenzen"
+  },
+  "guideLimitsImagesTitle": {
+    "message": "Afbeeldingen"
+  },
+  "guideLimitsTabs": {
+    "message": "De lijst bevat maximaal 60 tabbladen of pagina's. Afbeeldingen en video's tellen mee in die 60. Als een toevoeging voorbij 60 zou gaan, komt er niets van op de lijst. Zonder opgeslagen lijst gebruikt het scherm de eerste 60 tabbladen in het venster. De tijd van een rij kan 1 tot 3600 seconden zijn, dus één uur. De tijd voor elke pagina gebruikt hetzelfde bereik."
+  },
+  "guideLimitsImages": {
+    "message": "Een afbeelding is een JPEG-, PNG-, GIF- of WebP-bestand, tot 30 MB. Een bestand dat groter, leeg of van een ander type is, wordt niet toegevoegd. Twee bestanden met dezelfde naam zijn één rij."
+  },
+  "guideLimitsVideo": {
+    "message": "Een video is een MP4-, MOV- of WebM-bestand. Hij moet 1 minuut of korter zijn, 400 MB of kleiner, en niet groter dan 4K. MKV en AVI worden niet geaccepteerd, omdat Chrome ze niet kan afspelen."
+  },
+  "guideLimitsVideoTime": {
+    "message": "De seconden van een videorij beginnen bij de lengte van de clip, naar boven afgerond op de volgende hele seconde, en nooit meer dan 60. Dat getal kan lager. Hoger dan de lengte van de clip kan niet."
+  },
+  "guideLimitsTransitionsTitle": {
+    "message": "Overgangen"
+  },
+  "guideLimitsTransitions": {
+    "message": "Overgangen werken het best bij dashboards, afbeeldingen, video en statische webpagina’s. Een zware webpagina waarvan de inhoud blijft veranderen, kan knipperen. Kies *Geen* voor die soorten pagina’s."
+  },
+  "guideBackToTop": {
+    "message": "Terug naar boven"
+  },
+  "preview": {
+    "message": "Voorbeeld"
+  },
+  "transitionPreview": {
+    "message": "Voorbeeld van de overgang"
+  },
+  "previewFrame": {
+    "message": "Voorbeeld van de overgang"
+  },
+  "previewSelect": {
+    "message": "Overgang om te bekijken"
+  },
+  "play": {
+    "message": "Afspelen"
+  },
+  "previewLength": {
+    "message": "Speelt af met de overgangsduur die onder Wisselen is ingesteld."
+  },
+  "close": {
+    "message": "Sluiten"
+  },
+  "page1": {
+    "message": "Pagina 1"
+  },
+  "page2": {
+    "message": "Pagina 2"
+  },
+  "image": {
+    "message": "Afbeelding"
+  },
+  "video": {
+    "message": "Video"
+  },
+  "secondsOnTitle": {
+    "message": "Seconden voor $TITLE$",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "zoomEach": {
+    "message": "Een zoom voor elke pagina instellen."
+  },
+  "secUnit": {
+    "message": "s"
+  },
+  "remove": {
+    "message": "Verwijderen"
+  },
+  "removeName": {
+    "message": "$NAME$ verwijderen",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "muteName": {
+    "message": "$NAME$ dempen",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "unmuteName": {
+    "message": "Demping van $NAME$ weghalen",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "orderPlace": {
+    "message": "Positie van $TITLE$. Dubbelklik om een nieuwe plaats te typen.",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "moveTitle": {
+    "message": "$TITLE$ verplaatsen. Sleep, of gebruik de pijltoetsen omhoog en omlaag.",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "noPresets": {
+    "message": "Nog geen voorinstellingen"
+  },
+  "namePreset": {
+    "message": "Geef de voorinstelling een naam."
+  },
+  "updatedName": {
+    "message": "Bijgewerkt: $NAME$.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "savedName": {
+    "message": "Opgeslagen: $NAME$.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "loadedName": {
+    "message": "Geladen: $NAME$.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "loadedNone": {
+    "message": "Het starten gebruikt de instellingen die al op deze computer staan."
+  },
+  "savedFile": {
+    "message": "Opgeslagen: $NAME$.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "nameBeforeFile": {
+    "message": "Geef de voorinstelling een naam, of kies er een, voordat u een bestand opslaat."
+  },
+  "fileTooLarge": {
+    "message": "Dat bestand is te groot."
+  },
+  "fileNotConfig": {
+    "message": "Dat bestand is geen configuratie."
+  },
+  "imported": {
+    "message": "Geïmporteerd"
+  },
+  "loadedReplaced": {
+    "message": "Geladen: $NAME$. De voorinstelling met die naam is vervangen.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "loadedListed": {
+    "message": "Geladen: $NAME$. Hij staat in de lijst met voorinstellingen.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "deletedName": {
+    "message": "Verwijderd: $NAME$.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "tabsListFailed": {
+    "message": "Chrome kon de tabbladen in dit venster niet weergeven."
+  },
+  "tabFailed": {
+    "message": "Pagina kapot. Opnieuw bij de volgende ronde."
+  },
+  "noPagesOpen": {
+    "message": "Er zijn geen webpagina’s geopend in dit venster."
+  },
+  "noPagesListed": {
+    "message": "Geen pagina’s op de lijst. Voeg er hieronder een toe."
+  },
+  "pickerFailed": {
+    "message": "Chrome kon de bestandskeuze niet openen."
+  },
+  "fileUnreadable": {
+    "message": "$NAME$ kon niet worden gelezen.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "thatFile": {
+    "message": "Dat bestand"
+  },
+  "imageRejected": {
+    "message": "$NAME$: $PROBLEM$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "problem": {
+        "content": "$2"
+      }
+    }
+  },
+  "imageType": {
+    "message": "Gebruik een JPEG-, PNG-, GIF- of WebP-afbeelding."
+  },
+  "skippedOne": {
+    "message": "Nog 1 is overgeslagen."
+  },
+  "skippedMany": {
+    "message": "Nog $COUNT$ zijn overgeslagen.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "imagesFailed": {
+    "message": "Chrome kon die afbeeldingen niet openen."
+  },
+  "copyFailed": {
+    "message": "Chrome kon er geen kopie van bewaren."
+  },
+  "listAddDenied": {
+    "message": "Dat zou voorbij $COUNT$ pagina's gaan, dus het is niet toegevoegd.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "listShows": {
+    "message": "De lijst toont de eerste $COUNT$ pagina's.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "enterAddress": {
+    "message": "Voer een webadres in, zoals example.com."
+  },
+  "chooseImage": {
+    "message": "Kies een afbeeldingsbestand."
+  },
+  "fileEmpty": {
+    "message": "Dat bestand is leeg."
+  },
+  "imageTooBig": {
+    "message": "Die afbeelding is groter dan 30 MB."
+  },
+  "addMedia": {
+    "message": "Afbeelding of video toevoegen"
+  },
+  "mediaType": {
+    "message": "Gebruik een JPEG-, PNG-, GIF- of WebP-afbeelding, of een MP4-, MOV- of WebM-video."
+  },
+  "videoTooBig": {
+    "message": "Die video is groter dan 400 MB."
+  },
+  "videoTooLong": {
+    "message": "Die video is langer dan 1 minuut."
+  },
+  "videoTooLarge": {
+    "message": "Die video is groter dan 4K."
+  },
+  "videoCantPlay": {
+    "message": "Chrome kan die video niet afspelen. Sla hem op als MP4 en probeer het opnieuw."
+  },
+  "slideMissing": {
+    "message": "Deze dia heeft geen afbeelding."
+  },
+  "slideAgain": {
+    "message": "Voeg dit bestand opnieuw toe bij Geavanceerde opties."
+  },
+  "paused": {
+    "message": "Gepauzeerd"
+  },
+  "controlPrev": {
+    "message": "Vorige pagina"
+  },
+  "controlNext": {
+    "message": "Volgende pagina"
+  },
+  "controlHold": {
+    "message": "Pauze"
+  },
+  "controlPlay": {
+    "message": "Afspelen"
+  },
+  "working": {
+    "message": "Bezig..."
+  },
+  "helpSwitchingIntro": {
+    "message": "Hoe lang elk tabblad op het scherm blijft en hoe de wissel tussen tabbladen eruitziet."
+  },
+  "helpSwitchingSeconds": {
+    "message": "1 tot 3600. De muis bewegen of een toets indrukken pauzeert het wisselen 3 seconden. Daarna begint de volle tijd opnieuw op het huidige tabblad."
+  },
+  "helpSwitchingTransition": {
+    "message": "Geen is een harde knip. Elke andere keuze animeert de wissel. Overgangen werken het best bij dashboards, afbeeldingen, video en statische webpagina’s. Een zware webpagina waarvan de inhoud blijft veranderen, kan knipperen. Kies Geen voor dat soort pagina. Op Chrome’s eigen pagina’s, zoals het nieuwe tabblad, is de wissel altijd een knip."
+  },
+  "helpSwitchingLength": {
+    "message": "1 tot 10 seconden, in stappen van 0,5. Grijs zolang Geen is gekozen."
+  },
+  "helpSwitchingReload": {
+    "message": "Laadt het tabblad dat je net verliet op de achtergrond opnieuw, zodat het bijgewerkt is als het terugkomt. Met een overgang gebeurt dit altijd, omdat een verborgen tabblad anders heel even het laatste beeld van de overgang zou laten zien."
+  },
+  "helpTransitionIntro": {
+    "message": "Hoe de wissel van het ene tabblad naar het volgende eruitziet."
+  },
+  "helpTransitionNone": {
+    "message": "Een harde knip, zonder animatie. Het voorbeeld hieronder begint met het gekozen effect, of met Openslaande deuren als Geen of Willekeurig is gekozen."
+  },
+  "helpPopupNone": {
+    "message": "Een harde knip, zonder animatie."
+  },
+  "helpResistIntro": {
+    "message": "Voor schermen die mensen kunnen aanraken, zoals een hal of een balie."
+  },
+  "helpResistWhatTitle": {
+    "message": "Wat het doet"
+  },
+  "helpResistWhat": {
+    "message": "Normaal pauzeert elke muisbeweging het wisselen 3 seconden. Als dit aanstaat, zijn er binnen 2 seconden meerdere bewegingen nodig, zodat een stoot of een passerende hand niets doet."
+  },
+  "helpResistChangeTitle": {
+    "message": "Iets wijzigen"
+  },
+  "helpResistChange": {
+    "message": "Beweeg de muis even gestaag. Het wisselen pauzeert en blijft gepauzeerd zolang u doorgaat. Gebruik de pagina daarna zoals gewoonlijk."
+  },
+  "helpResistCursorTitle": {
+    "message": "Verborgen cursor"
+  },
+  "helpResistCursor": {
+    "message": "Met Cursor verbergen aan laat één stoot de aanwijzer verborgen. Hij komt terug wanneer de pauze begint."
+  },
+  "helpRandomIntro": {
+    "message": "Welke effecten Willekeurig mag kiezen. Deze lijst verschijnt alleen zolang Willekeurig is gekozen."
+  },
+  "helpRandomHowTitle": {
+    "message": "Hoe het kiest"
+  },
+  "helpRandomHow": {
+    "message": "Elk aangevinkt effect kan tot twee keer spelen voordat elk aangevinkt effect één keer heeft gespeeld. Daarna begint een nieuwe ronde. Hetzelfde effect speelt niet twee keer achter elkaar als er een andere keuze is."
+  },
+  "helpRandomOneTitle": {
+    "message": "Minstens één"
+  },
+  "helpRandomOne": {
+    "message": "Willekeurig heeft één effect nodig, dus het laatste vakje kan niet worden uitgevinkt. Geen laat alleen Openslaande deuren aangevinkt, tenzij één effect al het enige is."
+  },
+  "helpDisplayIntro": {
+    "message": "Hoe het scherm zich gedraagt tijdens het wisselen."
+  },
+  "helpDisplayAwake": {
+    "message": "Voorkomt dat het scherm slaapt zolang wisselen aanstaat."
+  },
+  "helpDisplayFull": {
+    "message": "Maakt het venster volledig scherm als u op Starten drukt, of als Starten bij het openen van de browser het start. Als u het volledige scherm verlaat terwijl het scherm gepauzeerd is, zet Afspelen het terug."
+  },
+  "helpDisplayStartup": {
+    "message": "Als Chrome opent, begint het wisselen in het venster dat focus heeft. De voorinstelling die u het laatst opsloeg of laadde, wordt eerst toegepast. Zonder voorinstelling start het met de instellingen die al op deze computer staan. Handig voor hal- en NOC-schermen die herstarten voor updates."
+  },
+  "helpDisplayCursor": {
+    "message": "Verbergt de aanwijzer op de pagina tijdens het wisselen, tot u de muis beweegt of een toets indrukt. Werkt alleen in een venster op volledig scherm."
+  },
+  "helpDisplayWhite": {
+    "message": "De kleur achter een afbeelding of video, en de gaten in Flip- en Cube-overgangen. Een eigen kleur kan worden getypt, zoals #3a7d8c. Zwart is de standaard. Een venster en volledig scherm gebruiken dezelfde kleur."
+  },
+  "helpPopupImageBg": {
+    "message": "De kleur achter een afbeelding of video, en de gaten in Flip- en Cube-overgangen."
+  },
+  "helpDisplayMute": {
+    "message": "Dempt elk tabblad in het wisselende venster zolang wisselen aanstaat, ook tabbladen die later worden geopend. Stoppen haalt de demping weg van de tabbladen die deze instelling dempte. Een tabblad dat u zelf dempte, blijft gedempt."
+  },
+  "helpTabsIntro": {
+    "message": "Kies de pagina’s die dit scherm toont en hoe lang elk blijft staan."
+  },
+  "helpTabsListTitle": {
+    "message": "De lijst"
+  },
+  "helpTabsList": {
+    "message": "Hij begint als de webpagina’s die nu openstaan. Wisselen blijft elk tabblad in het venster gebruiken tot u de lijst wijzigt. Daarna gebruikt het alleen deze pagina’s, in deze volgorde, en opent het pagina’s die worden gesloten zolang wisselen aanstaat."
+  },
+  "helpTabsOrderTitle": {
+    "message": "Volgorde"
+  },
+  "helpTabsOrder": {
+    "message": "Sleep de stippen links van een rij om die pagina omhoog of omlaag te verplaatsen. Met de stippen geselecteerd verplaatsen de pijltoetsen omhoog en omlaag hem ook. Wisselen volgt deze volgorde, van boven naar beneden, en begint dan opnieuw. De tabbladen in de browser schuiven mee. Dubbelklik het nummer, of selecteer het en druk op Enter, om een nieuwe plaats te typen."
+  },
+  "helpTabsTimeTitle": {
+    "message": "Tijd"
+  },
+  "helpTabsTime": {
+    "message": "Een lege tijd gebruikt de seconden hierboven. Typ een getal om die pagina een andere tijd te laten staan. Pagina’s met hetzelfde adres delen één rij."
+  },
+  "zoomFor": {
+    "message": "Zoom voor $TITLE$, $PERCENT$",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      },
+      "percent": {
+        "content": "$2"
+      }
+    }
+  },
+  "zoomDefault": {
+    "message": "Standaard gebruiken"
+  },
+  "zoomNote": {
+    "message": "Geldt alleen terwijl dit venster wisselt. De eigen zoom van Chrome voor de site verandert niet."
+  },
+  "zoomMedia": {
+    "message": "Afbeeldingen en video's passen zich aan het scherm aan."
+  },
+  "helpTabsZoomTitle": {
+    "message": "Zoom"
+  },
+  "helpTabsZoom": {
+    "message": "Selecteer \"Een zoom voor elke pagina instellen\" voor zoom per pagina. 100% laat hem op de eigen zoom van Chrome. Twee pagina's op dezelfde site kunnen een verschillende grootte hebben. (Chrome kan dit niet zelf) De eigen zoom van Chrome voor de site verandert niet."
+  },
+  "guideZoom": {
+    "message": "Vink *Een zoom voor elke pagina instellen* aan om op elke rij een zoomknop te tonen. Uitvinken bewaart die formaten en gebruikt Chromes eigen zoom tot u het weer aanvinkt. De zoomknop op een rij bepaalt hoe groot de pagina eruitziet terwijl er gewisseld wordt. 100% laat de pagina op de eigen zoom van Chrome. Twee pagina's op dezelfde site kunnen een verschillende grootte hebben. Stoppen zet elke pagina terug. Een afbeelding of video heeft geen zoomknop, omdat die aan het scherm worden aangepast."
+  },
+  "helpTabsAddTitle": {
+    "message": "Toevoegen en verwijderen"
+  },
+  "helpTabsAdd": {
+    "message": "Toevoegen neemt een webadres. Dubbelklik op een adres in een rij om het te wijzigen. De afbeeldingsknop voegt afbeeldingen toe (JPEG, PNG, GIF of WebP, tot 30 MB) of video's (MP4, MOV of WebM, tot 1 minuut, 400 MB en 4K). Een kopie blijft op deze computer. Dezelfde bestandsnaam is één rij, en de laatst gekozen wordt getoond. Verwijderen haalt die rij weg en sluit het tabblad. De afbeeldingsknop op een afbeeldings- of videorij vervangt dat bestand, ook als het werkt."
+  },
+  "helpTabsImageTitle": {
+    "message": "Hoe een afbeelding wordt getoond"
+  },
+  "helpTabsImage": {
+    "message": "Een afbeelding groter dan het venster wordt verkleind tot hij past, op volledig scherm of niet. Een kleinere afbeelding houdt zijn eigen grootte, gecentreerd. Een brede afbeelding heeft achtergrondkleur boven en onder. Een hoge afbeelding heeft achtergrondkleur aan de zijkanten."
+  },
+  "helpTabsSavedTitle": {
+    "message": "Wat wordt opgeslagen"
+  },
+  "helpTabsSaved": {
+    "message": "De eerste wijziging die een webadres bevat, vraagt voordat dat adres wordt opgeslagen. Adressen en namen van afbeeldingsbestanden blijven op deze computer en worden nergens naartoe gestuurd. De extensie verwijderen wist ze. Het afbeeldingsbestand wordt niet gewist. Het verwijderen van de extensie wist ook de kopieën van afbeeldingen en video’s."
+  },
+  "helpHoursIntro": {
+    "message": "Alleen tijdens ingestelde uren laten lopen, zoals openingstijden voor een scherm in de hal."
+  },
+  "helpHoursOutsideTitle": {
+    "message": "Buiten de uren"
+  },
+  "helpHoursOutside": {
+    "message": "Het scherm vervaagt naar zwart en het wisselen stopt. Chrome kan een monitor niet uitzetten, dus het toont zwart."
+  },
+  "helpHoursDayTitle": {
+    "message": "Elke dag"
+  },
+  "helpHoursDay": {
+    "message": "Elke dag heeft een eigen schakelaar en eigen tijden, zoals een korte zaterdag en een gesloten zondag. Een dag die uitstaat, blijft uit."
+  },
+  "helpHoursMidnightTitle": {
+    "message": "Na middernacht"
+  },
+  "helpHoursMidnight": {
+    "message": "De eindtijd moet later zijn dan de starttijd. 00:00 als einde betekent tot middernacht, en de volgende dag begint om 00:00 om door te gaan. Beide tijden op 00:00 betekent die hele dag. Van 08:00 tot 08:00 is geen venster."
+  },
+  "helpHoursWorkTitle": {
+    "message": "Werken op de computer"
+  },
+  "helpHoursWork": {
+    "message": "Beweeg de muis of druk op een toets en de pagina komt terug. Met Muisinvoer weerstaan aan is een gestage beweging nodig, geen enkele stoot. Wisselen blijft uit. Na 60 seconden zonder invoer wordt het scherm weer zwart."
+  },
+  "helpHoursBeginTitle": {
+    "message": "Wanneer de uren beginnen"
+  },
+  "helpHoursBegin": {
+    "message": "Elk tabblad wordt opnieuw geladen, het scherm komt terug en het wisselen gaat verder."
+  },
+  "helpPresetsIntro": {
+    "message": "Bewaar een benoemde kopie van elke instelling op deze pagina."
+  },
+  "helpPresetsSavedTitle": {
+    "message": "Wat wordt opgeslagen"
+  },
+  "helpPresetsSaved": {
+    "message": "De seconden, de overgang en de duur, de lijst voor Willekeurig, Beeld, Openingstijden en de opgeslagen lijst met Tabbladen met de tijden. Hij onthoudt niet of wisselen aanstaat, en ook niet in welk venster het loopt. De demping en zoom van elke rij worden ook opgeslagen."
+  },
+  "helpPresetsActionsTitle": {
+    "message": "Opslaan, laden, verwijderen"
+  },
+  "helpPresetsActions": {
+    "message": "Voorinstelling opslaan bewaart de instellingen zoals ze nu zijn. Dezelfde naam opslaan vervangt die voorinstelling. Laden past hem toe. Verwijderen haalt de voorinstelling weg en laat de huidige instellingen zoals ze zijn. Kies Geen en daarna Laden om de voorinstelling te wissen die bij het starten wordt gebruikt."
+  },
+  "helpPresetsFileTitle": {
+    "message": "Voorinstellingsbestanden"
+  },
+  "helpPresetsFile": {
+    "message": "Opslaan als bestand downloadt deze instellingen als een YAML-bestand met de naam van de voorinstelling die u typte of koos. Laden uit bestand leest een bestand dat u kiest, past het toe en slaat het op in de lijst onder de naam in het bestand, zodat het er na een herstart nog is. Een voorinstelling zonder naam gebruikt de bestandsnaam. Een voorinstelling met dezelfde naam wordt vervangen. Een bestand dat u al opsloeg, blijft waar u het zette als de extensie wordt verwijderd. Een bestand met pagina-adressen vraagt voordat het eerste adres wordt opgeslagen."
+  },
+  "helpPresetsWhereTitle": {
+    "message": "Waar het blijft"
+  },
+  "helpPresetsWhere": {
+    "message": "Voorinstellingen blijven op deze computer en worden nergens naartoe gestuurd. Degene die u het laatst opsloeg of laadde, is degene die Starten bij het openen van de browser gebruikt. Een voorinstelling met pagina-adressen vraagt voordat het eerste adres wordt opgeslagen, net als Tabbladen."
+  },
+  "missingTitle": {
+    "message": "Sommige bestanden staan niet meer op deze computer"
+  },
+  "missingIntro": {
+    "message": "De voorinstelling wordt toch geladen. Het scherm slaat deze over tot je ze opnieuw toevoegt."
+  },
+  "missingProceed": {
+    "message": "Doorgaan"
+  },
+  "tabFileMissing": {
+    "message": "Ontbreekt. Overgeslagen tot je het opnieuw toevoegt."
+  },
+  "guideAdvPresetsMissing": {
+    "message": "Als een afbeelding of video in die voorinstelling niet meer op deze computer staat, toont Laden de bestandsnamen. Doorgaan laadt de voorinstelling. De rij wordt gemarkeerd, en het scherm slaat dat bestand over tot je het opnieuw toevoegt. De afbeeldingsknop op die rij, of die naast *Toevoegen*, kopieert een bestand dat je kiest op die plek."
+  },
+  "guideLimitsHealTitle": {
+    "message": "Zelfherstel"
+  },
+  "guideLimitsHealPages": {
+    "message": "Een pagina die niet laadt, wordt overgeslagen en de rij wordt gemarkeerd. Het scherm probeert de pagina opnieuw en toont haar zodra ze laadt."
+  },
+  "guideLimitsHealFiles": {
+    "message": "Een afbeelding of video wordt gekopieerd wanneer je die toevoegt, en het scherm blijft die kopie gebruiken. Het origineel verwijderen terwijl een vertoning loopt, verandert de vertoning niet. Ontbreekt de gecachte kopie, dan wordt de dia overgeslagen en de rij gemarkeerd. Gebruik de afbeeldingsknop op die rij, of die naast *Toevoegen*, om een kapotte afbeelding of video te herstellen."
+  },
+  "guideLimitsUpgradeTitle": {
+    "message": "Wanneer een ander gereedschap past"
+  },
+  "guideLimitsUpgrade": {
+    "message": "Deze extensie draait één Chrome-venster op één computer. Ze beheert geen groep schermen vanaf één plek, houdt geen log bij en stuurt geen meldingen. Ze past bij een wand van dashboards, een hal of pauzeruimte, en een eenvoudig menu van afbeeldingen: de pagina's blijven aangemeld op die machine, de afbeeldingen blijven op die computer, en de tijden en een voorinstelling volstaan voor dat ene scherm. Schermen die op afstand gevolgd en gelogd moeten worden, of centraal beheer nodig hebben, hebben een ander gereedschap nodig."
+  },
+  "replaceFile": {
+    "message": "$NAME$ vervangen",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "editAddress": {
+    "message": "Dubbelklik om dit adres te wijzigen."
+  },
+  "addressOnList": {
+    "message": "Dat adres staat al op de lijst."
+  },
+  "usingEvery": {
+    "message": "Alle open tabbladen worden gebruikt. Er wordt niets opgeslagen."
+  },
+  "accessTitle": {
+    "message": "Nog één stap"
+  },
+  "accessWhy": {
+    "message": "Voor overgangen en een pauze als je de muis beweegt, heeft Chrome je toestemming nodig. Klik op het volgende scherm op Toestaan."
+  },
+  "accessPrivate": {
+    "message": "Er gaat niets van je computer af."
+  },
+  "accessContinue": {
+    "message": "Doorgaan"
+  },
+  "accessLater": {
+    "message": "Nu niet"
+  }
+}

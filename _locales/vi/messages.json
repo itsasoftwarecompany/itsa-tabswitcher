@@ -1,0 +1,1234 @@
+{
+  "extName": {
+    "message": "Itsa Tab Switcher"
+  },
+  "extDesc": {
+    "message": "Luân phiên các thẻ của một cửa sổ Chrome theo hẹn giờ, có chuyển cảnh và giờ hoạt động. Dành cho màn hình NOC, sảnh và kiosk."
+  },
+  "optionsTitle": {
+    "message": "Tùy chọn nâng cao - Itsa Tab Switcher"
+  },
+  "seconds": {
+    "message": "Giây"
+  },
+  "oneSecondMore": {
+    "message": "Tăng một giây"
+  },
+  "oneSecondLess": {
+    "message": "Giảm một giây"
+  },
+  "transition": {
+    "message": "Chuyển cảnh"
+  },
+  "transitionLength": {
+    "message": "Thời lượng chuyển cảnh"
+  },
+  "halfSecondMore": {
+    "message": "Tăng nửa giây"
+  },
+  "halfSecondLess": {
+    "message": "Giảm nửa giây"
+  },
+  "keepAwake": {
+    "message": "Giữ màn hình luôn sáng"
+  },
+  "fullscreenOnStart": {
+    "message": "Toàn màn hình khi bắt đầu"
+  },
+  "hideCursor": {
+    "message": "Ẩn con trỏ"
+  },
+  "whiteImageBg": {
+    "message": "Nền trắng phía sau hình ảnh và video."
+  },
+  "whiteImageBgDefault": {
+    "message": "(mặc định là đen)"
+  },
+  "imageBg": {
+    "message": "Màu nền"
+  },
+  "bgCustom": {
+    "message": "Tùy chọn"
+  },
+  "bgCustomCode": {
+    "message": "Mã màu"
+  },
+  "bgCustomInvalid": {
+    "message": "Gõ một màu như #3a7d8c."
+  },
+  "bg_black": {
+    "message": "Đen"
+  },
+  "bg_charcoal": {
+    "message": "Than"
+  },
+  "bg_dark_gray": {
+    "message": "Xám đậm"
+  },
+  "bg_gray": {
+    "message": "Xám"
+  },
+  "bg_light_gray": {
+    "message": "Xám nhạt"
+  },
+  "bg_white": {
+    "message": "Trắng"
+  },
+  "bg_navy": {
+    "message": "Xanh hải quân"
+  },
+  "bg_dark_blue": {
+    "message": "Xanh đậm"
+  },
+  "bg_teal": {
+    "message": "Xanh mòng két"
+  },
+  "bg_forest": {
+    "message": "Xanh rừng"
+  },
+  "bg_olive": {
+    "message": "Ôliu"
+  },
+  "bg_brown": {
+    "message": "Nâu"
+  },
+  "bg_red": {
+    "message": "Đỏ"
+  },
+  "bg_maroon": {
+    "message": "Đỏ đô"
+  },
+  "bg_plum": {
+    "message": "Mận"
+  },
+  "bg_sky": {
+    "message": "Xanh da trời"
+  },
+  "bg_mint": {
+    "message": "Bạc hà"
+  },
+  "bg_sage": {
+    "message": "Xô thơm"
+  },
+  "bg_sand": {
+    "message": "Cát"
+  },
+  "bg_cream": {
+    "message": "Kem"
+  },
+  "bg_peach": {
+    "message": "Đào"
+  },
+  "bg_rose": {
+    "message": "Hồng"
+  },
+  "bg_lavender": {
+    "message": "Oải hương"
+  },
+  "bg_steel": {
+    "message": "Xanh thép"
+  },
+  "requiresFullscreen": {
+    "message": "(cần toàn màn hình)"
+  },
+  "start": {
+    "message": "Bắt đầu"
+  },
+  "stop": {
+    "message": "Dừng"
+  },
+  "advancedOptions": {
+    "message": "Tùy chọn nâng cao"
+  },
+  "switching": {
+    "message": "Luân phiên"
+  },
+  "helpSwitching": {
+    "message": "Trợ giúp: Luân phiên"
+  },
+  "secondsOnEach": {
+    "message": "Số giây cho mỗi thẻ"
+  },
+  "defaultSeconds": {
+    "message": "Số giây mặc định"
+  },
+  "helpTransition": {
+    "message": "Trợ giúp: Chuyển cảnh"
+  },
+  "helpImageBg": {
+    "message": "Trợ giúp: Màu nền"
+  },
+  "fx_none": {
+    "message": "Không có"
+  },
+  "fx_random": {
+    "message": "Ngẫu nhiên"
+  },
+  "fx_barn_doors": {
+    "message": "Cửa đôi"
+  },
+  "fx_blinds": {
+    "message": "Rèm"
+  },
+  "fx_blur_fade": {
+    "message": "Mờ rồi mờ dần"
+  },
+  "fx_clock": {
+    "message": "Đồng hồ"
+  },
+  "fx_cube": {
+    "message": "Khối lập phương"
+  },
+  "fx_diamonds": {
+    "message": "Hình thoi"
+  },
+  "fx_dissolve": {
+    "message": "Tan dần"
+  },
+  "fx_door": {
+    "message": "Cánh cửa"
+  },
+  "fx_fade_black": {
+    "message": "Mờ dần qua màu đen"
+  },
+  "fx_fade_white": {
+    "message": "Mờ dần qua màu trắng"
+  },
+  "fx_fall": {
+    "message": "Rơi"
+  },
+  "fx_flip": {
+    "message": "Lật"
+  },
+  "fx_iris": {
+    "message": "Mống mắt"
+  },
+  "fx_pinch_whirl": {
+    "message": "Bóp và xoay"
+  },
+  "fx_push_left": {
+    "message": "Đẩy sang trái"
+  },
+  "fx_push_right": {
+    "message": "Đẩy sang phải"
+  },
+  "fx_push_up": {
+    "message": "Đẩy lên"
+  },
+  "fx_shutters": {
+    "message": "Chớp cửa"
+  },
+  "fx_slide_left": {
+    "message": "Trượt từ trái"
+  },
+  "fx_slide_right": {
+    "message": "Trượt từ phải"
+  },
+  "fx_slide_up": {
+    "message": "Trượt từ dưới lên"
+  },
+  "fx_slow_zoom": {
+    "message": "Phóng to chậm"
+  },
+  "fx_split": {
+    "message": "Chia đôi"
+  },
+  "fx_squares": {
+    "message": "Ô vuông"
+  },
+  "fx_swipe_down": {
+    "message": "Quét xuống"
+  },
+  "fx_swipe_left": {
+    "message": "Quét sang trái"
+  },
+  "fx_swipe_right": {
+    "message": "Quét sang phải"
+  },
+  "fx_swipe_up": {
+    "message": "Quét lên"
+  },
+  "fx_zoom_in": {
+    "message": "Phóng to"
+  },
+  "fx_zoom_out": {
+    "message": "Thu nhỏ"
+  },
+  "reloadLeave": {
+    "message": "Tải lại mỗi thẻ sau khi rời khỏi"
+  },
+  "reloadHintOn": {
+    "message": "(giữ trang luôn cập nhật)"
+  },
+  "reloadHintOff": {
+    "message": "(mặc định bật khi có chuyển cảnh)"
+  },
+  "resistMouse": {
+    "message": "Bỏ qua chuyển động chuột vô ý"
+  },
+  "helpResist": {
+    "message": "Trợ giúp: Bỏ qua chuyển động chuột vô ý"
+  },
+  "randomHeading": {
+    "message": "Ngẫu nhiên chọn từ"
+  },
+  "randomAtLeast": {
+    "message": "(ít nhất một)"
+  },
+  "helpRandom": {
+    "message": "Trợ giúp: Ngẫu nhiên chọn từ"
+  },
+  "poolAll": {
+    "message": "Tất cả"
+  },
+  "poolNone": {
+    "message": "Không có"
+  },
+  "display": {
+    "message": "Màn hình"
+  },
+  "helpDisplay": {
+    "message": "Trợ giúp: Màn hình"
+  },
+  "startOnStartup": {
+    "message": "Bắt đầu khi mở trình duyệt"
+  },
+  "muteWindow": {
+    "message": "Tắt tiếng cửa sổ"
+  },
+  "tabs": {
+    "message": "Thẻ"
+  },
+  "helpTabs": {
+    "message": "Trợ giúp: Thẻ"
+  },
+  "tabHintOpen": {
+    "message": "Đây là các trang web đang mở. Kéo các chấm, hoặc nhấp đúp một số, để đổi thứ tự. Thời gian để trống sẽ dùng số giây ở trên. Thay đổi danh sách này sẽ lưu lại, và khi luân phiên chỉ dùng các trang này. Nhấp đúp vào một địa chỉ để đổi nó."
+  },
+  "tabHintSaved": {
+    "message": "Luân phiên chỉ dùng các trang này, theo thứ tự này. Kéo các chấm, hoặc nhấp đúp một số, để đổi thứ tự. Đóng một thẻ sẽ bỏ trang đó. Thời gian để trống sẽ dùng số giây ở trên. Nhấp đúp vào một địa chỉ để đổi nó."
+  },
+  "tabPageOf": {
+    "message": "$PAGE$ trên $COUNT$",
+    "placeholders": {
+      "page": {
+        "content": "$1"
+      },
+      "count": {
+        "content": "$2"
+      }
+    }
+  },
+  "tabPagePrev": {
+    "message": "Trước"
+  },
+  "tabPageNext": {
+    "message": "Sau"
+  },
+  "consentTitle": {
+    "message": "Lưu các địa chỉ trang này trên máy tính này?"
+  },
+  "consentBody": {
+    "message": "Để mở lại các trang này sau khi Chrome khởi động lại hoặc cập nhật, Itsa Tab Switcher lưu từng địa chỉ trong danh sách này."
+  },
+  "consentNoQuery": {
+    "message": "Không kèm phần sau dấu hỏi"
+  },
+  "consentStays": {
+    "message": "Chỉ ở trên máy tính này và không bao giờ được gửi đi đâu"
+  },
+  "consentClear": {
+    "message": "Dùng mọi thẻ đang mở sẽ xóa danh sách trên màn hình. Xóa, trong mục Cài đặt sẵn, sẽ bỏ một cấu hình đã lưu. Gỡ tiện ích sẽ xóa cả hai"
+  },
+  "consentFile": {
+    "message": "Lưu vào tệp sẽ tải xuống một bản sao. Tiện ích không gửi tệp đó, và gỡ tiện ích không xóa tệp"
+  },
+  "allow": {
+    "message": "Cho phép"
+  },
+  "cancel": {
+    "message": "Hủy"
+  },
+  "pageAddress": {
+    "message": "Địa chỉ trang"
+  },
+  "add": {
+    "message": "Thêm"
+  },
+  "addImage": {
+    "message": "Thêm hình ảnh"
+  },
+  "useEveryTab": {
+    "message": "Dùng mọi thẻ đang mở"
+  },
+  "hoursTitle": {
+    "message": "Giờ hoạt động"
+  },
+  "helpHours": {
+    "message": "Trợ giúp: Giờ hoạt động"
+  },
+  "hoursOnly": {
+    "message": "Chỉ chạy trong giờ đã đặt"
+  },
+  "hoursHint": {
+    "message": "Giờ kết thúc phải muộn hơn giờ bắt đầu. Cả hai là 00:00 nghĩa là cả ngày. Để chạy qua nửa đêm, hãy kết thúc một ngày lúc 00:00 và bắt đầu ngày hôm sau lúc 00:00."
+  },
+  "hoursOrder": {
+    "message": "Giờ kết thúc phải muộn hơn giờ bắt đầu. Để chạy cả ngày, đặt cả hai là 00:00. Để chạy qua nửa đêm, hãy kết thúc ngày này lúc 00:00 và bắt đầu ngày hôm sau lúc 00:00."
+  },
+  "endLater": {
+    "message": "Giờ kết thúc phải muộn hơn giờ bắt đầu. Để chạy cả ngày, đặt cả hai là 00:00."
+  },
+  "allDay": {
+    "message": "Cả ngày"
+  },
+  "untilMidnight": {
+    "message": "Đến nửa đêm"
+  },
+  "hoursTo": {
+    "message": "đến"
+  },
+  "dayFrom": {
+    "message": "$NAME$ bắt đầu",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "dayTo": {
+    "message": "$NAME$ kết thúc",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "minutesLater": {
+    "message": "$LABEL$: muộn hơn 15 phút",
+    "placeholders": {
+      "label": {
+        "content": "$1"
+      }
+    }
+  },
+  "minutesEarlier": {
+    "message": "$LABEL$: sớm hơn 15 phút",
+    "placeholders": {
+      "label": {
+        "content": "$1"
+      }
+    }
+  },
+  "presets": {
+    "message": "Cài đặt sẵn"
+  },
+  "helpPresets": {
+    "message": "Trợ giúp: Cài đặt sẵn"
+  },
+  "presetsHint": {
+    "message": "Lưu mọi cài đặt trên trang này dưới một tên, rồi tải lại sau. Cài đặt sẵn chỉ ở trên máy tính này. Lưu vào tệp sẽ tải xuống cài đặt sẵn đã chọn, hoặc tên bạn đã nhập, dưới dạng tệp YAML. Tải từ tệp sẽ áp dụng và thêm vào danh sách."
+  },
+  "presetNamePh": {
+    "message": "Tên cài đặt sẵn"
+  },
+  "presetName": {
+    "message": "Tên cài đặt sẵn"
+  },
+  "savePreset": {
+    "message": "Lưu cài đặt sẵn"
+  },
+  "savedPresets": {
+    "message": "Cài đặt sẵn đã lưu"
+  },
+  "load": {
+    "message": "Tải"
+  },
+  "delete": {
+    "message": "Xóa"
+  },
+  "saveToFile": {
+    "message": "Lưu vào tệp"
+  },
+  "loadFromFile": {
+    "message": "Tải từ tệp"
+  },
+  "about": {
+    "message": "Giới thiệu"
+  },
+  "aboutBody": {
+    "message": "Chuyển cảnh dành cho các trang đứng yên, như bảng điều khiển và biển hiệu. Trang có hoạt ảnh, hoặc trông khác sau khi tải lại, có thể bị nhấp nháy. Khi đã chọn chuyển cảnh, mỗi thẻ sẽ tải lại sau khi bạn rời khỏi. Di chuyển chuột hoặc nhấn phím sẽ tạm dừng luân phiên trong 3 giây."
+  },
+  "guideTitle": {
+    "message": "Cách dùng Itsa Tab Switcher"
+  },
+  "guideTocTitle": {
+    "message": "Mục lục"
+  },
+  "guideQuickTitle": {
+    "message": "Hướng dẫn nhanh"
+  },
+  "guideStartingTitle": {
+    "message": "Khi bắt đầu"
+  },
+  "guideLead": {
+    "message": "Itsa Tab Switcher lần lượt hiện các trang trong một cửa sổ Chrome. Dùng cho một tường bảng điều khiển, sảnh hoặc phòng nghỉ, hoặc một thực đơn đơn giản bằng hình."
+  },
+  "guideStartTitle": {
+    "message": "Cho chạy"
+  },
+  "guideStep1": {
+    "message": "Mở các trang mà màn hình này sẽ hiện, và đăng nhập vào từng trang."
+  },
+  "guideStep2": {
+    "message": "Bấm biểu tượng Itsa Tab Switcher."
+  },
+  "guideStep3": {
+    "message": "Đặt *Giây*. 10 là mức khởi đầu tốt."
+  },
+  "guideStep4": {
+    "message": "Bật *Giữ màn hình luôn sáng* để màn hình không ngủ."
+  },
+  "guideStep5": {
+    "message": "Với tường hoặc sảnh, hãy bật thêm *Toàn màn hình khi bắt đầu* và *Ẩn con trỏ*."
+  },
+  "guideStep6": {
+    "message": "Bấm *Bắt đầu*. Biểu tượng hiện ON màu xanh. Khi xong, bấm lại biểu tượng rồi bấm *Dừng*. Lần đầu bạn bấm *Bắt đầu*, một ghi chú ngắn giải thích quyền truy cập mà Chrome sẽ xin tiếp theo. Chọn *Tiếp tục*, rồi chọn *Cho phép* trong Chrome."
+  },
+  "guideAccess": {
+    "message": "Không có quyền này, Itsa Tab Switcher không thể chuyển thẻ. Nếu bạn chọn *Để sau* hoặc từ chối trong Chrome, sẽ không có gì bắt đầu, và lần bấm *Bắt đầu* tiếp theo sẽ hỏi lại. Tiện ích chỉ dùng quyền này trên các trang trong cửa sổ đang luân phiên, và không có gì được gửi ra khỏi máy tính này."
+  },
+  "guidePause": {
+    "message": "Di chuyển chuột hoặc nhấn phím, màn hình dừng 3 giây để ai đó dùng máy tính. Trong lúc bạn còn thao tác với máy tính, màn hình sẽ tiếp tục dừng. Khi xong, bạn đừng chạm vào chuột và bàn phím, rồi màn hình sẽ tiếp tục ở trang đang hiện."
+  },
+  "guideControls": {
+    "message": "Khi màn hình đang tạm dừng, góc dưới bên phải có Trước, Sau, Tạm dừng và Phát. Tạm dừng giữ trang này cho đến khi Phát. Trước và Sau nhảy một trang, không có hoạt ảnh, và vẫn tạm dừng."
+  },
+  "guideTransition": {
+    "message": "*Chuyển cảnh* là chuyển động giữa các trang. Chuyển cảnh hợp nhất với trang tĩnh, bảng điều khiển, hình ảnh và video. Nếu bạn có trang có nội dung động, hãy để ở *Không có* để cắt thẳng."
+  },
+  "guidePagesTitle": {
+    "message": "Chọn các trang"
+  },
+  "guidePagesBody": {
+    "message": "Cho đến khi bạn đổi danh sách, 60 thẻ đầu trong cửa sổ đều đến lượt. Mở *Tùy chọn nâng cao*, liên kết dưới *Bắt đầu*, khi màn hình phải hiện một danh sách cố định."
+  },
+  "guidePagesEdit": {
+    "message": "Thêm một trang, bỏ một trang, kéo một hàng, hoặc nhấp đúp số của hàng đó và gõ vị trí mới. Để trống thời gian để dùng *Giây*. Gõ một số để trang đó ở lại một thời gian khác. Nhấp đúp vào một địa chỉ để đổi nó."
+  },
+  "guidePagesAllow": {
+    "message": "Lần đầu lưu địa chỉ một trang, chọn *Cho phép*. Danh sách ở lại trên máy tính này."
+  },
+  "guidePictures": {
+    "message": "Nút hình cạnh *Thêm* thêm một hoặc nhiều hình (JPEG, PNG, GIF hoặc WebP) hoặc video (MP4, MOV hoặc WebM). Mỗi tệp là một hàng riêng. Hình lớn thu nhỏ cho vừa màn hình. Hình nhỏ giữ nguyên kích thước. Video phát từ đầu và không lặp."
+  },
+  "guideReload": {
+    "message": "Với bảng điều khiển cần luôn mới, bật *Tải lại mỗi thẻ sau khi rời khỏi*."
+  },
+  "guideLeaveTitle": {
+    "message": "Để nó chạy"
+  },
+  "guideStartup": {
+    "message": "*Bắt đầu khi mở trình duyệt*, trong *Tùy chọn nâng cao*, khởi động lại màn hình khi Chrome mở. Lưu một cài đặt sẵn khi màn hình đúng như bạn muốn. Lúc khởi động sẽ dùng bản đó."
+  },
+  "guideHours": {
+    "message": "*Chỉ chạy trong giờ đã đặt* làm màn hình đen ngoài những giờ đó và đưa nó trở lại khi giờ bắt đầu."
+  },
+  "guideSound": {
+    "message": "*Tắt tiếng cửa sổ* nếu một trang có tiếng. Loa trên một hàng chỉ tắt tiếng trang đó. Ảnh không có loa, vì nó im. Video vẫn giữ một loa."
+  },
+  "guideResist": {
+    "message": "Nếu có người với tới màn hình, bật *Bỏ qua chuyển động chuột vô ý* để một cú chạm không làm nó dừng."
+  },
+  "guideFailed": {
+    "message": "Nếu một trang không tải được, chẳng hạn do mạng bị lỗi, màn hình sẽ bỏ qua trang đó và hiện trang tiếp theo. Thỉnh thoảng nó thử lại trang ấy và đưa trang trở lại ngay khi tải được. Trang bị bỏ qua được đánh dấu trong danh sách dưới *Tùy chọn nâng cao*."
+  },
+  "guideStartingPass": {
+    "message": "Khi bạn bấm *Bắt đầu* với *Chuyển cảnh* khác *Không có*, màn hình hiện mỗi trang một lần rồi quay về trang bạn đã bắt đầu. Góc trang ghi “Đang xử lý...” trong lúc đó. Sau đó các trang bắt đầu thay phiên. Với *Không có*, chúng thay phiên ngay."
+  },
+  "guideStartingStill": {
+    "message": "*Chuyển cảnh* dành cho các trang đứng yên, như bảng điều khiển và thực đơn. Trang chuyển động, hoặc trông khác sau khi tải lại, có thể nhấp nháy. Mọi chuyển cảnh khác *Không có* đều tải lại trang sau khi bạn rời khỏi. *Không có* để trang yên, trừ khi *Tải lại mỗi thẻ sau khi rời khỏi* đang bật."
+  },
+  "guideAdvOwn": {
+    "message": "Trang *Tùy chọn nâng cao* không bao giờ đến lượt, nên bạn có thể để nó mở và đổi cài đặt khi cần."
+  },
+  "guideAdvSwitch": {
+    "message": "*Luân phiên* là mỗi trang ở lại bao lâu, và bước sang trang sau trông thế nào."
+  },
+  "guideAdvSeconds": {
+    "message": "*Số giây cho mỗi thẻ* là thời gian của mỗi trang. Một hàng trong *Thẻ* có thể cho một trang thời gian riêng."
+  },
+  "guideAdvTransition": {
+    "message": "*Chuyển cảnh* là chuyển động giữa các trang. *Không có* là cắt thẳng. *Ngẫu nhiên* dùng các hiệu ứng bạn đánh dấu trong *Ngẫu nhiên chọn từ*. Đánh dấu ít nhất một. Dấu ? cạnh *Chuyển cảnh* có thể phát bản xem trước."
+  },
+  "guideAdvLength": {
+    "message": "*Thời lượng chuyển cảnh* là chuyển động đó kéo dài bao lâu. Ô này xám khi đang chọn *Không có*."
+  },
+  "guideAdvReload": {
+    "message": "*Tải lại mỗi thẻ sau khi rời khỏi* tải lại một trang sau khi màn hình đi tiếp, để bảng điều khiển luôn mới. Khi đã chọn chuyển cảnh, các trang vốn đã được tải lại theo cách này."
+  },
+  "guideAdvResist": {
+    "message": "*Bỏ qua chuyển động chuột vô ý* dành cho màn hình mà người ta với tới được. Một cú chạm không dừng màn hình. Nhấn phím vẫn dừng."
+  },
+  "guideAdvDisplay": {
+    "message": "*Màn hình* là việc màn hình làm khi đang chạy. Các ô giống vậy có trong menu của biểu tượng, trừ *Bắt đầu khi mở trình duyệt* và *Tắt tiếng cửa sổ*, chỉ có ở đây."
+  },
+  "guideAdvAwake": {
+    "message": "*Giữ màn hình luôn sáng* giữ màn hình không ngủ."
+  },
+  "guideAdvFull": {
+    "message": "*Toàn màn hình khi bắt đầu* phủ kín màn hình khi bạn nhấn *Bắt đầu*, và khi màn hình bắt đầu cùng Chrome. Nếu bạn thoát toàn màn hình khi màn hình đang tạm dừng, *Phát* sẽ đưa nó trở lại."
+  },
+  "guideAdvStartup": {
+    "message": "*Bắt đầu khi mở trình duyệt* khởi động màn hình khi Chrome mở. Nó dùng cài đặt sẵn bạn lưu hoặc tải gần nhất. Hãy lưu lại cài đặt sẵn sau khi đổi gì đó."
+  },
+  "guideAdvCursor": {
+    "message": "*Ẩn con trỏ* ẩn con trỏ cho đến khi ai đó di chuyển chuột hoặc nhấn phím. Chỉ có tác dụng ở toàn màn hình."
+  },
+  "guideAdvWhite": {
+    "message": "*Màu nền* là màu phía sau hình hoặc video, và các khoảng trống của chuyển cảnh Flip và Cube. Nút hiện màu đang dùng; nhấp vào nút để đổi màu. Có thể gõ một màu riêng, chẳng hạn #3a7d8c. Đen là mặc định."
+  },
+  "guideAdvMute": {
+    "message": "*Tắt tiếng cửa sổ* tắt tiếng mọi trang khi màn hình đang chạy. *Dừng* đưa tiếng trở lại. Trang bạn tự tắt tiếng vẫn im."
+  },
+  "guideAdvTabs": {
+    "message": "*Thẻ* là danh sách các trang mà màn hình hiện."
+  },
+  "guideAdvTabsList": {
+    "message": "Cho đến khi bạn đổi danh sách, 60 thẻ đang mở đầu tiên đều đến lượt. Thêm một trang, bỏ một trang, kéo một hàng, hoặc nhấp đúp số của hàng đó và gõ vị trí mới, và danh sách được lưu. Lần đầu, chọn *Cho phép*. Danh sách ở lại trên máy tính này. Địa chỉ đã lưu bỏ mọi thứ sau dấu hỏi. Nhấp đúp vào một địa chỉ để đổi nó."
+  },
+  "guideAdvTabsTime": {
+    "message": "Để trống thời gian của một hàng để dùng số giây ở trên. Gõ một số để trang đó ở lại một thời gian khác."
+  },
+  "guideAdvTabsImage": {
+    "message": "Nút hình cạnh *Thêm* thêm một hoặc nhiều hình (JPEG, PNG, GIF hoặc WebP) hoặc video (MP4, MOV hoặc WebM). Mỗi tệp là một hàng riêng. Hình lớn thu nhỏ cho vừa. Hình nhỏ giữ nguyên kích thước. Video phát từ đầu và không lặp. Nút ảnh trên hàng đó, hoặc nút cạnh *Thêm*, sao chép tệp bạn chọn vào chỗ đó. Nút ảnh trên hàng ảnh hoặc video thay tệp đó, kể cả khi tệp vẫn dùng được."
+  },
+  "guideAdvTabsSound": {
+    "message": "Loa trên một hàng tắt tiếng trang đó. *Tắt tiếng cửa sổ* hiện mọi hàng là đã tắt tiếng. Bật lại một hàng sẽ tắt *Tắt tiếng cửa sổ* và để các hàng khác vẫn im. Ảnh không có điều khiển âm thanh, vì nó im."
+  },
+  "guideAdvTabsReset": {
+    "message": "*Dùng mọi thẻ đang mở* xóa danh sách và quay về những gì đang mở. Nó không xóa cài đặt sẵn."
+  },
+  "guideAdvHours": {
+    "message": "Dùng *Giờ hoạt động* khi màn hình chỉ nên chạy một phần trong ngày."
+  },
+  "guideAdvHoursOn": {
+    "message": "Chọn *Chỉ chạy trong giờ đã đặt*. Mỗi ngày có công tắc riêng và giờ bắt đầu, giờ kết thúc riêng. Ngoài những giờ đó, màn hình đen cho đến khi giờ bắt đầu. Màn hình vẫn sáng, sẵn sàng khi giờ bắt đầu. Khi giờ bắt đầu, mọi thẻ được tải lại và việc chuyển trang tiếp tục."
+  },
+  "guideAdvHoursWork": {
+    "message": "Di chuyển chuột hoặc nhấn phím, trang sẽ trở lại để có thể dùng máy tính. Sau một phút không chạm gì, màn hình lại đen. Khi bật *Bỏ qua chuyển động chuột vô ý*, một lần va chạm là chưa đủ."
+  },
+  "guideAdvHoursMidnight": {
+    "message": "Giờ kết thúc phải muộn hơn giờ bắt đầu. Cả hai là 00:00 nghĩa là cả ngày. Để chạy qua nửa đêm, hãy kết thúc một ngày lúc 00:00 và bắt đầu ngày hôm sau lúc 00:00."
+  },
+  "guideAdvPresets": {
+    "message": "Cài đặt sẵn là trang này được lưu dưới một tên: thời gian, chuyển cảnh, các ô màn hình, giờ và danh sách trang. Trạng thái tắt tiếng của mỗi hàng cũng được lưu."
+  },
+  "guideAdvPresetsUse": {
+    "message": "Gõ một tên và chọn *Lưu cài đặt sẵn*. *Tải* đặt lại thiết lập đó. *Xóa* bỏ nó đi và để những gì đang trên màn hình như cũ."
+  },
+  "guideAdvPresetsStartup": {
+    "message": "Cài đặt sẵn bạn lưu hoặc tải gần nhất là bản mà *Bắt đầu khi mở trình duyệt* dùng."
+  },
+  "guideAdvPresetsNone": {
+    "message": "Chọn *Không có* rồi *Tải* để xóa cài đặt sẵn dùng khi khởi động."
+  },
+  "guideAdvPresetsFile": {
+    "message": "*Lưu vào tệp* tải một bản sao để mang sang máy tính khác. *Tải từ tệp* đặt lại bản sao đó. Hãy chọn lại hình và video ở đó. Đăng nhập không đi cùng."
+  },
+  "guideLimitsTitle": {
+    "message": "Giới hạn"
+  },
+  "guideLimitsImagesTitle": {
+    "message": "Hình ảnh"
+  },
+  "guideLimitsTabs": {
+    "message": "Danh sách chứa tối đa 60 thẻ hoặc trang. Hình ảnh và video được tính vào 60 đó. Nếu thêm vào sẽ vượt quá 60, không có gì trong lần thêm đó được đưa vào danh sách. Khi chưa có danh sách đã lưu, màn hình dùng 60 thẻ đầu tiên trong cửa sổ. Thời gian của một hàng có thể từ 1 đến 3600 giây, tức là một giờ. Thời gian của mỗi trang dùng cùng khoảng đó."
+  },
+  "guideLimitsImages": {
+    "message": "Hình ảnh là tệp JPEG, PNG, GIF hoặc WebP, tối đa 30 MB. Tệp lớn hơn, trống hoặc khác loại sẽ không được thêm. Hai tệp cùng tên là một hàng."
+  },
+  "guideLimitsVideo": {
+    "message": "Video là tệp MP4, MOV hoặc WebM. Video phải dài 1 phút trở xuống, 400 MB trở xuống, và không lớn hơn 4K. MKV và AVI không được nhận, vì Chrome không phát được."
+  },
+  "guideLimitsVideoTime": {
+    "message": "Số giây của hàng video bắt đầu bằng độ dài của clip, làm tròn lên giây nguyên tiếp theo, và không bao giờ quá 60. Bạn có thể hạ số đó. Bạn không thể nâng nó quá độ dài của clip."
+  },
+  "guideLimitsTransitionsTitle": {
+    "message": "Chuyển cảnh"
+  },
+  "guideLimitsTransitions": {
+    "message": "Chuyển cảnh hợp nhất với bảng điều khiển, hình ảnh, video và trang web đứng yên. Trang web nặng có nội dung thay đổi liên tục có thể nhấp nháy. Chọn *Không có* cho các loại trang đó."
+  },
+  "guideBackToTop": {
+    "message": "Về đầu trang"
+  },
+  "preview": {
+    "message": "Xem trước"
+  },
+  "transitionPreview": {
+    "message": "Xem trước chuyển cảnh"
+  },
+  "previewFrame": {
+    "message": "Xem trước chuyển cảnh"
+  },
+  "previewSelect": {
+    "message": "Chuyển cảnh để xem trước"
+  },
+  "play": {
+    "message": "Phát"
+  },
+  "previewLength": {
+    "message": "Phát với thời lượng chuyển cảnh đã đặt trong Luân phiên."
+  },
+  "close": {
+    "message": "Đóng"
+  },
+  "page1": {
+    "message": "Trang 1"
+  },
+  "page2": {
+    "message": "Trang 2"
+  },
+  "image": {
+    "message": "Hình ảnh"
+  },
+  "video": {
+    "message": "Video"
+  },
+  "secondsOnTitle": {
+    "message": "Số giây cho $TITLE$",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "zoomEach": {
+    "message": "Đặt mức thu phóng cho từng trang."
+  },
+  "secUnit": {
+    "message": "gi"
+  },
+  "remove": {
+    "message": "Bỏ"
+  },
+  "removeName": {
+    "message": "Bỏ $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "muteName": {
+    "message": "Tắt tiếng $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "unmuteName": {
+    "message": "Bật tiếng $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "orderPlace": {
+    "message": "Vị trí của $TITLE$. Nhấp đúp để gõ vị trí mới.",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "moveTitle": {
+    "message": "Di chuyển $TITLE$. Kéo, hoặc dùng phím mũi tên lên và xuống.",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "noPresets": {
+    "message": "Chưa có cài đặt sẵn"
+  },
+  "namePreset": {
+    "message": "Hãy đặt tên cho cài đặt sẵn."
+  },
+  "updatedName": {
+    "message": "Đã cập nhật $NAME$.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "savedName": {
+    "message": "Đã lưu $NAME$.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "loadedName": {
+    "message": "Đã tải $NAME$.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "loadedNone": {
+    "message": "Khi khởi động sẽ dùng các thiết lập đã có trên máy tính này."
+  },
+  "savedFile": {
+    "message": "Đã lưu $NAME$.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "nameBeforeFile": {
+    "message": "Hãy đặt tên cho cài đặt sẵn, hoặc chọn một cài đặt, trước khi lưu tệp."
+  },
+  "fileTooLarge": {
+    "message": "Tệp đó quá lớn."
+  },
+  "fileNotConfig": {
+    "message": "Tệp đó không phải là cấu hình."
+  },
+  "imported": {
+    "message": "Đã nhập"
+  },
+  "loadedReplaced": {
+    "message": "Đã tải $NAME$. Cài đặt sẵn cùng tên đã được thay thế.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "loadedListed": {
+    "message": "Đã tải $NAME$. Cài đặt sẵn này có trong danh sách.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "deletedName": {
+    "message": "Đã xóa $NAME$.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "tabsListFailed": {
+    "message": "Chrome không thể liệt kê các thẻ trong cửa sổ này."
+  },
+  "tabFailed": {
+    "message": "Trang bị hỏng. Sẽ thử lại ở lượt sau."
+  },
+  "noPagesOpen": {
+    "message": "Không có trang web nào đang mở trong cửa sổ này."
+  },
+  "noPagesListed": {
+    "message": "Không có trang nào trong danh sách. Hãy thêm bên dưới."
+  },
+  "pickerFailed": {
+    "message": "Chrome không thể mở trình chọn tệp."
+  },
+  "fileUnreadable": {
+    "message": "Không thể đọc $NAME$.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "thatFile": {
+    "message": "Tệp đó"
+  },
+  "imageRejected": {
+    "message": "$NAME$: $PROBLEM$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "problem": {
+        "content": "$2"
+      }
+    }
+  },
+  "imageType": {
+    "message": "Hãy dùng hình ảnh JPEG, PNG, GIF hoặc WebP."
+  },
+  "skippedOne": {
+    "message": "Đã bỏ qua thêm 1."
+  },
+  "skippedMany": {
+    "message": "Đã bỏ qua thêm $COUNT$.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "imagesFailed": {
+    "message": "Chrome không thể mở các hình ảnh đó."
+  },
+  "copyFailed": {
+    "message": "Chrome không thể giữ bản sao của tệp này."
+  },
+  "listAddDenied": {
+    "message": "Việc đó sẽ vượt quá $COUNT$ trang, nên không được thêm.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "listShows": {
+    "message": "Danh sách hiển thị $COUNT$ trang đầu.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "enterAddress": {
+    "message": "Nhập địa chỉ web, ví dụ example.com."
+  },
+  "chooseImage": {
+    "message": "Hãy chọn một tệp hình ảnh."
+  },
+  "fileEmpty": {
+    "message": "Tệp đó trống."
+  },
+  "imageTooBig": {
+    "message": "Hình ảnh đó lớn hơn 30 MB."
+  },
+  "addMedia": {
+    "message": "Thêm hình ảnh hoặc video"
+  },
+  "mediaType": {
+    "message": "Hãy dùng hình ảnh JPEG, PNG, GIF hoặc WebP, hoặc video MP4, MOV hoặc WebM."
+  },
+  "videoTooBig": {
+    "message": "Video đó lớn hơn 400 MB."
+  },
+  "videoTooLong": {
+    "message": "Video đó dài hơn 1 phút."
+  },
+  "videoTooLarge": {
+    "message": "Video đó có độ phân giải lớn hơn 4K."
+  },
+  "videoCantPlay": {
+    "message": "Chrome không phát được video đó. Hãy lưu thành MP4 rồi thử lại."
+  },
+  "slideMissing": {
+    "message": "Trang chiếu này không có hình ảnh."
+  },
+  "slideAgain": {
+    "message": "Hãy thêm lại tệp này trong Tùy chọn nâng cao."
+  },
+  "paused": {
+    "message": "Đã tạm dừng"
+  },
+  "controlPrev": {
+    "message": "Trang trước"
+  },
+  "controlNext": {
+    "message": "Trang sau"
+  },
+  "controlHold": {
+    "message": "Tạm dừng"
+  },
+  "controlPlay": {
+    "message": "Phát"
+  },
+  "working": {
+    "message": "Đang xử lý..."
+  },
+  "helpSwitchingIntro": {
+    "message": "Mỗi thẻ hiển thị trên màn hình trong bao lâu, và sự chuyển đổi giữa các thẻ trông như thế nào."
+  },
+  "helpSwitchingSeconds": {
+    "message": "1 đến 3600. Di chuyển chuột hoặc nhấn phím sẽ tạm dừng luân phiên trong 3 giây. Sau đó, thời gian đầy đủ bắt đầu lại trên thẻ hiện tại."
+  },
+  "helpSwitchingTransition": {
+    "message": "Không có là chuyển ngay lập tức. Các lựa chọn khác có hiệu ứng chuyển động. Chuyển cảnh hợp nhất với bảng điều khiển, hình ảnh, video và trang web đứng yên. Trang web nặng có nội dung thay đổi liên tục có thể nhấp nháy. Chọn Không có cho loại trang đó. Trên các trang của chính Chrome, như trang thẻ mới, việc chuyển luôn là chuyển ngay."
+  },
+  "helpSwitchingLength": {
+    "message": "1 đến 10 giây, theo bước 0,5. Bị mờ khi chọn Không có."
+  },
+  "helpSwitchingReload": {
+    "message": "Tải lại thẻ vừa rời khỏi ở chế độ nền, để khi quay lại thẻ đã được cập nhật. Khi có chuyển cảnh, việc này luôn xảy ra, vì thẻ bị ẩn nếu không sẽ thoáng hiện khung hình cuối của chuyển cảnh."
+  },
+  "helpTransitionIntro": {
+    "message": "Sự chuyển đổi từ một thẻ sang thẻ tiếp theo trông như thế nào."
+  },
+  "helpTransitionNone": {
+    "message": "Chuyển ngay lập tức, không có hoạt ảnh. Phần xem trước bên dưới bắt đầu bằng hiệu ứng bạn đã chọn, hoặc bằng Cửa đôi khi chọn Không có hoặc Ngẫu nhiên."
+  },
+  "helpPopupNone": {
+    "message": "Chuyển ngay lập tức, không có hoạt ảnh."
+  },
+  "helpResistIntro": {
+    "message": "Dành cho màn hình mà mọi người có thể chạm tới, như sảnh hoặc quầy."
+  },
+  "helpResistWhatTitle": {
+    "message": "Tác dụng"
+  },
+  "helpResistWhat": {
+    "message": "Thông thường, bất kỳ chuyển động chuột nào cũng tạm dừng luân phiên trong 3 giây. Khi bật, cần nhiều lần di chuyển trong vòng 2 giây, nên một va chạm nhẹ hay bàn tay lướt qua sẽ không gây ảnh hưởng."
+  },
+  "helpResistChangeTitle": {
+    "message": "Khi thay đổi điều gì đó"
+  },
+  "helpResistChange": {
+    "message": "Di chuyển chuột đều tay một lúc. Luân phiên sẽ tạm dừng, và vẫn tạm dừng chừng nào bạn còn tiếp tục. Sau đó, hãy dùng trang như bình thường."
+  },
+  "helpResistCursorTitle": {
+    "message": "Con trỏ ẩn"
+  },
+  "helpResistCursor": {
+    "message": "Khi bật Ẩn con trỏ, một va chạm đơn lẻ vẫn giữ con trỏ ẩn. Con trỏ hiện lại khi bắt đầu tạm dừng."
+  },
+  "helpRandomIntro": {
+    "message": "Các hiệu ứng mà Ngẫu nhiên có thể chọn. Danh sách này chỉ hiện khi đang chọn Ngẫu nhiên."
+  },
+  "helpRandomHowTitle": {
+    "message": "Cách chọn"
+  },
+  "helpRandomHow": {
+    "message": "Mỗi hiệu ứng được chọn có thể chạy tối đa hai lần trước khi tất cả các hiệu ứng được chọn đã chạy một lần. Sau đó, một vòng mới bắt đầu. Cùng một hiệu ứng sẽ không chạy hai lần liên tiếp khi còn lựa chọn khác."
+  },
+  "helpRandomOneTitle": {
+    "message": "Ít nhất một"
+  },
+  "helpRandomOne": {
+    "message": "Ngẫu nhiên cần ít nhất một hiệu ứng, nên ô cuối cùng không thể bỏ chọn. Khi chọn Không có, chỉ còn Cửa đôi được chọn, trừ khi một hiệu ứng đã là hiệu ứng duy nhất được chọn."
+  },
+  "helpDisplayIntro": {
+    "message": "Màn hình hoạt động thế nào trong lúc luân phiên."
+  },
+  "helpDisplayAwake": {
+    "message": "Ngăn màn hình ngủ khi luân phiên đang bật."
+  },
+  "helpDisplayFull": {
+    "message": "Đặt cửa sổ thành toàn màn hình khi bạn nhấn Bắt đầu, hoặc khi Bắt đầu khi mở trình duyệt khởi chạy luân phiên. Nếu bạn thoát toàn màn hình khi màn hình đang tạm dừng, Phát sẽ đưa nó trở lại."
+  },
+  "helpDisplayStartup": {
+    "message": "Khi Chrome mở, luân phiên bắt đầu trong cửa sổ đang có tiêu điểm. Cài đặt sẵn bạn lưu hoặc tải lần cuối sẽ được áp dụng trước. Nếu không có cài đặt sẵn, luân phiên bắt đầu với các cài đặt đã có trên máy tính này. Hữu ích cho màn hình sảnh và NOC khởi động lại khi cập nhật."
+  },
+  "helpDisplayCursor": {
+    "message": "Ẩn con trỏ trên trang trong lúc luân phiên, cho đến khi bạn di chuyển chuột hoặc nhấn phím. Chỉ hoạt động trong cửa sổ toàn màn hình."
+  },
+  "helpDisplayWhite": {
+    "message": "Màu phía sau hình hoặc video, và các khoảng trống của chuyển cảnh Flip và Cube. Có thể gõ một màu riêng, chẳng hạn #3a7d8c. Đen là mặc định. Cửa sổ và toàn màn hình dùng cùng một màu."
+  },
+  "helpPopupImageBg": {
+    "message": "Màu phía sau hình hoặc video, và các khoảng trống của chuyển cảnh Flip và Cube."
+  },
+  "helpDisplayMute": {
+    "message": "Khi luân phiên đang bật, tắt tiếng mọi thẻ trong cửa sổ luân phiên, kể cả các thẻ mở sau này. Dừng sẽ bật lại tiếng cho các thẻ mà cài đặt này đã tắt. Thẻ bạn tự tắt tiếng sẽ vẫn tắt tiếng."
+  },
+  "helpTabsIntro": {
+    "message": "Chọn các trang mà màn hình này hiển thị, và mỗi trang hiện trong bao lâu."
+  },
+  "helpTabsListTitle": {
+    "message": "Danh sách"
+  },
+  "helpTabsList": {
+    "message": "Ban đầu danh sách là các trang web đang mở. Luân phiên tiếp tục dùng mọi thẻ trong cửa sổ cho đến khi bạn thay đổi danh sách. Sau đó, nó chỉ dùng các trang này, theo thứ tự này, và mở lại các trang bị đóng khi luân phiên đang bật."
+  },
+  "helpTabsOrderTitle": {
+    "message": "Thứ tự"
+  },
+  "helpTabsOrder": {
+    "message": "Kéo các chấm ở bên trái một hàng để di chuyển trang đó lên hoặc xuống. Khi chấm được chọn, phím mũi tên lên và xuống cũng di chuyển nó. Luân phiên đi theo thứ tự này, từ trên xuống dưới, rồi bắt đầu lại. Các thẻ trên trình duyệt cũng di chuyển theo. Nhấp đúp số đó, hoặc chọn nó và nhấn Enter, để gõ vị trí mới."
+  },
+  "helpTabsTimeTitle": {
+    "message": "Thời gian"
+  },
+  "helpTabsTime": {
+    "message": "Thời gian để trống sẽ dùng số giây ở trên. Nhập một số để trang đó hiện trong thời gian khác. Các trang có cùng địa chỉ chung một hàng."
+  },
+  "zoomFor": {
+    "message": "Thu phóng $TITLE$, $PERCENT$",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      },
+      "percent": {
+        "content": "$2"
+      }
+    }
+  },
+  "zoomDefault": {
+    "message": "Dùng mặc định"
+  },
+  "zoomNote": {
+    "message": "Chỉ áp dụng khi cửa sổ này đang chuyển. Mức thu phóng của Chrome cho trang web không đổi."
+  },
+  "zoomMedia": {
+    "message": "Ảnh và video được căn cho vừa màn hình."
+  },
+  "helpTabsZoomTitle": {
+    "message": "Thu phóng"
+  },
+  "helpTabsZoom": {
+    "message": "Chọn \"Đặt mức thu phóng cho từng trang\" để thu phóng từng trang. 100% để nguyên mức thu phóng của Chrome. Hai trang trên cùng một trang web có thể khác cỡ. (Chrome không làm được điều này sẵn) Mức thu phóng của Chrome cho trang web không đổi."
+  },
+  "guideZoom": {
+    "message": "Chọn *Đặt mức thu phóng cho từng trang* để hiện nút thu phóng trên mỗi hàng. Bỏ chọn sẽ giữ các mức đã lưu và dùng mức thu phóng của Chrome cho đến khi bạn chọn lại. Nút thu phóng trên một hàng đặt độ lớn của trang khi đang chuyển. 100% để trang ở mức thu phóng của Chrome. Hai trang trên cùng một trang web có thể khác cỡ. Dừng đưa từng trang về lại. Ảnh hoặc video không có nút thu phóng, vì chúng được căn cho vừa màn hình."
+  },
+  "helpTabsAddTitle": {
+    "message": "Thêm và bỏ"
+  },
+  "helpTabsAdd": {
+    "message": "Thêm nhận một địa chỉ web. Nhấp đúp vào địa chỉ trên một hàng để đổi nó. Nút hình ảnh thêm hình (JPEG, PNG, GIF hoặc WebP, tối đa 30 MB) hoặc video (MP4, MOV hoặc WebM, tối đa 1 phút, 400 MB và 4K). Một bản sao được giữ trên máy tính này. Tệp cùng tên là một hàng, và tệp chọn sau cùng là tệp được hiển thị. Bỏ sẽ xóa hàng đó và đóng thẻ của nó. Nút ảnh trên hàng ảnh hoặc video thay tệp đó, kể cả khi tệp vẫn dùng được."
+  },
+  "helpTabsImageTitle": {
+    "message": "Cách hình ảnh được hiển thị"
+  },
+  "helpTabsImage": {
+    "message": "Hình ảnh lớn hơn cửa sổ sẽ được thu nhỏ cho vừa, dù có toàn màn hình hay không. Hình ảnh nhỏ hơn giữ kích thước riêng và nằm giữa. Hình ảnh rộng có màu nền phía trên và phía dưới. Hình ảnh cao có màu nền hai bên."
+  },
+  "helpTabsSavedTitle": {
+    "message": "Những gì được lưu"
+  },
+  "helpTabsSaved": {
+    "message": "Thay đổi đầu tiên có địa chỉ web sẽ hỏi trước khi lưu địa chỉ đó. Địa chỉ và tên tệp hình ảnh chỉ ở trên máy tính này và không bao giờ được gửi đi đâu. Gỡ tiện ích sẽ xóa chúng. Tệp hình ảnh không bị xóa. Gỡ tiện ích cũng xóa các bản sao của ảnh và video."
+  },
+  "helpHoursIntro": {
+    "message": "Chỉ chạy trong giờ đã đặt, như giờ làm việc cho màn hình sảnh."
+  },
+  "helpHoursOutsideTitle": {
+    "message": "Ngoài giờ"
+  },
+  "helpHoursOutside": {
+    "message": "Màn hình mờ dần thành màu đen và luân phiên dừng lại. Chrome không thể tắt màn hình, nên sẽ hiển thị màu đen."
+  },
+  "helpHoursDayTitle": {
+    "message": "Mỗi ngày"
+  },
+  "helpHoursDay": {
+    "message": "Mỗi ngày có công tắc và giờ riêng, chẳng hạn thứ Bảy ngắn và Chủ nhật nghỉ. Ngày đã tắt sẽ tiếp tục tắt."
+  },
+  "helpHoursMidnightTitle": {
+    "message": "Qua nửa đêm"
+  },
+  "helpHoursMidnight": {
+    "message": "Giờ kết thúc phải muộn hơn giờ bắt đầu. Kết thúc là 00:00 nghĩa là đến nửa đêm, và ngày hôm sau bắt đầu lúc 00:00 để tiếp tục. Cả hai giờ là 00:00 nghĩa là cả ngày đó. 08:00 đến 08:00 không phải là khoảng thời gian hợp lệ."
+  },
+  "helpHoursWorkTitle": {
+    "message": "Khi làm việc trên máy tính"
+  },
+  "helpHoursWork": {
+    "message": "Di chuyển chuột hoặc nhấn phím và trang sẽ quay lại. Khi bật Bỏ qua chuyển động chuột vô ý, cần di chuyển đều chứ không phải một va chạm. Luân phiên vẫn tắt. Sau 60 giây không có thao tác nào, màn hình lại chuyển sang màu đen."
+  },
+  "helpHoursBeginTitle": {
+    "message": "Khi giờ hoạt động bắt đầu"
+  },
+  "helpHoursBegin": {
+    "message": "Mọi thẻ được tải lại, màn hình sáng dần lên, và luân phiên tiếp tục."
+  },
+  "helpPresetsIntro": {
+    "message": "Giữ một bản sao có tên của mọi cài đặt trên trang này."
+  },
+  "helpPresetsSavedTitle": {
+    "message": "Những gì được lưu"
+  },
+  "helpPresetsSaved": {
+    "message": "Số giây, chuyển cảnh và thời lượng của nó, danh sách chọn của Ngẫu nhiên, Màn hình, Giờ hoạt động, và danh sách Thẻ đã lưu cùng thời gian của từng thẻ. Không ghi nhớ việc luân phiên có đang bật hay không, hoặc nó chạy trong cửa sổ nào. Trạng thái tắt tiếng và mức thu phóng của mỗi hàng cũng được lưu."
+  },
+  "helpPresetsActionsTitle": {
+    "message": "Lưu, tải, xóa"
+  },
+  "helpPresetsActions": {
+    "message": "Lưu cài đặt sẵn lưu các cài đặt đúng như hiện tại. Lưu với cùng tên sẽ thay thế cài đặt sẵn đó. Tải sẽ áp dụng nó. Xóa sẽ bỏ cài đặt sẵn và giữ nguyên các cài đặt hiện tại. Chọn Không có rồi Tải để xóa cài đặt sẵn dùng khi khởi động."
+  },
+  "helpPresetsFileTitle": {
+    "message": "Tệp cài đặt sẵn"
+  },
+  "helpPresetsFile": {
+    "message": "Lưu vào tệp tải xuống các cài đặt này dưới dạng tệp YAML, đặt tên theo cài đặt sẵn bạn đã nhập hoặc chọn. Tải từ tệp đọc tệp bạn chọn, áp dụng và lưu vào danh sách cài đặt sẵn với tên trong tệp, nên vẫn còn sau khi khởi động lại. Cài đặt sẵn không có tên sẽ dùng tên tệp. Cài đặt sẵn cùng tên sẽ bị thay thế. Tệp bạn đã lưu vẫn nằm ở nơi bạn để khi gỡ tiện ích. Tệp có địa chỉ trang sẽ hỏi trước khi lưu địa chỉ đầu tiên."
+  },
+  "helpPresetsWhereTitle": {
+    "message": "Nơi lưu"
+  },
+  "helpPresetsWhere": {
+    "message": "Cài đặt sẵn chỉ ở trên máy tính này và không bao giờ được gửi đi đâu. Cài đặt sẵn bạn lưu hoặc tải lần cuối là cài đặt được Bắt đầu khi mở trình duyệt dùng. Cài đặt sẵn có địa chỉ trang sẽ hỏi trước khi lưu địa chỉ đầu tiên, giống như Thẻ."
+  },
+  "missingTitle": {
+    "message": "Một số tệp không còn trên máy tính này"
+  },
+  "missingIntro": {
+    "message": "Cấu hình vẫn sẽ được tải. Màn hình bỏ qua các tệp này cho đến khi bạn thêm lại."
+  },
+  "missingProceed": {
+    "message": "Tiếp tục"
+  },
+  "tabFileMissing": {
+    "message": "Thiếu. Bỏ qua cho đến khi bạn thêm lại."
+  },
+  "guideAdvPresetsMissing": {
+    "message": "Nếu ảnh hoặc video trong cấu hình đó không còn trên máy tính này, Tải liệt kê tên tệp. Tiếp tục tải cấu hình. Hàng đó được đánh dấu, và màn hình bỏ qua tệp đó cho đến khi bạn thêm lại. Nút ảnh trên hàng đó, hoặc nút cạnh *Thêm*, sao chép tệp bạn chọn vào chỗ đó."
+  },
+  "guideLimitsHealTitle": {
+    "message": "Tự phục hồi"
+  },
+  "guideLimitsHealPages": {
+    "message": "Trang không tải được thì bị bỏ qua, và hàng đó được đánh dấu. Màn hình thử lại và hiện trang khi trang tải xong."
+  },
+  "guideLimitsHealFiles": {
+    "message": "Ảnh hoặc video được sao chép khi bạn thêm, và màn hình tiếp tục dùng bản sao đó. Xóa tệp gốc trong lúc trình chiếu không đổi trình chiếu. Nếu thiếu bản sao đã lưu đệm, trang chiếu bị bỏ qua và hàng được đánh dấu. Dùng nút ảnh trên hàng đó, hoặc nút cạnh *Thêm*, để khôi phục ảnh hoặc video bị hỏng."
+  },
+  "guideLimitsUpgradeTitle": {
+    "message": "Khi nào nên đổi công cụ"
+  },
+  "guideLimitsUpgrade": {
+    "message": "Tiện ích này chạy một cửa sổ Chrome trên một máy tính. Nó không quản lý một nhóm màn hình từ một chỗ, không ghi nhật ký và không gửi cảnh báo. Nó hợp với một tường bảng điều khiển, sảnh hoặc phòng nghỉ, và một thực đơn ảnh đơn giản: các trang vẫn đăng nhập trên máy đó, ảnh ở trên máy tính đó, và giờ hoạt động cùng một cấu hình đã lưu là đủ cho một màn hình đó. Những màn hình cần giám sát từ xa và ghi nhật ký, hoặc quản lý tập trung, cần một công cụ khác."
+  },
+  "replaceFile": {
+    "message": "Thay $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "editAddress": {
+    "message": "Nhấp đúp để đổi địa chỉ này."
+  },
+  "addressOnList": {
+    "message": "Địa chỉ đó đã có trong danh sách."
+  },
+  "usingEvery": {
+    "message": "Đang dùng mọi thẻ đang mở. Chưa lưu gì."
+  },
+  "accessTitle": {
+    "message": "Thêm một bước nữa"
+  },
+  "accessWhy": {
+    "message": "Để thêm hiệu ứng chuyển trang và tạm dừng khi bạn di chuột, Chrome cần bạn đồng ý. Bấm Cho phép ở màn hình tiếp theo."
+  },
+  "accessPrivate": {
+    "message": "Không có gì rời khỏi máy tính của bạn."
+  },
+  "accessContinue": {
+    "message": "Tiếp tục"
+  },
+  "accessLater": {
+    "message": "Để sau"
+  }
+}

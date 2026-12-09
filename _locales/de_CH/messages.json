@@ -1,0 +1,1234 @@
+{
+  "extName": {
+    "message": "Itsa Tab Switcher"
+  },
+  "extDesc": {
+    "message": "Wechselt die Tabs eines Chrome-Fensters per Timer, mit Übergängen und Betriebszeiten. Für NOC-Wände, Foyers und Kiosk-Bildschirme."
+  },
+  "optionsTitle": {
+    "message": "Erweiterte Optionen - Itsa Tab Switcher"
+  },
+  "seconds": {
+    "message": "Sekunden"
+  },
+  "oneSecondMore": {
+    "message": "Eine Sekunde mehr"
+  },
+  "oneSecondLess": {
+    "message": "Eine Sekunde weniger"
+  },
+  "transition": {
+    "message": "Übergang"
+  },
+  "transitionLength": {
+    "message": "Übergangsdauer"
+  },
+  "halfSecondMore": {
+    "message": "Eine halbe Sekunde mehr"
+  },
+  "halfSecondLess": {
+    "message": "Eine halbe Sekunde weniger"
+  },
+  "keepAwake": {
+    "message": "Bildschirm wach halten"
+  },
+  "fullscreenOnStart": {
+    "message": "Vollbild beim Start"
+  },
+  "hideCursor": {
+    "message": "Mauszeiger ausblenden"
+  },
+  "whiteImageBg": {
+    "message": "Weisser Hintergrund hinter Bildern und Videos."
+  },
+  "whiteImageBgDefault": {
+    "message": "(Standard ist Schwarz)"
+  },
+  "imageBg": {
+    "message": "Hintergrundfarbe"
+  },
+  "bgCustom": {
+    "message": "Eigene"
+  },
+  "bgCustomCode": {
+    "message": "Eigener Farbcode"
+  },
+  "bgCustomInvalid": {
+    "message": "Geben Sie eine Farbe wie #3a7d8c ein."
+  },
+  "bg_black": {
+    "message": "Schwarz"
+  },
+  "bg_charcoal": {
+    "message": "Anthrazit"
+  },
+  "bg_dark_gray": {
+    "message": "Dunkelgrau"
+  },
+  "bg_gray": {
+    "message": "Grau"
+  },
+  "bg_light_gray": {
+    "message": "Hellgrau"
+  },
+  "bg_white": {
+    "message": "Weiss"
+  },
+  "bg_navy": {
+    "message": "Marineblau"
+  },
+  "bg_dark_blue": {
+    "message": "Dunkelblau"
+  },
+  "bg_teal": {
+    "message": "Petrol"
+  },
+  "bg_forest": {
+    "message": "Waldgrün"
+  },
+  "bg_olive": {
+    "message": "Oliv"
+  },
+  "bg_brown": {
+    "message": "Braun"
+  },
+  "bg_red": {
+    "message": "Rot"
+  },
+  "bg_maroon": {
+    "message": "Weinrot"
+  },
+  "bg_plum": {
+    "message": "Pflaume"
+  },
+  "bg_sky": {
+    "message": "Himmelblau"
+  },
+  "bg_mint": {
+    "message": "Minze"
+  },
+  "bg_sage": {
+    "message": "Salbei"
+  },
+  "bg_sand": {
+    "message": "Sand"
+  },
+  "bg_cream": {
+    "message": "Creme"
+  },
+  "bg_peach": {
+    "message": "Pfirsich"
+  },
+  "bg_rose": {
+    "message": "Rosa"
+  },
+  "bg_lavender": {
+    "message": "Lavendel"
+  },
+  "bg_steel": {
+    "message": "Stahlblau"
+  },
+  "requiresFullscreen": {
+    "message": "(erfordert Vollbild)"
+  },
+  "start": {
+    "message": "Starten"
+  },
+  "stop": {
+    "message": "Beenden"
+  },
+  "advancedOptions": {
+    "message": "Erweiterte Optionen"
+  },
+  "switching": {
+    "message": "Wechsel"
+  },
+  "helpSwitching": {
+    "message": "Hilfe: Wechsel"
+  },
+  "secondsOnEach": {
+    "message": "Sekunden pro Tab"
+  },
+  "defaultSeconds": {
+    "message": "Standardsekunden"
+  },
+  "helpTransition": {
+    "message": "Hilfe: Übergang"
+  },
+  "helpImageBg": {
+    "message": "Hilfe: Hintergrundfarbe"
+  },
+  "fx_none": {
+    "message": "Keiner"
+  },
+  "fx_random": {
+    "message": "Zufällig"
+  },
+  "fx_barn_doors": {
+    "message": "Flügeltüren"
+  },
+  "fx_blinds": {
+    "message": "Jalousie"
+  },
+  "fx_blur_fade": {
+    "message": "Weichzeichnen und Ausblenden"
+  },
+  "fx_clock": {
+    "message": "Uhr"
+  },
+  "fx_cube": {
+    "message": "Würfel"
+  },
+  "fx_diamonds": {
+    "message": "Rauten"
+  },
+  "fx_dissolve": {
+    "message": "Überblenden"
+  },
+  "fx_door": {
+    "message": "Tür"
+  },
+  "fx_fade_black": {
+    "message": "Über Schwarz ausblenden"
+  },
+  "fx_fade_white": {
+    "message": "Über Weiss ausblenden"
+  },
+  "fx_fall": {
+    "message": "Fallen"
+  },
+  "fx_flip": {
+    "message": "Umdrehen"
+  },
+  "fx_iris": {
+    "message": "Iris"
+  },
+  "fx_pinch_whirl": {
+    "message": "Zusammendrücken und Wirbel"
+  },
+  "fx_push_left": {
+    "message": "Nach links schieben"
+  },
+  "fx_push_right": {
+    "message": "Nach rechts schieben"
+  },
+  "fx_push_up": {
+    "message": "Nach oben schieben"
+  },
+  "fx_shutters": {
+    "message": "Lamellen"
+  },
+  "fx_slide_left": {
+    "message": "Nach links gleiten"
+  },
+  "fx_slide_right": {
+    "message": "Nach rechts gleiten"
+  },
+  "fx_slide_up": {
+    "message": "Nach oben gleiten"
+  },
+  "fx_slow_zoom": {
+    "message": "Langsamer Zoom"
+  },
+  "fx_split": {
+    "message": "Teilen"
+  },
+  "fx_squares": {
+    "message": "Quadrate"
+  },
+  "fx_swipe_down": {
+    "message": "Wischen nach unten"
+  },
+  "fx_swipe_left": {
+    "message": "Wischen nach links"
+  },
+  "fx_swipe_right": {
+    "message": "Wischen nach rechts"
+  },
+  "fx_swipe_up": {
+    "message": "Wischen nach oben"
+  },
+  "fx_zoom_in": {
+    "message": "Hineinzoomen"
+  },
+  "fx_zoom_out": {
+    "message": "Herauszoomen"
+  },
+  "reloadLeave": {
+    "message": "Jeden Tab nach dem Verlassen neu laden"
+  },
+  "reloadHintOn": {
+    "message": "(hält die Seiten aktuell)"
+  },
+  "reloadHintOff": {
+    "message": "(bei Übergängen standardmässig an)"
+  },
+  "resistMouse": {
+    "message": "Mauseingaben abweisen"
+  },
+  "helpResist": {
+    "message": "Hilfe: Mauseingaben abweisen"
+  },
+  "randomHeading": {
+    "message": "Zufall wählt aus"
+  },
+  "randomAtLeast": {
+    "message": "(mindestens einer)"
+  },
+  "helpRandom": {
+    "message": "Hilfe: Zufall wählt aus"
+  },
+  "poolAll": {
+    "message": "Alle"
+  },
+  "poolNone": {
+    "message": "Keine"
+  },
+  "display": {
+    "message": "Anzeige"
+  },
+  "helpDisplay": {
+    "message": "Hilfe: Anzeige"
+  },
+  "startOnStartup": {
+    "message": "Beim Browserstart starten"
+  },
+  "muteWindow": {
+    "message": "Fenster stummschalten"
+  },
+  "tabs": {
+    "message": "Tabs"
+  },
+  "helpTabs": {
+    "message": "Hilfe: Tabs"
+  },
+  "tabHintOpen": {
+    "message": "Das sind die jetzt offenen Webseiten. Ziehen Sie die Punkte, oder doppelklicken Sie eine Zahl, um die Reihenfolge zu ändern. Eine leere Zeit nutzt die Sekunden oben. Eine Änderung speichert die Liste, und der Wechsel verwendet nur noch diese Seiten. Doppelklicken Sie auf eine Adresse, um sie zu ändern."
+  },
+  "tabHintSaved": {
+    "message": "Der Wechsel verwendet nur diese Seiten, in dieser Reihenfolge. Ziehen Sie die Punkte, oder doppelklicken Sie eine Zahl, um die Reihenfolge zu ändern. Wenn Sie einen Tab schliessen, wird diese Seite entfernt. Eine leere Zeit nutzt die Sekunden oben. Doppelklicken Sie auf eine Adresse, um sie zu ändern."
+  },
+  "tabPageOf": {
+    "message": "$PAGE$ von $COUNT$",
+    "placeholders": {
+      "page": {
+        "content": "$1"
+      },
+      "count": {
+        "content": "$2"
+      }
+    }
+  },
+  "tabPagePrev": {
+    "message": "Zurück"
+  },
+  "tabPageNext": {
+    "message": "Weiter"
+  },
+  "consentTitle": {
+    "message": "Diese Seitenadressen auf diesem Computer speichern?"
+  },
+  "consentBody": {
+    "message": "Damit diese Seiten nach einem Neustart oder Update von Chrome wieder geöffnet werden, speichert Itsa Tab Switcher jede Adresse dieser Liste."
+  },
+  "consentNoQuery": {
+    "message": "Ohne den Teil nach dem Fragezeichen"
+  },
+  "consentStays": {
+    "message": "Bleibt auf diesem Computer und wird nirgendwohin gesendet"
+  },
+  "consentClear": {
+    "message": "Alle offenen Tabs verwenden leert die Liste auf dem Bildschirm. Löschen, unter Vorgaben, entfernt eine gespeicherte Konfiguration. Entfernen der Erweiterung löscht beides"
+  },
+  "consentFile": {
+    "message": "In Datei speichern lädt eine Kopie herunter. Die Erweiterung sendet diese Datei nicht, und ihr Entfernen löscht sie nicht"
+  },
+  "allow": {
+    "message": "Zulassen"
+  },
+  "cancel": {
+    "message": "Abbrechen"
+  },
+  "pageAddress": {
+    "message": "Seitenadresse"
+  },
+  "add": {
+    "message": "Hinzufügen"
+  },
+  "addImage": {
+    "message": "Bild hinzufügen"
+  },
+  "useEveryTab": {
+    "message": "Alle offenen Tabs verwenden"
+  },
+  "hoursTitle": {
+    "message": "Betriebszeiten"
+  },
+  "helpHours": {
+    "message": "Hilfe: Betriebszeiten"
+  },
+  "hoursOnly": {
+    "message": "Nur zu den festgelegten Zeiten laufen"
+  },
+  "hoursHint": {
+    "message": "Die Endzeit muss nach der Startzeit liegen. Beide auf 00:00 bedeuten den ganzen Tag. Um über Mitternacht hinaus zu laufen, endet ein Tag um 00:00 und der nächste beginnt um 00:00."
+  },
+  "hoursOrder": {
+    "message": "Die Endzeit muss nach der Startzeit liegen. Für den ganzen Tag stellen Sie beide auf 00:00. Um über Mitternacht hinaus zu laufen, endet dieser Tag um 00:00 und der nächste beginnt um 00:00."
+  },
+  "endLater": {
+    "message": "Das Ende muss nach dem Start liegen. Für den ganzen Tag stellen Sie beide auf 00:00."
+  },
+  "allDay": {
+    "message": "Ganztägig"
+  },
+  "untilMidnight": {
+    "message": "Bis Mitternacht"
+  },
+  "hoursTo": {
+    "message": "bis"
+  },
+  "dayFrom": {
+    "message": "$NAME$ von",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "dayTo": {
+    "message": "$NAME$ bis",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "minutesLater": {
+    "message": "$LABEL$: 15 Minuten später",
+    "placeholders": {
+      "label": {
+        "content": "$1"
+      }
+    }
+  },
+  "minutesEarlier": {
+    "message": "$LABEL$: 15 Minuten früher",
+    "placeholders": {
+      "label": {
+        "content": "$1"
+      }
+    }
+  },
+  "presets": {
+    "message": "Vorgaben"
+  },
+  "helpPresets": {
+    "message": "Hilfe: Vorgaben"
+  },
+  "presetsHint": {
+    "message": "Speichern Sie alle Einstellungen dieser Seite unter einem Namen und laden Sie sie später. Vorgaben bleiben auf diesem Computer. In Datei speichern lädt die gewählte Vorgabe oder den eingegebenen Namen als YAML-Datei herunter. Aus Datei laden wendet sie an und fügt sie der Liste hinzu."
+  },
+  "presetNamePh": {
+    "message": "Name der Vorgabe"
+  },
+  "presetName": {
+    "message": "Name der Vorgabe"
+  },
+  "savePreset": {
+    "message": "Vorgabe speichern"
+  },
+  "savedPresets": {
+    "message": "Gespeicherte Vorgaben"
+  },
+  "load": {
+    "message": "Laden"
+  },
+  "delete": {
+    "message": "Löschen"
+  },
+  "saveToFile": {
+    "message": "In Datei speichern"
+  },
+  "loadFromFile": {
+    "message": "Aus Datei laden"
+  },
+  "about": {
+    "message": "Info"
+  },
+  "aboutBody": {
+    "message": "Übergänge sind für Seiten, die stillstehen, etwa Dashboards und Beschilderung. Eine Seite, die sich bewegt oder nach dem Neuladen anders aussieht, kann flackern. Mit einem Übergang wird jeder Tab nach dem Verlassen neu geladen. Mausbewegung oder eine Taste pausiert den Wechsel 3 Sekunden."
+  },
+  "guideTitle": {
+    "message": "Itsa Tab Switcher verwenden"
+  },
+  "guideTocTitle": {
+    "message": "Inhalt"
+  },
+  "guideQuickTitle": {
+    "message": "Kurzanleitung"
+  },
+  "guideStartingTitle": {
+    "message": "Beim Start"
+  },
+  "guideLead": {
+    "message": "Itsa Tab Switcher zeigt die Seiten eines Chrome-Fensters nacheinander. Nutzen Sie es für eine Wand aus Dashboards, einen Empfang oder Pausenraum oder ein einfaches Menü aus Bildern."
+  },
+  "guideStartTitle": {
+    "message": "In Gang setzen"
+  },
+  "guideStep1": {
+    "message": "Öffnen Sie die Seiten, die dieser Bildschirm zeigen soll, und melden Sie sich bei jeder an."
+  },
+  "guideStep2": {
+    "message": "Klicken Sie auf das Symbol von Itsa Tab Switcher."
+  },
+  "guideStep3": {
+    "message": "Stellen Sie *Sekunden* ein. 10 ist ein guter Anfang."
+  },
+  "guideStep4": {
+    "message": "Schalten Sie *Bildschirm wach halten* ein, damit der Bildschirm nicht einschläft."
+  },
+  "guideStep5": {
+    "message": "Für eine Wand oder einen Empfang schalten Sie auch *Vollbild beim Start* und *Mauszeiger ausblenden* ein."
+  },
+  "guideStep6": {
+    "message": "Klicken Sie auf *Starten*. Das Symbol zeigt ein grünes ON. Klicken Sie erneut auf das Symbol und dann auf *Beenden*, wenn Sie fertig sind. Beim ersten Klick auf *Starten* erklärt ein kurzer Hinweis den Zugriff, nach dem Chrome danach fragt. Wählen Sie *Weiter* und dann in Chrome *Zulassen*."
+  },
+  "guideAccess": {
+    "message": "Ohne diesen Zugriff kann Itsa Tab Switcher keine Tabs wechseln. Wenn Sie *Nicht jetzt* wählen oder in Chrome ablehnen, startet nichts, und beim nächsten *Starten* wird erneut gefragt. Die Erweiterung nutzt diesen Zugriff nur auf den Seiten im wechselnden Fenster, und nichts verlässt diesen Computer."
+  },
+  "guidePause": {
+    "message": "Bewegen Sie die Maus oder drücken Sie eine Taste, und der Bildschirm pausiert 3 Sekunden, damit jemand den Computer benutzen kann. Solange Sie den Computer benutzen, bleibt er pausiert. Wenn Sie fertig sind, lassen Sie Maus und Tastatur in Ruhe, dann geht es auf der Seite weiter, die gerade zu sehen war."
+  },
+  "guideControls": {
+    "message": "Während der Bildschirm pausiert, zeigt die untere rechte Ecke Vorherige, Nächste, Pause und Wiedergabe. Pause lässt diese Seite stehen, bis Wiedergabe gewählt wird. Vorherige und Nächste springen eine Seite weiter, ohne Animation, und bleiben pausiert."
+  },
+  "guideTransition": {
+    "message": "*Übergang* ist die Animation zwischen den Seiten. Übergänge eignen sich am besten für statische Seiten, Dashboards, Bilder und Videos. Haben Sie Seiten mit dynamischem Inhalt, lassen Sie ihn auf *Keiner* für einen harten Schnitt."
+  },
+  "guidePagesTitle": {
+    "message": "Die Seiten wählen"
+  },
+  "guidePagesBody": {
+    "message": "Bis Sie die Liste ändern, kommen die ersten 60 Tabs im Fenster an die Reihe. Öffnen Sie *Erweiterte Optionen*, den Link unter *Starten*, wenn der Bildschirm eine feste Liste zeigen soll."
+  },
+  "guidePagesEdit": {
+    "message": "Fügen Sie eine Seite hinzu, entfernen Sie eine, ziehen Sie eine Zeile, oder doppelklicken Sie ihre Zahl und geben Sie einen neuen Platz ein. Lassen Sie die Zeit leer, um *Sekunden* zu verwenden. Tippen Sie eine Zahl, damit diese Seite eine andere Zeit bleibt. Doppelklicken Sie auf eine Adresse, um sie zu ändern."
+  },
+  "guidePagesAllow": {
+    "message": "Wenn Sie eine Seitenadresse zum ersten Mal speichern, wählen Sie *Zulassen*. Die Liste bleibt auf diesem Computer."
+  },
+  "guidePictures": {
+    "message": "Die Bildschaltfläche neben *Hinzufügen* fügt ein oder mehrere Bilder hinzu (JPEG, PNG, GIF oder WebP) oder Videos (MP4, MOV oder WebM). Jede Datei ist eine eigene Zeile. Ein grosses Bild wird verkleinert, bis es auf den Bildschirm passt. Ein kleines behält seine Grösse. Ein Video spielt von Anfang an und wiederholt sich nicht."
+  },
+  "guideReload": {
+    "message": "Für ein Dashboard, das aktuell bleiben soll, schalten Sie *Jeden Tab nach dem Verlassen neu laden* ein."
+  },
+  "guideLeaveTitle": {
+    "message": "Laufen lassen"
+  },
+  "guideStartup": {
+    "message": "*Beim Browserstart starten*, unter *Erweiterte Optionen*, startet den Bildschirm wieder, wenn Chrome sich öffnet. Speichern Sie eine Vorgabe, sobald der Bildschirm so ist, wie Sie ihn wollen. Diese verwendet der Start."
+  },
+  "guideHours": {
+    "message": "*Nur zu den festgelegten Zeiten laufen* schaltet den Bildschirm ausserhalb dieser Zeiten schwarz und holt ihn zurück, wenn die Zeiten beginnen."
+  },
+  "guideSound": {
+    "message": "*Fenster stummschalten*, wenn eine Seite Ton hat. Der Lautsprecher einer Zeile schaltet nur diese Seite stumm. Ein Bild hat keinen Lautsprecher, weil es stumm ist. Ein Video behält einen."
+  },
+  "guideResist": {
+    "message": "Wenn Leute den Bildschirm erreichen können, schalten Sie *Mauseingaben abweisen* ein, damit ein Stoss ihn nicht pausiert."
+  },
+  "guideFailed": {
+    "message": "Wenn eine Seite nicht lädt, zum Beispiel weil das Netzwerk ausgefallen ist, überspringt der Bildschirm sie und zeigt die nächste. Er versucht es mit dieser Seite von Zeit zu Zeit erneut und nimmt sie wieder auf, sobald sie lädt. Eine übersprungene Seite ist in der Liste unter *Erweiterte Optionen* markiert."
+  },
+  "guideStartingPass": {
+    "message": "Wenn Sie *Starten* mit einem *Übergang* ausser *Keiner* klicken, zeigt der Bildschirm jede Seite einmal und kehrt zu der Seite zurück, auf der Sie begonnen haben. Die Ecke der Seite sagt «Vorbereitung...», während das geschieht. Danach wechseln sich die Seiten ab. Mit *Keiner* wechseln sie sich sofort ab."
+  },
+  "guideStartingStill": {
+    "message": "*Übergang* ist für Seiten, die stillstehen, etwa Dashboards und Menüs. Eine Seite, die sich bewegt oder nach dem Neuladen anders aussieht, kann flackern. Jeder Übergang ausser *Keiner* lädt eine Seite neu, nachdem Sie sie verlassen haben. *Keiner* lässt die Seite in Ruhe, ausser *Jeden Tab nach dem Verlassen neu laden* ist eingeschaltet."
+  },
+  "guideAdvOwn": {
+    "message": "Die Seite *Erweiterte Optionen* kommt nie an die Reihe, sodass Sie sie offen lassen und die Einstellungen ändern können, wenn Sie es brauchen."
+  },
+  "guideAdvSwitch": {
+    "message": "*Wechsel* legt fest, wie lange jede Seite bleibt und wie der Wechsel zur nächsten aussieht."
+  },
+  "guideAdvSeconds": {
+    "message": "*Sekunden pro Tab* ist die Zeit für jede Seite. Eine Zeile unter *Tabs* kann einer Seite eine eigene Zeit geben."
+  },
+  "guideAdvTransition": {
+    "message": "*Übergang* ist die Animation zwischen den Seiten. *Keiner* ist ein harter Schnitt. *Zufällig* verwendet die Effekte, die Sie unter *Zufall wählt aus* ankreuzen. Kreuzen Sie mindestens einen an. Das ? neben *Übergang* kann eine Vorschau abspielen."
+  },
+  "guideAdvLength": {
+    "message": "*Übergangsdauer* ist, wie lange diese Animation dauert. Das Feld bleibt grau, solange *Keiner* gewählt ist."
+  },
+  "guideAdvReload": {
+    "message": "*Jeden Tab nach dem Verlassen neu laden* lädt eine Seite neu, nachdem der Bildschirm weitergeht, damit ein Dashboard aktuell bleibt. Mit einem gewählten Übergang laden Seiten bereits so neu."
+  },
+  "guideAdvResist": {
+    "message": "*Mauseingaben abweisen* ist für einen Bildschirm, den Leute erreichen können. Ein Stoss pausiert den Bildschirm nicht. Eine Taste tut es weiterhin."
+  },
+  "guideAdvDisplay": {
+    "message": "*Anzeige* ist, was der Bildschirm tut, während er läuft. Dieselben Kästchen sind im Popup, ausser *Beim Browserstart starten* und *Fenster stummschalten*, die es nur hier gibt."
+  },
+  "guideAdvAwake": {
+    "message": "*Bildschirm wach halten* hält den Bildschirm vom Einschlafen ab."
+  },
+  "guideAdvFull": {
+    "message": "*Vollbild beim Start* füllt den Bildschirm, wenn Sie *Starten* drücken, und wenn der Bildschirm mit Chrome startet. Wenn Sie den Vollbildmodus verlassen, während der Bildschirm pausiert ist, stellt *Abspielen* ihn wieder her."
+  },
+  "guideAdvStartup": {
+    "message": "*Beim Browserstart starten* startet den Bildschirm, wenn Chrome sich öffnet. Es verwendet die Vorgabe, die Sie zuletzt gespeichert oder geladen haben. Speichern Sie die Vorgabe erneut, nachdem Sie etwas geändert haben."
+  },
+  "guideAdvCursor": {
+    "message": "*Mauszeiger ausblenden* blendet den Zeiger aus, bis jemand die Maus bewegt oder eine Taste drückt. Es wirkt nur im Vollbild."
+  },
+  "guideAdvWhite": {
+    "message": "*Hintergrundfarbe* ist die Farbe hinter einem Bild oder Video und die Lücken bei Flip- und Cube-Übergängen. Die Schaltfläche zeigt die aktuelle Farbe; klicken Sie darauf, um die Farbe zu ändern. Eine eigene Farbe kann eingegeben werden, etwa #3a7d8c. Schwarz ist die Vorgabe."
+  },
+  "guideAdvMute": {
+    "message": "*Fenster stummschalten* schaltet alle Seiten stumm, während der Bildschirm läuft. *Beenden* bringt den Ton zurück. Eine Seite, die Sie selbst stummgeschaltet haben, bleibt still."
+  },
+  "guideAdvTabs": {
+    "message": "*Tabs* ist die Liste der Seiten, die der Bildschirm zeigt."
+  },
+  "guideAdvTabsList": {
+    "message": "Bis Sie die Liste ändern, kommen die ersten 60 offenen Tabs an die Reihe. Fügen Sie eine Seite hinzu, entfernen Sie eine, ziehen Sie eine Zeile, oder doppelklicken Sie ihre Zahl und geben Sie einen neuen Platz ein, und die Liste wird gespeichert. Wählen Sie beim ersten Mal *Zulassen*. Die Liste bleibt auf diesem Computer. Die gespeicherte Adresse lässt alles nach einem Fragezeichen weg. Doppelklicken Sie auf eine Adresse, um sie zu ändern."
+  },
+  "guideAdvTabsTime": {
+    "message": "Lassen Sie die Zeit einer Zeile leer, um die Sekunden oben zu verwenden. Tippen Sie eine Zahl, damit diese Seite eine andere Zeit bleibt."
+  },
+  "guideAdvTabsImage": {
+    "message": "Die Bildschaltfläche neben *Hinzufügen* fügt ein oder mehrere Bilder hinzu (JPEG, PNG, GIF oder WebP) oder Videos (MP4, MOV oder WebM). Jede Datei ist eine eigene Zeile. Ein grosses Bild wird verkleinert, bis es passt. Ein kleines behält seine Grösse. Ein Video spielt von Anfang an und wiederholt sich nicht. Die Bildschaltfläche in der Zeile oder die neben *Hinzufügen* kopiert eine von Ihnen gewählte Datei an diese Stelle. Die Bildschaltfläche in einer Bild- oder Videozeile ersetzt diese Datei, auch wenn sie funktioniert."
+  },
+  "guideAdvTabsSound": {
+    "message": "Der Lautsprecher einer Zeile schaltet diese Seite stumm. *Fenster stummschalten* zeigt jede Zeile als stumm. Schalten Sie eine Zeile wieder an, wird *Fenster stummschalten* ausgeschaltet und die anderen Zeilen bleiben stumm. Ein Bild hat keine Audiosteuerung, weil es stumm ist."
+  },
+  "guideAdvTabsReset": {
+    "message": "*Alle offenen Tabs verwenden* löscht die Liste und geht zurück zu dem, was offen ist. Vorgaben werden nicht gelöscht."
+  },
+  "guideAdvHours": {
+    "message": "Verwenden Sie *Betriebszeiten*, wenn der Bildschirm nur einen Teil des Tages laufen soll."
+  },
+  "guideAdvHoursOn": {
+    "message": "Kreuzen Sie *Nur zu den festgelegten Zeiten laufen* an. Jeder Tag hat seinen eigenen Schalter und seinen eigenen Anfang und sein eigenes Ende. Ausserhalb dieser Zeiten wird der Bildschirm schwarz, bis die Zeiten beginnen. Der Bildschirm bleibt wach und ist bereit, wenn die Zeiten anfangen. Wenn die Zeiten beginnen, werden alle Tabs neu geladen und das Wechseln wird fortgesetzt."
+  },
+  "guideAdvHoursWork": {
+    "message": "Bewegen Sie die Maus oder drücken Sie eine Taste, und die Seite kommt zurück, damit der Computer benutzt werden kann. Nach einer Minute ohne Berührung wird der Bildschirm wieder schwarz. Wenn *Mauseingaben abweisen* eingeschaltet ist, reicht ein einzelner Stoss nicht."
+  },
+  "guideAdvHoursMidnight": {
+    "message": "Die Endzeit muss nach der Startzeit liegen. Beide auf 00:00 bedeuten den ganzen Tag. Um über Mitternacht hinaus zu laufen, endet ein Tag um 00:00 und der nächste beginnt um 00:00."
+  },
+  "guideAdvPresets": {
+    "message": "Eine Vorgabe ist diese Seite unter einem Namen gespeichert: die Zeiten, der Übergang, die Anzeigekästchen, die Betriebszeiten und die Seitenliste. Die Stummschaltung jeder Zeile wird ebenfalls gespeichert."
+  },
+  "guideAdvPresetsUse": {
+    "message": "Tippen Sie einen Namen und wählen Sie *Vorgabe speichern*. *Laden* setzt diese Einstellung zurück. *Löschen* entfernt sie und lässt das, was auf dem Bildschirm ist, wie es ist."
+  },
+  "guideAdvPresetsStartup": {
+    "message": "Die Vorgabe, die Sie zuletzt gespeichert oder geladen haben, ist die, die *Beim Browserstart starten* verwendet."
+  },
+  "guideAdvPresetsNone": {
+    "message": "Wählen Sie *Keiner* und dann *Laden*, um die Vorgabe zu löschen, die beim Start verwendet wird."
+  },
+  "guideAdvPresetsFile": {
+    "message": "*In Datei speichern* lädt eine Kopie herunter, die Sie auf einen anderen Computer mitnehmen können. *Aus Datei laden* setzt diese Kopie zurück. Wählen Sie die Bilder und Videos dort erneut. Anmeldungen kommen nicht mit."
+  },
+  "guideLimitsTitle": {
+    "message": "Grenzen"
+  },
+  "guideLimitsImagesTitle": {
+    "message": "Bilder"
+  },
+  "guideLimitsTabs": {
+    "message": "Die Liste umfasst bis zu 60 Tabs oder Seiten. Bilder und Videos zählen zu diesen 60. Würde ein Hinzufügen über 60 hinausgehen, kommt nichts davon auf die Liste. Ohne gespeicherte Liste verwendet der Bildschirm die ersten 60 Tabs im Fenster. Die Zeit einer Zeile kann 1 bis 3600 Sekunden betragen, also eine Stunde. Die Zeit für jede Seite hat denselben Bereich."
+  },
+  "guideLimitsImages": {
+    "message": "Ein Bild ist eine JPEG-, PNG-, GIF- oder WebP-Datei bis 30 MB. Eine Datei, die grösser, leer oder von einem anderen Typ ist, wird nicht hinzugefügt. Zwei Dateien mit demselben Namen sind eine Zeile."
+  },
+  "guideLimitsVideo": {
+    "message": "Ein Video ist eine MP4-, MOV- oder WebM-Datei. Es muss 1 Minute oder kürzer sein, 400 MB oder kleiner und nicht grösser als 4K. MKV und AVI werden nicht angenommen, da Chrome sie nicht abspielen kann."
+  },
+  "guideLimitsVideoTime": {
+    "message": "Die Sekunden einer Videozeile beginnen bei der Länge des Clips, auf die nächste ganze Sekunde aufgerundet, und nie über 60. Sie können die Zahl senken. Sie können sie nicht über die Länge des Clips heben."
+  },
+  "guideLimitsTransitionsTitle": {
+    "message": "Übergänge"
+  },
+  "guideLimitsTransitions": {
+    "message": "Übergänge eignen sich am besten für Dashboards, Bilder, Video und statische Webseiten. Eine schwere Webseite, deren Inhalt sich weiter ändert, kann blinken. Wählen Sie *Keiner* für diese Arten von Seiten."
+  },
+  "guideBackToTop": {
+    "message": "Nach oben"
+  },
+  "preview": {
+    "message": "Vorschau"
+  },
+  "transitionPreview": {
+    "message": "Vorschau des Übergangs"
+  },
+  "previewFrame": {
+    "message": "Vorschau des Übergangs"
+  },
+  "previewSelect": {
+    "message": "Übergang für die Vorschau"
+  },
+  "play": {
+    "message": "Abspielen"
+  },
+  "previewLength": {
+    "message": "Spielt mit der Übergangsdauer, die unter Wechsel festgelegt ist."
+  },
+  "close": {
+    "message": "Schliessen"
+  },
+  "page1": {
+    "message": "Seite 1"
+  },
+  "page2": {
+    "message": "Seite 2"
+  },
+  "image": {
+    "message": "Bild"
+  },
+  "video": {
+    "message": "Video"
+  },
+  "secondsOnTitle": {
+    "message": "Sekunden für $TITLE$",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "zoomEach": {
+    "message": "Für jede Seite eine Zoomstufe festlegen."
+  },
+  "secUnit": {
+    "message": "s"
+  },
+  "remove": {
+    "message": "Entfernen"
+  },
+  "removeName": {
+    "message": "$NAME$ entfernen",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "muteName": {
+    "message": "$NAME$ stummschalten",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "unmuteName": {
+    "message": "Stummschaltung von $NAME$ aufheben",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "orderPlace": {
+    "message": "Position von $TITLE$. Doppelklicken Sie, um einen neuen Platz einzugeben.",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "moveTitle": {
+    "message": "$TITLE$ verschieben. Ziehen oder die Pfeiltasten nach oben und unten verwenden.",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "noPresets": {
+    "message": "Noch keine Vorgaben"
+  },
+  "namePreset": {
+    "message": "Benennen Sie die Vorgabe."
+  },
+  "updatedName": {
+    "message": "Aktualisiert: $NAME$.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "savedName": {
+    "message": "Gespeichert: $NAME$.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "loadedName": {
+    "message": "Geladen: $NAME$.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "loadedNone": {
+    "message": "Beim Start werden die Einstellungen verwendet, die bereits auf diesem Computer sind."
+  },
+  "savedFile": {
+    "message": "Gespeichert: $NAME$.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "nameBeforeFile": {
+    "message": "Benennen Sie die Vorgabe, oder wählen Sie eine, bevor Sie eine Datei speichern."
+  },
+  "fileTooLarge": {
+    "message": "Diese Datei ist zu gross."
+  },
+  "fileNotConfig": {
+    "message": "Diese Datei ist keine Konfiguration."
+  },
+  "imported": {
+    "message": "Importiert"
+  },
+  "loadedReplaced": {
+    "message": "Geladen: $NAME$. Die Vorgabe mit diesem Namen wurde ersetzt.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "loadedListed": {
+    "message": "Geladen: $NAME$. Sie steht in der Liste der Vorgaben.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "deletedName": {
+    "message": "Gelöscht: $NAME$.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "tabsListFailed": {
+    "message": "Chrome konnte die Tabs dieses Fensters nicht auflisten."
+  },
+  "tabFailed": {
+    "message": "Seite defekt. Neuer Versuch im nächsten Durchgang."
+  },
+  "noPagesOpen": {
+    "message": "In diesem Fenster sind keine Webseiten geöffnet."
+  },
+  "noPagesListed": {
+    "message": "Keine Seiten in der Liste. Fügen Sie unten eine hinzu."
+  },
+  "pickerFailed": {
+    "message": "Chrome konnte die Dateiauswahl nicht öffnen."
+  },
+  "fileUnreadable": {
+    "message": "$NAME$ konnte nicht gelesen werden.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "thatFile": {
+    "message": "Diese Datei"
+  },
+  "imageRejected": {
+    "message": "$NAME$: $PROBLEM$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "problem": {
+        "content": "$2"
+      }
+    }
+  },
+  "imageType": {
+    "message": "Verwenden Sie ein Bild im Format JPEG, PNG, GIF oder WebP."
+  },
+  "skippedOne": {
+    "message": "1 weiteres wurde übersprungen."
+  },
+  "skippedMany": {
+    "message": "$COUNT$ weitere wurden übersprungen.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "imagesFailed": {
+    "message": "Chrome konnte diese Bilder nicht öffnen."
+  },
+  "copyFailed": {
+    "message": "Chrome konnte keine Kopie davon ablegen."
+  },
+  "listAddDenied": {
+    "message": "Das ginge über $COUNT$ Seiten hinaus und wurde deshalb nicht hinzugefügt.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "listShows": {
+    "message": "Die Liste zeigt die ersten $COUNT$ Seiten.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "enterAddress": {
+    "message": "Geben Sie eine Webadresse ein, zum Beispiel example.com."
+  },
+  "chooseImage": {
+    "message": "Wählen Sie eine Bilddatei."
+  },
+  "fileEmpty": {
+    "message": "Diese Datei ist leer."
+  },
+  "imageTooBig": {
+    "message": "Dieses Bild ist grösser als 30 MB."
+  },
+  "addMedia": {
+    "message": "Bild oder Video hinzufügen"
+  },
+  "mediaType": {
+    "message": "Verwenden Sie ein Bild im Format JPEG, PNG, GIF oder WebP oder ein Video im Format MP4, MOV oder WebM."
+  },
+  "videoTooBig": {
+    "message": "Dieses Video ist grösser als 400 MB."
+  },
+  "videoTooLong": {
+    "message": "Dieses Video ist länger als 1 Minute."
+  },
+  "videoTooLarge": {
+    "message": "Dieses Video ist grösser als 4K."
+  },
+  "videoCantPlay": {
+    "message": "Chrome kann dieses Video nicht abspielen. Speichern Sie es als MP4 und versuchen Sie es erneut."
+  },
+  "slideMissing": {
+    "message": "Diese Folie hat kein Bild."
+  },
+  "slideAgain": {
+    "message": "Fügen Sie diese Datei unter Erweiterte Optionen erneut hinzu."
+  },
+  "paused": {
+    "message": "Pausiert"
+  },
+  "controlPrev": {
+    "message": "Vorherige Seite"
+  },
+  "controlNext": {
+    "message": "Nächste Seite"
+  },
+  "controlHold": {
+    "message": "Pause"
+  },
+  "controlPlay": {
+    "message": "Wiedergabe"
+  },
+  "working": {
+    "message": "Vorbereitung..."
+  },
+  "helpSwitchingIntro": {
+    "message": "Wie lange jeder Tab auf dem Bildschirm bleibt und wie der Wechsel zwischen Tabs aussieht."
+  },
+  "helpSwitchingSeconds": {
+    "message": "1 bis 3600. Mausbewegung oder eine Taste pausiert den Wechsel 3 Sekunden. Danach beginnt die volle Zeit auf dem aktuellen Tab von vorn."
+  },
+  "helpSwitchingTransition": {
+    "message": "Keiner ist ein harter Schnitt. Jede andere Wahl animiert den Wechsel. Übergänge eignen sich am besten für Dashboards, Bilder, Video und statische Webseiten. Eine schwere Webseite, deren Inhalt sich weiter ändert, kann blinken. Wählen Sie Keiner für diese Art von Seite. Auf Chromes eigenen Seiten, etwa dem neuen Tab, ist der Wechsel immer ein Schnitt."
+  },
+  "helpSwitchingLength": {
+    "message": "1 bis 10 Sekunden, in Schritten von 0,5. Ausgegraut, solange Keiner gewählt ist."
+  },
+  "helpSwitchingReload": {
+    "message": "Lädt den gerade verlassenen Tab im Hintergrund neu, damit er beim nächsten Mal aktuell ist. Mit einem Übergang geschieht das immer, weil ein verdeckter Tab sonst das letzte Bild des Übergangs kurz aufblitzen liesse."
+  },
+  "helpTransitionIntro": {
+    "message": "Wie der Wechsel von einem Tab zum nächsten aussieht."
+  },
+  "helpTransitionNone": {
+    "message": "Ein harter Schnitt, ohne Animation. Die Vorschau unten beginnt mit dem gewählten Effekt, oder mit Flügeltüren, wenn Keiner oder Zufällig gewählt ist."
+  },
+  "helpPopupNone": {
+    "message": "Ein harter Schnitt, ohne Animation."
+  },
+  "helpResistIntro": {
+    "message": "Für Bildschirme, die Menschen erreichen können, etwa eine Lobby oder einen Tresen."
+  },
+  "helpResistWhatTitle": {
+    "message": "Was es bewirkt"
+  },
+  "helpResistWhat": {
+    "message": "Normalerweise pausiert jede Mausbewegung den Wechsel 3 Sekunden. Ist dies an, braucht es mehrere Bewegungen innerhalb von 2 Sekunden, sodass ein Stoss oder eine vorbeiziehende Hand nichts bewirkt."
+  },
+  "helpResistChangeTitle": {
+    "message": "Etwas ändern"
+  },
+  "helpResistChange": {
+    "message": "Bewegen Sie die Maus einen Moment lang stetig. Der Wechsel pausiert und bleibt pausiert, solange Sie weitermachen. Danach nutzen Sie die Seite wie gewohnt."
+  },
+  "helpResistCursorTitle": {
+    "message": "Ausgeblendeter Mauszeiger"
+  },
+  "helpResistCursor": {
+    "message": "Ist Mauszeiger ausblenden an, lässt ein einzelner Stoss den Zeiger verborgen. Er kommt zurück, wenn die Pause beginnt."
+  },
+  "helpRandomIntro": {
+    "message": "Welche Effekte Zufällig wählen darf. Diese Liste erscheint nur, solange Zufällig gewählt ist."
+  },
+  "helpRandomHowTitle": {
+    "message": "Wie gewählt wird"
+  },
+  "helpRandomHow": {
+    "message": "Jeder ausgewählte Effekt kann bis zu zweimal laufen, bevor jeder ausgewählte Effekt einmal gelaufen ist. Danach beginnt eine neue Runde. Derselbe Effekt läuft nicht zweimal hintereinander, wenn es eine andere Wahl gibt."
+  },
+  "helpRandomOneTitle": {
+    "message": "Mindestens einer"
+  },
+  "helpRandomOne": {
+    "message": "Zufällig braucht einen Effekt, daher lässt sich das letzte Kästchen nicht abwählen. Keine lässt nur Flügeltüren ausgewählt, ausser ein Effekt ist bereits der einzige."
+  },
+  "helpDisplayIntro": {
+    "message": "Wie sich der Bildschirm verhält, während gewechselt wird."
+  },
+  "helpDisplayAwake": {
+    "message": "Verhindert, dass der Bildschirm in den Ruhezustand geht, solange der Wechsel läuft."
+  },
+  "helpDisplayFull": {
+    "message": "Schaltet das Fenster in den Vollbildmodus, wenn Sie Starten drücken oder Beim Browserstart starten es startet. Wenn Sie den Vollbildmodus verlassen, während der Bildschirm pausiert ist, stellt Abspielen ihn wieder her."
+  },
+  "helpDisplayStartup": {
+    "message": "Wenn Chrome startet, beginnt der Wechsel im Fenster mit dem Fokus. Die zuletzt gespeicherte oder geladene Vorgabe wird zuerst angewendet. Ohne Vorgabe startet er mit den Einstellungen, die bereits auf diesem Computer liegen. Nützlich für Lobby- und NOC-Bildschirme, die für Updates neu starten."
+  },
+  "helpDisplayCursor": {
+    "message": "Blendet den Zeiger auf der Seite aus, solange gewechselt wird, bis Sie die Maus bewegen oder eine Taste drücken. Funktioniert nur in einem Vollbildfenster."
+  },
+  "helpDisplayWhite": {
+    "message": "Die Farbe hinter einem Bild oder Video und die Lücken bei Flip- und Cube-Übergängen. Eine eigene Farbe kann eingegeben werden, etwa #3a7d8c. Schwarz ist die Vorgabe. Ein Fenster und der Vollbildmodus nutzen dieselbe Farbe."
+  },
+  "helpPopupImageBg": {
+    "message": "Die Farbe hinter einem Bild oder Video und die Lücken bei Flip- und Cube-Übergängen."
+  },
+  "helpDisplayMute": {
+    "message": "Schaltet jeden Tab im wechselnden Fenster stumm, solange der Wechsel läuft, auch später geöffnete Tabs. Beenden hebt die Stummschaltung der Tabs auf, die diese Einstellung stummgeschaltet hat. Ein Tab, den Sie selbst stummgeschaltet haben, bleibt stumm."
+  },
+  "helpTabsIntro": {
+    "message": "Wählen Sie die Seiten, die dieser Bildschirm zeigt, und wie lange jede bleibt."
+  },
+  "helpTabsListTitle": {
+    "message": "Die Liste"
+  },
+  "helpTabsList": {
+    "message": "Sie beginnt als die jetzt offenen Webseiten. Der Wechsel verwendet weiter jeden Tab im Fenster, bis Sie die Liste ändern. Danach verwendet er nur diese Seiten, in dieser Reihenfolge, und öffnet geschlossene Seiten wieder, solange der Wechsel läuft."
+  },
+  "helpTabsOrderTitle": {
+    "message": "Reihenfolge"
+  },
+  "helpTabsOrder": {
+    "message": "Ziehen Sie die Punkte links in einer Zeile, um diese Seite nach oben oder unten zu verschieben. Sind die Punkte ausgewählt, verschieben sie auch die Pfeiltasten. Der Wechsel folgt dieser Reihenfolge von oben nach unten und beginnt dann von vorn. Die Tabs im Browser rücken entsprechend. Doppelklicken Sie die Zahl, oder wählen Sie sie und drücken Sie die Eingabetaste, um einen neuen Platz einzugeben."
+  },
+  "helpTabsTimeTitle": {
+    "message": "Zeit"
+  },
+  "helpTabsTime": {
+    "message": "Eine leere Zeit nutzt die Sekunden oben. Geben Sie eine Zahl ein, damit diese Seite anders lange bleibt. Seiten mit derselben Adresse teilen sich eine Zeile."
+  },
+  "zoomFor": {
+    "message": "Zoom für $TITLE$, $PERCENT$",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      },
+      "percent": {
+        "content": "$2"
+      }
+    }
+  },
+  "zoomDefault": {
+    "message": "Standard verwenden"
+  },
+  "zoomNote": {
+    "message": "Gilt nur, während dieses Fenster umschaltet. Chromes eigener Zoom für die Website bleibt unverändert."
+  },
+  "zoomMedia": {
+    "message": "Bilder und Videos werden an den Bildschirm angepasst."
+  },
+  "helpTabsZoomTitle": {
+    "message": "Zoom"
+  },
+  "helpTabsZoom": {
+    "message": "Wählen Sie „Für jede Seite eine Zoomstufe festlegen“ für eine Zoomstufe je Seite. 100 % lässt sie bei Chromes eigenem Zoom. Zwei Seiten auf derselben Website können unterschiedlich gross sein. (Chrome kann das von sich aus nicht) Chromes eigener Zoom für die Website bleibt unverändert."
+  },
+  "guideZoom": {
+    "message": "Aktivieren Sie *Für jede Seite eine Zoomstufe festlegen*, um auf jeder Zeile eine Zoomtaste anzuzeigen. Wird das Kontrollkästchen deaktiviert, bleiben die Grössen gespeichert und es gilt Chromes eigene Zoomstufe, bis Sie es wieder aktivieren. Die Zoom-Schaltfläche einer Zeile legt fest, wie gross die Seite aussieht, solange umgeschaltet wird. 100 % lässt die Seite bei Chromes eigenem Zoom. Zwei Seiten auf derselben Website können unterschiedlich gross sein. Stopp setzt jede Seite zurück. Ein Bild oder ein Video hat keine Zoom-Schaltfläche, weil sie an den Bildschirm angepasst werden."
+  },
+  "helpTabsAddTitle": {
+    "message": "Hinzufügen und Entfernen"
+  },
+  "helpTabsAdd": {
+    "message": "Hinzufügen nimmt eine Webadresse. Doppelklicken Sie auf eine Adresse in einer Zeile, um sie zu ändern. Die Bildschaltfläche fügt Bilder hinzu (JPEG, PNG, GIF oder WebP, bis 30 MB) oder Videos (MP4, MOV oder WebM, bis 1 Minute, 400 MB und 4K). Eine Kopie bleibt auf diesem Computer. Derselbe Dateiname ist eine Zeile, und die zuletzt gewählte wird gezeigt. Entfernen nimmt diese Zeile weg und schliesst ihren Tab. Die Bildschaltfläche in einer Bild- oder Videozeile ersetzt diese Datei, auch wenn sie funktioniert."
+  },
+  "helpTabsImageTitle": {
+    "message": "Wie ein Bild gezeigt wird"
+  },
+  "helpTabsImage": {
+    "message": "Ein Bild, das grösser als das Fenster ist, wird verkleinert, bis es passt, im Vollbild oder nicht. Ein kleineres Bild behält seine Grösse und bleibt zentriert. Ein breites Bild hat oben und unten die Hintergrundfarbe. Ein hohes Bild hat an den Seiten die Hintergrundfarbe."
+  },
+  "helpTabsSavedTitle": {
+    "message": "Was gespeichert wird"
+  },
+  "helpTabsSaved": {
+    "message": "Die erste Änderung, die eine Webadresse enthält, fragt, bevor diese Adresse gespeichert wird. Adressen und Bilddateinamen bleiben auf diesem Computer und werden nirgendwohin gesendet. Entfernen der Erweiterung löscht sie. Die Bilddatei wird nicht gelöscht. Beim Entfernen der Erweiterung werden auch die Kopien der Bilder und Videos gelöscht."
+  },
+  "helpHoursIntro": {
+    "message": "Nur zu festgelegten Zeiten laufen, etwa den Geschäftszeiten eines Lobby-Bildschirms."
+  },
+  "helpHoursOutsideTitle": {
+    "message": "Ausserhalb der Zeiten"
+  },
+  "helpHoursOutside": {
+    "message": "Der Bildschirm blendet auf Schwarz ab und der Wechsel stoppt. Chrome kann einen Monitor nicht ausschalten, daher zeigt er Schwarz."
+  },
+  "helpHoursDayTitle": {
+    "message": "Jeder Tag"
+  },
+  "helpHoursDay": {
+    "message": "Jeder Tag hat seinen eigenen Schalter und eigene Zeiten, etwa ein kurzer Samstag und ein geschlossener Sonntag. Ein ausgeschalteter Tag bleibt aus."
+  },
+  "helpHoursMidnightTitle": {
+    "message": "Nach Mitternacht"
+  },
+  "helpHoursMidnight": {
+    "message": "Die Endzeit muss nach der Startzeit liegen. 00:00 als Ende bedeutet bis Mitternacht, und der nächste Tag beginnt um 00:00, damit es weitergeht. Beide Zeiten auf 00:00 bedeuten den ganzen Tag. 08:00 bis 08:00 ist kein Zeitfenster."
+  },
+  "helpHoursWorkTitle": {
+    "message": "Am Gerät arbeiten"
+  },
+  "helpHoursWork": {
+    "message": "Bewegen Sie die Maus oder drücken Sie eine Taste, und die Seite kommt zurück. Ist Mauseingaben abweisen an, braucht es eine stetige Bewegung statt eines einzelnen Stosses. Der Wechsel bleibt aus. Nach 60 Sekunden ohne Eingabe wird der Bildschirm wieder schwarz."
+  },
+  "helpHoursBeginTitle": {
+    "message": "Wenn die Zeiten beginnen"
+  },
+  "helpHoursBegin": {
+    "message": "Jeder Tab wird neu geladen, der Bildschirm blendet wieder auf und der Wechsel geht weiter."
+  },
+  "helpPresetsIntro": {
+    "message": "Behalten Sie eine benannte Kopie aller Einstellungen dieser Seite."
+  },
+  "helpPresetsSavedTitle": {
+    "message": "Was gespeichert wird"
+  },
+  "helpPresetsSaved": {
+    "message": "Die Sekunden, der Übergang und seine Dauer, die Liste für Zufällig, Anzeige, Betriebszeiten und die gespeicherte Tabs-Liste mit den Zeiten. Sie merkt sich nicht, ob der Wechsel läuft, und auch nicht, in welchem Fenster. Stummschaltung und Zoom jeder Zeile werden ebenfalls gespeichert."
+  },
+  "helpPresetsActionsTitle": {
+    "message": "Speichern, laden, löschen"
+  },
+  "helpPresetsActions": {
+    "message": "Vorgabe speichern sichert die Einstellungen, wie sie jetzt sind. Denselben Namen zu speichern ersetzt diese Vorgabe. Laden wendet sie an. Löschen entfernt die Vorgabe und lässt die aktuellen Einstellungen, wie sie sind. Wählen Sie Keiner und dann Laden, um die Vorgabe zu löschen, die beim Start verwendet wird."
+  },
+  "helpPresetsFileTitle": {
+    "message": "Vorgabendateien"
+  },
+  "helpPresetsFile": {
+    "message": "In Datei speichern lädt diese Einstellungen als YAML-Datei herunter, benannt nach der eingegebenen oder gewählten Vorgabe. Aus Datei laden liest eine Datei, die Sie wählen, wendet sie an und speichert sie in der Vorgabenliste unter dem Namen in der Datei, sodass sie nach einem Neustart noch da ist. Eine Vorgabe ohne Namen verwendet ihren Dateinamen. Eine Vorgabe mit demselben Namen wird ersetzt. Eine bereits gespeicherte Datei bleibt, wo Sie sie abgelegt haben, wenn die Erweiterung entfernt wird. Eine Datei mit Seitenadressen fragt, bevor die erste Adresse gespeichert wird."
+  },
+  "helpPresetsWhereTitle": {
+    "message": "Wo es bleibt"
+  },
+  "helpPresetsWhere": {
+    "message": "Vorgaben bleiben auf diesem Computer und werden nirgendwohin gesendet. Die zuletzt gespeicherte oder geladene ist die, die Beim Browserstart starten verwendet. Eine Vorgabe mit Seitenadressen fragt, bevor die erste Adresse gespeichert wird, genauso wie Tabs."
+  },
+  "missingTitle": {
+    "message": "Einige Dateien sind nicht mehr auf diesem Computer"
+  },
+  "missingIntro": {
+    "message": "Die Voreinstellung wird trotzdem geladen. Der Bildschirm überspringt diese, bis Sie sie erneut hinzufügen."
+  },
+  "missingProceed": {
+    "message": "Weiter"
+  },
+  "tabFileMissing": {
+    "message": "Fehlt. Wird übersprungen, bis Sie sie erneut hinzufügen."
+  },
+  "guideAdvPresetsMissing": {
+    "message": "Wenn ein Bild oder Video in dieser Voreinstellung nicht mehr auf diesem Computer ist, zeigt Laden die Dateinamen. Weiter lädt die Voreinstellung. Die Zeile wird markiert, und der Bildschirm überspringt diese Datei, bis Sie sie erneut hinzufügen. Die Bildschaltfläche in der Zeile oder die neben *Hinzufügen* kopiert eine von Ihnen gewählte Datei an diese Stelle."
+  },
+  "guideLimitsHealTitle": {
+    "message": "Selbstheilung"
+  },
+  "guideLimitsHealPages": {
+    "message": "Eine Seite, die nicht lädt, wird übersprungen, und die Zeile wird markiert. Der Bildschirm versucht es erneut und zeigt die Seite, sobald sie lädt."
+  },
+  "guideLimitsHealFiles": {
+    "message": "Ein Bild oder ein Video wird beim Hinzufügen kopiert, und der Bildschirm verwendet weiter diese Kopie. Wenn Sie die Originaldatei löschen, während die Anzeige läuft, ändert das die Anzeige nicht. Fehlt die zwischengespeicherte Kopie, wird die Folie übersprungen und die Zeile markiert. Verwenden Sie die Bildschaltfläche in dieser Zeile oder die neben *Hinzufügen*, um ein defektes Bild oder Video wiederherzustellen."
+  },
+  "guideLimitsUpgradeTitle": {
+    "message": "Wann ein anderes Werkzeug passt"
+  },
+  "guideLimitsUpgrade": {
+    "message": "Diese Erweiterung betreibt ein Chrome-Fenster auf einem Computer. Sie verwaltet keine Gruppe von Bildschirmen von einem Ort aus, führt kein Protokoll und sendet keine Hinweise. Sie passt zu einer Wand aus Übersichten, einer Lobby oder einem Pausenraum und einem einfachen Bildmenü: Die Seiten bleiben auf diesem Gerät angemeldet, die Bilder bleiben auf diesem Computer, und die Zeiten und eine Voreinstellung genügen für diesen einen Bildschirm. Bildschirme, die Fernüberwachung und Protokollierung oder zentrale Verwaltung brauchen, benötigen ein anderes Werkzeug."
+  },
+  "replaceFile": {
+    "message": "$NAME$ ersetzen",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "editAddress": {
+    "message": "Doppelklicken Sie, um diese Adresse zu ändern."
+  },
+  "addressOnList": {
+    "message": "Diese Adresse steht bereits auf der Liste."
+  },
+  "usingEvery": {
+    "message": "Alle offenen Tabs werden verwendet. Nichts wird gespeichert."
+  },
+  "accessTitle": {
+    "message": "Noch ein Schritt"
+  },
+  "accessWhy": {
+    "message": "Für Übergänge und eine Pause, wenn Sie die Maus bewegen, braucht Chrome Ihr OK. Klicken Sie im nächsten Fenster auf Zulassen."
+  },
+  "accessPrivate": {
+    "message": "Nichts verlässt Ihren Computer."
+  },
+  "accessContinue": {
+    "message": "Weiter"
+  },
+  "accessLater": {
+    "message": "Nicht jetzt"
+  }
+}

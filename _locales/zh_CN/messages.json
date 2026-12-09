@@ -1,0 +1,1234 @@
+{
+  "extName": {
+    "message": "Itsa Tab Switcher"
+  },
+  "extDesc": {
+    "message": "按定时器轮流显示一个 Chrome 窗口中的标签页，支持过渡效果和运行时段。适用于 NOC 大屏、大厅和信息亭屏幕。"
+  },
+  "optionsTitle": {
+    "message": "高级选项 - Itsa Tab Switcher"
+  },
+  "seconds": {
+    "message": "秒"
+  },
+  "oneSecondMore": {
+    "message": "增加一秒"
+  },
+  "oneSecondLess": {
+    "message": "减少一秒"
+  },
+  "transition": {
+    "message": "过渡效果"
+  },
+  "transitionLength": {
+    "message": "过渡时长"
+  },
+  "halfSecondMore": {
+    "message": "增加半秒"
+  },
+  "halfSecondLess": {
+    "message": "减少半秒"
+  },
+  "keepAwake": {
+    "message": "保持屏幕常亮"
+  },
+  "fullscreenOnStart": {
+    "message": "开始时全屏"
+  },
+  "hideCursor": {
+    "message": "隐藏光标"
+  },
+  "whiteImageBg": {
+    "message": "图片和视频后方使用白色背景。"
+  },
+  "whiteImageBgDefault": {
+    "message": "（默认为黑色）"
+  },
+  "imageBg": {
+    "message": "背景颜色"
+  },
+  "bgCustom": {
+    "message": "自定义"
+  },
+  "bgCustomCode": {
+    "message": "颜色代码"
+  },
+  "bgCustomInvalid": {
+    "message": "请输入 #3a7d8c 这样的颜色。"
+  },
+  "bg_black": {
+    "message": "黑色"
+  },
+  "bg_charcoal": {
+    "message": "炭灰"
+  },
+  "bg_dark_gray": {
+    "message": "深灰"
+  },
+  "bg_gray": {
+    "message": "灰色"
+  },
+  "bg_light_gray": {
+    "message": "浅灰"
+  },
+  "bg_white": {
+    "message": "白色"
+  },
+  "bg_navy": {
+    "message": "藏青"
+  },
+  "bg_dark_blue": {
+    "message": "深蓝"
+  },
+  "bg_teal": {
+    "message": "青色"
+  },
+  "bg_forest": {
+    "message": "森绿"
+  },
+  "bg_olive": {
+    "message": "橄榄"
+  },
+  "bg_brown": {
+    "message": "棕色"
+  },
+  "bg_red": {
+    "message": "红色"
+  },
+  "bg_maroon": {
+    "message": "栗色"
+  },
+  "bg_plum": {
+    "message": "梅红"
+  },
+  "bg_sky": {
+    "message": "天蓝"
+  },
+  "bg_mint": {
+    "message": "薄荷"
+  },
+  "bg_sage": {
+    "message": "鼠尾草"
+  },
+  "bg_sand": {
+    "message": "沙色"
+  },
+  "bg_cream": {
+    "message": "奶油"
+  },
+  "bg_peach": {
+    "message": "桃色"
+  },
+  "bg_rose": {
+    "message": "玫瑰"
+  },
+  "bg_lavender": {
+    "message": "淡紫"
+  },
+  "bg_steel": {
+    "message": "钢蓝"
+  },
+  "requiresFullscreen": {
+    "message": "(需要全屏)"
+  },
+  "start": {
+    "message": "开始"
+  },
+  "stop": {
+    "message": "停止"
+  },
+  "advancedOptions": {
+    "message": "高级选项"
+  },
+  "switching": {
+    "message": "轮换"
+  },
+  "helpSwitching": {
+    "message": "帮助：轮换"
+  },
+  "secondsOnEach": {
+    "message": "每个标签页的秒数"
+  },
+  "defaultSeconds": {
+    "message": "默认秒数"
+  },
+  "helpTransition": {
+    "message": "帮助：过渡效果"
+  },
+  "helpImageBg": {
+    "message": "帮助：背景颜色"
+  },
+  "fx_none": {
+    "message": "无"
+  },
+  "fx_random": {
+    "message": "随机"
+  },
+  "fx_barn_doors": {
+    "message": "对开门"
+  },
+  "fx_blinds": {
+    "message": "百叶窗"
+  },
+  "fx_blur_fade": {
+    "message": "模糊淡入淡出"
+  },
+  "fx_clock": {
+    "message": "时钟"
+  },
+  "fx_cube": {
+    "message": "立方体"
+  },
+  "fx_diamonds": {
+    "message": "菱形"
+  },
+  "fx_dissolve": {
+    "message": "溶解"
+  },
+  "fx_door": {
+    "message": "门"
+  },
+  "fx_fade_black": {
+    "message": "经黑色淡出"
+  },
+  "fx_fade_white": {
+    "message": "经白色淡出"
+  },
+  "fx_fall": {
+    "message": "下落"
+  },
+  "fx_flip": {
+    "message": "翻转"
+  },
+  "fx_iris": {
+    "message": "光圈"
+  },
+  "fx_pinch_whirl": {
+    "message": "捏合旋转"
+  },
+  "fx_push_left": {
+    "message": "向左推"
+  },
+  "fx_push_right": {
+    "message": "向右推"
+  },
+  "fx_push_up": {
+    "message": "向上推"
+  },
+  "fx_shutters": {
+    "message": "百叶门"
+  },
+  "fx_slide_left": {
+    "message": "从左滑入"
+  },
+  "fx_slide_right": {
+    "message": "从右滑入"
+  },
+  "fx_slide_up": {
+    "message": "从下滑入"
+  },
+  "fx_slow_zoom": {
+    "message": "缓慢缩放"
+  },
+  "fx_split": {
+    "message": "分割"
+  },
+  "fx_squares": {
+    "message": "方块"
+  },
+  "fx_swipe_down": {
+    "message": "向下擦除"
+  },
+  "fx_swipe_left": {
+    "message": "向左擦除"
+  },
+  "fx_swipe_right": {
+    "message": "向右擦除"
+  },
+  "fx_swipe_up": {
+    "message": "向上擦除"
+  },
+  "fx_zoom_in": {
+    "message": "放大"
+  },
+  "fx_zoom_out": {
+    "message": "缩小"
+  },
+  "reloadLeave": {
+    "message": "离开后重新加载每个标签页"
+  },
+  "reloadHintOn": {
+    "message": "（保持页面最新）"
+  },
+  "reloadHintOff": {
+    "message": "（使用过渡效果时默认开启）"
+  },
+  "resistMouse": {
+    "message": "抵抗鼠标误触"
+  },
+  "helpResist": {
+    "message": "帮助：抵抗鼠标误触"
+  },
+  "randomHeading": {
+    "message": "随机选择自"
+  },
+  "randomAtLeast": {
+    "message": "（至少一项）"
+  },
+  "helpRandom": {
+    "message": "帮助：随机选择自"
+  },
+  "poolAll": {
+    "message": "全部"
+  },
+  "poolNone": {
+    "message": "无"
+  },
+  "display": {
+    "message": "显示"
+  },
+  "helpDisplay": {
+    "message": "帮助：显示"
+  },
+  "startOnStartup": {
+    "message": "浏览器启动时开始"
+  },
+  "muteWindow": {
+    "message": "静音此窗口"
+  },
+  "tabs": {
+    "message": "标签页"
+  },
+  "helpTabs": {
+    "message": "帮助：标签页"
+  },
+  "tabHintOpen": {
+    "message": "这是当前打开的网页。拖动圆点，或双击编号，可调整顺序。留空的时间使用上面的秒数。更改此列表会保存它，轮换时只使用这些页面。 双击地址即可更改。"
+  },
+  "tabHintSaved": {
+    "message": "轮换只使用这些页面，并按此顺序进行。拖动圆点，或双击编号，可调整顺序。关闭标签页后，该页面会从列表中去掉。留空的时间使用上面的秒数。 双击地址即可更改。"
+  },
+  "tabPageOf": {
+    "message": "$PAGE$ / $COUNT$",
+    "placeholders": {
+      "page": {
+        "content": "$1"
+      },
+      "count": {
+        "content": "$2"
+      }
+    }
+  },
+  "tabPagePrev": {
+    "message": "上一页"
+  },
+  "tabPageNext": {
+    "message": "下一页"
+  },
+  "consentTitle": {
+    "message": "要在这台电脑上保存这些页面地址吗？"
+  },
+  "consentBody": {
+    "message": "为了在 Chrome 重启或更新后重新打开这些页面，Itsa Tab Switcher 会保存此列表中的每个地址。"
+  },
+  "consentNoQuery": {
+    "message": "不保存问号后面的部分"
+  },
+  "consentStays": {
+    "message": "只保存在这台电脑上，绝不发送到任何地方"
+  },
+  "consentClear": {
+    "message": "使用所有打开的标签页会清空屏幕上的列表。预设下的删除会移除一个已保存的配置。移除扩展程序会同时删除两者"
+  },
+  "consentFile": {
+    "message": "保存到文件会下载一份副本。扩展程序不会发送该文件，移除扩展程序也不会删除它"
+  },
+  "allow": {
+    "message": "允许"
+  },
+  "cancel": {
+    "message": "取消"
+  },
+  "pageAddress": {
+    "message": "页面地址"
+  },
+  "add": {
+    "message": "添加"
+  },
+  "addImage": {
+    "message": "添加图片"
+  },
+  "useEveryTab": {
+    "message": "使用所有打开的标签页"
+  },
+  "hoursTitle": {
+    "message": "运行时段"
+  },
+  "helpHours": {
+    "message": "帮助：运行时段"
+  },
+  "hoursOnly": {
+    "message": "仅在设定时段内运行"
+  },
+  "hoursHint": {
+    "message": "结束时间必须晚于开始时间。两者都是 00:00 表示全天。要跨过午夜，请把某一天设为 00:00 结束，并把下一天设为 00:00 开始。"
+  },
+  "hoursOrder": {
+    "message": "结束时间必须晚于开始时间。全天请将两者都设为 00:00。要跨过午夜，请把这一天设为 00:00 结束，并把下一天设为 00:00 开始。"
+  },
+  "endLater": {
+    "message": "结束时间必须晚于开始时间。全天请将两者都设为 00:00。"
+  },
+  "allDay": {
+    "message": "全天"
+  },
+  "untilMidnight": {
+    "message": "直到午夜"
+  },
+  "hoursTo": {
+    "message": "至"
+  },
+  "dayFrom": {
+    "message": "$NAME$ 开始",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "dayTo": {
+    "message": "$NAME$ 结束",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "minutesLater": {
+    "message": "$LABEL$：晚 15 分钟",
+    "placeholders": {
+      "label": {
+        "content": "$1"
+      }
+    }
+  },
+  "minutesEarlier": {
+    "message": "$LABEL$：早 15 分钟",
+    "placeholders": {
+      "label": {
+        "content": "$1"
+      }
+    }
+  },
+  "presets": {
+    "message": "预设"
+  },
+  "helpPresets": {
+    "message": "帮助：预设"
+  },
+  "presetsHint": {
+    "message": "将此页面的所有设置保存为一个名称，之后可以再次加载。预设只保存在这台电脑上。保存到文件会把所选预设或你输入的名称下载为 YAML 文件。从文件加载会应用该文件并将其添加到列表中。"
+  },
+  "presetNamePh": {
+    "message": "预设名称"
+  },
+  "presetName": {
+    "message": "预设名称"
+  },
+  "savePreset": {
+    "message": "保存预设"
+  },
+  "savedPresets": {
+    "message": "已保存的预设"
+  },
+  "load": {
+    "message": "加载"
+  },
+  "delete": {
+    "message": "删除"
+  },
+  "saveToFile": {
+    "message": "保存到文件"
+  },
+  "loadFromFile": {
+    "message": "从文件加载"
+  },
+  "about": {
+    "message": "关于"
+  },
+  "aboutBody": {
+    "message": "过渡效果适用于静止的页面，例如仪表板和标牌。会动画或在重新加载后外观改变的页面可能会闪烁。选择过渡效果后，离开的每个标签页都会重新加载。移动鼠标或按下按键会暂停轮换 3 秒。"
+  },
+  "guideTitle": {
+    "message": "如何使用 Itsa Tab Switcher"
+  },
+  "guideTocTitle": {
+    "message": "目录"
+  },
+  "guideQuickTitle": {
+    "message": "快速入门"
+  },
+  "guideStartingTitle": {
+    "message": "开始时"
+  },
+  "guideLead": {
+    "message": "Itsa Tab Switcher 按顺序显示一个 Chrome 窗口里的页面。可用于仪表板墙、门厅或休息室，或只有图片的简单菜单。"
+  },
+  "guideStartTitle": {
+    "message": "让它运行"
+  },
+  "guideStep1": {
+    "message": "打开这块屏幕要显示的页面，并分别登录。"
+  },
+  "guideStep2": {
+    "message": "点击 Itsa Tab Switcher 图标。"
+  },
+  "guideStep3": {
+    "message": "设置 *秒*。10 是合适的起点。"
+  },
+  "guideStep4": {
+    "message": "打开 *保持屏幕常亮*，让屏幕不进入睡眠。"
+  },
+  "guideStep5": {
+    "message": "如果是墙面或门厅，也打开 *开始时全屏* 和 *隐藏光标*。"
+  },
+  "guideStep6": {
+    "message": "点击 *开始*。图标会显示绿色的 ON。结束后再次点击图标，然后点击 *停止*。 第一次点击 *开始* 时，会有一段简短说明介绍 Chrome 接下来请求的访问权限。请选择 *继续*，然后在 Chrome 中选择 *允许*。"
+  },
+  "guideAccess": {
+    "message": "没有这项访问权限，Itsa Tab Switcher 无法切换标签页。如果您选择 *暂不* 或在 Chrome 中拒绝，什么都不会开始，下次点击 *开始* 时会再次请求。扩展只在轮换窗口的网页上使用这项访问权限，不会把任何内容发送出这台电脑。"
+  },
+  "guidePause": {
+    "message": "移动鼠标或按下一个键，屏幕会暂停 3 秒，以便有人使用这台电脑。只要你还在操作电脑，它就会保持暂停。完成后不要再动鼠标和键盘，它会从当时显示的页面继续。"
+  },
+  "guideControls": {
+    "message": "画面暂停时，右下角会显示上一页、下一页、暂停和播放。暂停会留在这一页，直到点击播放。上一页和下一页直接跳一页，没有动画，并保持暂停。"
+  },
+  "guideTransition": {
+    "message": "*过渡效果* 是页面之间的动画。过渡效果最适合静态页面、仪表板、图片和视频。如果有动态内容的页面，就保持 *无*，直接切换。"
+  },
+  "guidePagesTitle": {
+    "message": "选择页面"
+  },
+  "guidePagesBody": {
+    "message": "在你改动列表之前，窗口里的前 60 个标签页会轮到。屏幕只应显示固定列表时，打开 *开始* 下面的链接，进入 *高级选项*。"
+  },
+  "guidePagesEdit": {
+    "message": "添加页面、去掉一个，拖动一行，或双击它的编号并输入新位置。时间留空就使用 *秒*。输入数字，让该页面停留不同的时间。 双击地址即可更改。"
+  },
+  "guidePagesAllow": {
+    "message": "第一次保存页面地址时，选择 *允许*。列表留在这台电脑上。"
+  },
+  "guidePictures": {
+    "message": "*添加* 旁边的图片按钮可添加一张或多张图片（JPEG、PNG、GIF 或 WebP）或视频（MP4、MOV 或 WebM）。每个文件各占一行。大图片会缩小到适合屏幕。小图片保持原来的大小。视频从开头播放，并且不循环。"
+  },
+  "guideReload": {
+    "message": "仪表板需要保持最新时，打开 *离开后重新加载每个标签页*。"
+  },
+  "guideLeaveTitle": {
+    "message": "让它继续运行"
+  },
+  "guideStartup": {
+    "message": "*高级选项* 里的 *浏览器启动时开始* 会在 Chrome 打开时再次启动屏幕。屏幕调好后保存一个预设。启动时用的就是它。"
+  },
+  "guideHours": {
+    "message": "*仅在设定时段内运行* 会在这些时段之外把屏幕变黑，并在时段开始时把它带回。"
+  },
+  "guideSound": {
+    "message": "页面有声音时使用 *静音此窗口*。一行上的扬声器只静音那一页。 图片没有扬声器，因为图片没有声音。视频仍保留一个。"
+  },
+  "guideResist": {
+    "message": "如果有人够得到屏幕，打开 *抵抗鼠标误触*，这样碰一下不会让它暂停。"
+  },
+  "guideFailed": {
+    "message": "如果某个页面加载不出来，比如网络中断，屏幕会跳过它并显示下一个页面。它会不时重试该页面，一旦加载成功就把它放回轮播。被跳过的页面会在 *高级选项* 下的列表中标出。"
+  },
+  "guideStartingPass": {
+    "message": "用 *无* 以外的 *过渡效果* 点击 *开始* 时，屏幕会把每个页面显示一次，再回到开始时的页面。进行时，页面一角显示 “处理中...”。之后页面开始轮换。选择 *无* 时，页面马上开始轮换。"
+  },
+  "guideStartingStill": {
+    "message": "*过渡效果* 适用于静止的页面，例如仪表板和菜单。会动的页面，或重新加载后样子不同的页面，可能会闪烁。*无* 以外的任何过渡效果都会在离开页面后重新加载它。*无* 不改动页面，除非打开了 *离开后重新加载每个标签页*。"
+  },
+  "guideAdvOwn": {
+    "message": "*高级选项* 页面从不会轮到，所以可以一直开着，需要时再改设置。"
+  },
+  "guideAdvSwitch": {
+    "message": "*轮换* 是每个页面停留多久，以及换到下一页时的样子。"
+  },
+  "guideAdvSeconds": {
+    "message": "*每个标签页的秒数* 是每个页面的时间。*标签页* 里的一行可以给某一个页面单独的时间。"
+  },
+  "guideAdvTransition": {
+    "message": "*过渡效果* 是页面之间的动画。*无* 是直接切换。*随机* 使用你在 *随机选择自* 里勾选的效果。至少勾选一个。*过渡效果* 旁边的 ? 可以播放预览。"
+  },
+  "guideAdvLength": {
+    "message": "*过渡时长* 是这段动画持续多久。选择 *无* 时，这一栏保持灰色。"
+  },
+  "guideAdvReload": {
+    "message": "*离开后重新加载每个标签页* 会在屏幕离开之后重新加载页面，让仪表板保持最新。选择了过渡效果时，页面已经会这样重新加载。"
+  },
+  "guideAdvResist": {
+    "message": "*抵抗鼠标误触* 用于人们够得到的屏幕。碰一下不会暂停屏幕。按键仍然会暂停。"
+  },
+  "guideAdvDisplay": {
+    "message": "*显示* 是屏幕运行时做的事。图标菜单里有同样的选项，只有 *浏览器启动时开始* 和 *静音此窗口* 仅在这里。"
+  },
+  "guideAdvAwake": {
+    "message": "*保持屏幕常亮* 让屏幕不进入睡眠。"
+  },
+  "guideAdvFull": {
+    "message": "*开始时全屏* 会在你按下 *开始* 时，以及屏幕随 Chrome 启动时，铺满屏幕。 画面暂停时如果退出了全屏，*播放*会把它恢复。"
+  },
+  "guideAdvStartup": {
+    "message": "*浏览器启动时开始* 会在 Chrome 打开时启动屏幕。它使用你上次保存或加载的预设。改过任何内容后，请再次保存预设。"
+  },
+  "guideAdvCursor": {
+    "message": "*隐藏光标* 会隐藏指针，直到有人移动鼠标或按键。它只在全屏时起作用。"
+  },
+  "guideAdvWhite": {
+    "message": "*背景颜色* 是图片或视频后方的颜色，Flip 和 Cube 切换的空隙也是这个颜色。按钮显示当前颜色，点击即可更改。也可以输入自定义颜色，例如 #3a7d8c。默认是黑色。"
+  },
+  "guideAdvMute": {
+    "message": "*静音此窗口* 会在屏幕运行时把每个页面静音。*停止* 会把声音带回。你自己静音的页面仍然保持安静。"
+  },
+  "guideAdvTabs": {
+    "message": "*标签页* 是屏幕要显示的页面列表。"
+  },
+  "guideAdvTabsList": {
+    "message": "在你改动列表之前，打开的前 60 个标签页会轮到。添加页面、去掉一个，拖动一行，或双击它的编号并输入新位置，列表就会保存。第一次请选择 *允许*。列表留在这台电脑上。保存的地址会去掉问号后面的内容。 双击地址即可更改。"
+  },
+  "guideAdvTabsTime": {
+    "message": "把一行的时间留空，就使用上面的秒数。输入数字，让该页面停留不同的时间。"
+  },
+  "guideAdvTabsImage": {
+    "message": "*添加* 旁边的图片按钮可添加一张或多张图片（JPEG、PNG、GIF 或 WebP）或视频（MP4、MOV 或 WebM）。每个文件各占一行。大图片会缩小到合适。小图片保持原来的大小。视频从开头播放，并且不循环。该行上的图片按钮，或*添加*旁边的那个，会把你选择的文件复制到这个位置。 图片或视频那一行上的图片按钮会替换该文件，文件正常时也可以。"
+  },
+  "guideAdvTabsSound": {
+    "message": "一行上的扬声器会静音那一页。*静音此窗口* 会把每一行显示为已静音。重新打开一行会关掉 *静音此窗口*，并让其他行保持静音。 图片没有声音控制，因为图片没有声音。"
+  },
+  "guideAdvTabsReset": {
+    "message": "*使用所有打开的标签页* 会清空列表，回到当前打开的内容。它不会删除预设。"
+  },
+  "guideAdvHours": {
+    "message": "屏幕只应在一天的一部分时间运行时，使用 *运行时段*。"
+  },
+  "guideAdvHoursOn": {
+    "message": "勾选 *仅在设定时段内运行*。每一天有自己的开关，以及自己的开始和结束。在这些时段之外，屏幕会变黑，直到时段开始。屏幕保持常亮，时段一开始就能显示。营业时间开始时，所有标签页会重新加载，并恢复切换。"
+  },
+  "guideAdvHoursWork": {
+    "message": "移动鼠标或按下一个键，页面会回来，这样可以使用电脑。一分钟内没有触碰，屏幕会再次变黑。开启“*抵抗鼠标误触*”后，单次碰撞不会唤醒。"
+  },
+  "guideAdvHoursMidnight": {
+    "message": "结束时间必须晚于开始时间。两者都是 00:00 表示全天。要跨过午夜，请把某一天设为 00:00 结束，并把下一天设为 00:00 开始。"
+  },
+  "guideAdvPresets": {
+    "message": "预设是用一个名称保存的这一页：时间、过渡效果、显示选项、运行时段和页面列表。每行的静音设置也会保存。"
+  },
+  "guideAdvPresetsUse": {
+    "message": "输入名称并选择 *保存预设*。*加载* 会把那套设置放回。*删除* 会去掉它，屏幕上现有的内容保持不变。"
+  },
+  "guideAdvPresetsStartup": {
+    "message": "你上次保存或加载的预设，就是 *浏览器启动时开始* 使用的那一个。"
+  },
+  "guideAdvPresetsNone": {
+    "message": "选择*无*，然后选择*加载*，即可清除启动时使用的预设。"
+  },
+  "guideAdvPresetsFile": {
+    "message": "*保存到文件* 会下载一份可以带到另一台电脑的副本。*从文件加载* 会把那份副本放回。图片和视频要在那里重新选择。登录不会一起带过去。"
+  },
+  "guideLimitsTitle": {
+    "message": "限制"
+  },
+  "guideLimitsImagesTitle": {
+    "message": "图片"
+  },
+  "guideLimitsTabs": {
+    "message": "列表最多可包含 60 个标签页或页面。图片和视频也计入这 60 个。如果添加后会超过 60，这次添加的内容都不会进入列表。没有已保存的列表时，屏幕使用窗口中的前 60 个标签页。一行的时间可以是 1 到 3600 秒，也就是一小时。每个页面的时间使用同一范围。"
+  },
+  "guideLimitsImages": {
+    "message": "图片是 JPEG、PNG、GIF 或 WebP 文件，最大 30 MB。更大、空白或其他类型的文件不会被添加。两个同名文件是一行。"
+  },
+  "guideLimitsVideo": {
+    "message": "视频是 MP4、MOV 或 WebM 文件。时长须在 1 分钟以内，大小须在 400 MB 以内，并且不能大于 4K。不接受 MKV 和 AVI，因为 Chrome 无法播放它们。"
+  },
+  "guideLimitsVideoTime": {
+    "message": "视频行的秒数从片段长度开始，向上取整到下一整秒，并且不超过 60。可以把这个数调低。不能把它调到超过片段长度。"
+  },
+  "guideLimitsTransitionsTitle": {
+    "message": "过渡效果"
+  },
+  "guideLimitsTransitions": {
+    "message": "过渡效果最适合仪表板、图片、视频和静止的网页。内容不断变化的重网页可能会闪烁。这些类型的页面请选择 *无*。"
+  },
+  "guideBackToTop": {
+    "message": "返回顶部"
+  },
+  "preview": {
+    "message": "预览"
+  },
+  "transitionPreview": {
+    "message": "过渡效果预览"
+  },
+  "previewFrame": {
+    "message": "过渡效果预览"
+  },
+  "previewSelect": {
+    "message": "要预览的过渡效果"
+  },
+  "play": {
+    "message": "播放"
+  },
+  "previewLength": {
+    "message": "按“轮换”中设置的过渡时长播放。"
+  },
+  "close": {
+    "message": "关闭"
+  },
+  "page1": {
+    "message": "页面 1"
+  },
+  "page2": {
+    "message": "页面 2"
+  },
+  "image": {
+    "message": "图片"
+  },
+  "video": {
+    "message": "视频"
+  },
+  "secondsOnTitle": {
+    "message": "$TITLE$ 的秒数",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "zoomEach": {
+    "message": "为每个页面设置缩放。"
+  },
+  "secUnit": {
+    "message": "秒"
+  },
+  "remove": {
+    "message": "移除"
+  },
+  "removeName": {
+    "message": "移除 $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "muteName": {
+    "message": "静音 $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "unmuteName": {
+    "message": "取消静音 $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "orderPlace": {
+    "message": "$TITLE$ 的位置。双击以输入新位置。",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "moveTitle": {
+    "message": "移动 $TITLE$。可以拖动，或使用上下方向键。",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "noPresets": {
+    "message": "还没有预设"
+  },
+  "namePreset": {
+    "message": "请为预设命名。"
+  },
+  "updatedName": {
+    "message": "已更新 $NAME$。",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "savedName": {
+    "message": "已保存 $NAME$。",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "loadedName": {
+    "message": "已加载 $NAME$。",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "loadedNone": {
+    "message": "启动时将使用这台电脑上已有的设置。"
+  },
+  "savedFile": {
+    "message": "已保存 $NAME$。",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "nameBeforeFile": {
+    "message": "保存文件前，请为预设命名或选择一个预设。"
+  },
+  "fileTooLarge": {
+    "message": "该文件太大。"
+  },
+  "fileNotConfig": {
+    "message": "该文件不是配置文件。"
+  },
+  "imported": {
+    "message": "已导入"
+  },
+  "loadedReplaced": {
+    "message": "已加载 $NAME$。它替换了同名预设。",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "loadedListed": {
+    "message": "已加载 $NAME$。它已在预设列表中。",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "deletedName": {
+    "message": "已删除 $NAME$。",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "tabsListFailed": {
+    "message": "Chrome 无法列出此窗口中的标签页。"
+  },
+  "tabFailed": {
+    "message": "页面打不开。下一轮会再试。"
+  },
+  "noPagesOpen": {
+    "message": "此窗口中没有打开的网页。"
+  },
+  "noPagesListed": {
+    "message": "列表中没有页面。请在下方添加。"
+  },
+  "pickerFailed": {
+    "message": "Chrome 无法打开文件选择器。"
+  },
+  "fileUnreadable": {
+    "message": "无法读取 $NAME$。",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "thatFile": {
+    "message": "该文件"
+  },
+  "imageRejected": {
+    "message": "$NAME$：$PROBLEM$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "problem": {
+        "content": "$2"
+      }
+    }
+  },
+  "imageType": {
+    "message": "请使用 JPEG、PNG、GIF 或 WebP 图片。"
+  },
+  "skippedOne": {
+    "message": "另有 1 个已跳过。"
+  },
+  "skippedMany": {
+    "message": "另有 $COUNT$ 个已跳过。",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "imagesFailed": {
+    "message": "Chrome 无法打开这些图片。"
+  },
+  "copyFailed": {
+    "message": "Chrome 无法保留它的副本。"
+  },
+  "listAddDenied": {
+    "message": "这将超过 $COUNT$ 个页面，因此没有添加。",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "listShows": {
+    "message": "列表只显示前 $COUNT$ 个页面。",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "enterAddress": {
+    "message": "请输入网址，例如 example.com。"
+  },
+  "chooseImage": {
+    "message": "请选择一个图片文件。"
+  },
+  "fileEmpty": {
+    "message": "该文件为空。"
+  },
+  "imageTooBig": {
+    "message": "该图片超过 30 MB。"
+  },
+  "addMedia": {
+    "message": "添加图片或视频"
+  },
+  "mediaType": {
+    "message": "请使用 JPEG、PNG、GIF 或 WebP 图片，或 MP4、MOV 或 WebM 视频。"
+  },
+  "videoTooBig": {
+    "message": "该视频超过 400 MB。"
+  },
+  "videoTooLong": {
+    "message": "该视频长于 1 分钟。"
+  },
+  "videoTooLarge": {
+    "message": "该视频大于 4K。"
+  },
+  "videoCantPlay": {
+    "message": "Chrome 无法播放该视频。请另存为 MP4 后重试。"
+  },
+  "slideMissing": {
+    "message": "此幻灯片没有图片。"
+  },
+  "slideAgain": {
+    "message": "请在高级选项中重新添加此文件。"
+  },
+  "paused": {
+    "message": "已暂停"
+  },
+  "controlPrev": {
+    "message": "上一页"
+  },
+  "controlNext": {
+    "message": "下一页"
+  },
+  "controlHold": {
+    "message": "暂停"
+  },
+  "controlPlay": {
+    "message": "播放"
+  },
+  "working": {
+    "message": "处理中..."
+  },
+  "helpSwitchingIntro": {
+    "message": "每个标签页在屏幕上停留多久，以及标签页之间的切换效果。"
+  },
+  "helpSwitchingSeconds": {
+    "message": "1 到 3600。移动鼠标或按下按键会暂停轮换 3 秒。然后当前标签页重新开始完整计时。"
+  },
+  "helpSwitchingTransition": {
+    "message": "“无”是瞬间切换。其他选项会为切换添加动画。过渡效果最适合仪表板、图片、视频和静止的网页。内容不断变化的重网页可能会闪烁。这类页面请选择 无。在 Chrome 自身的页面（例如新标签页）上，切换始终是瞬间的。"
+  },
+  "helpSwitchingLength": {
+    "message": "1 到 10 秒，以 0.5 秒为步长。选择“无”时呈灰色。"
+  },
+  "helpSwitchingReload": {
+    "message": "在后台重新加载刚离开的标签页，使其返回时是最新的。使用过渡效果时始终如此，因为隐藏的标签页否则会闪现过渡的最后一帧。"
+  },
+  "helpTransitionIntro": {
+    "message": "从一个标签页切换到下一个标签页的效果。"
+  },
+  "helpTransitionNone": {
+    "message": "无动画的瞬间切换。下方预览从你选择的效果开始；选择“无”或“随机”时从对开门开始。"
+  },
+  "helpPopupNone": {
+    "message": "无动画的瞬间切换。"
+  },
+  "helpResistIntro": {
+    "message": "适用于人可以接触到的屏幕，例如大堂或柜台。"
+  },
+  "helpResistWhatTitle": {
+    "message": "作用"
+  },
+  "helpResistWhat": {
+    "message": "通常任何鼠标移动都会暂停轮换 3 秒。开启后，需要在 2 秒内多次移动，因此碰撞或有人经过不会有任何影响。"
+  },
+  "helpResistChangeTitle": {
+    "message": "需要更改设置时"
+  },
+  "helpResistChange": {
+    "message": "平稳地移动鼠标一会儿。轮换会暂停，只要你持续移动就保持暂停。然后像平常一样使用页面。"
+  },
+  "helpResistCursorTitle": {
+    "message": "隐藏的光标"
+  },
+  "helpResistCursor": {
+    "message": "开启“隐藏光标”时，单次碰撞后指针仍保持隐藏。暂停开始时它会重新出现。"
+  },
+  "helpRandomIntro": {
+    "message": "随机可以选择的效果。此列表仅在选择“随机”时显示。"
+  },
+  "helpRandomHowTitle": {
+    "message": "选择方式"
+  },
+  "helpRandomHow": {
+    "message": "每个勾选的效果在所有已勾选效果都播放过一次之前，最多可以播放两次。然后开始新一轮。如果还有其他选项，同一效果不会连续播放两次。"
+  },
+  "helpRandomOneTitle": {
+    "message": "至少一项"
+  },
+  "helpRandomOne": {
+    "message": "随机需要至少一个效果，因此最后一个方框不能取消勾选。选择“无”时只会保留对开门被勾选，除非某个效果已经是唯一勾选的效果。"
+  },
+  "helpDisplayIntro": {
+    "message": "轮换期间屏幕的行为。"
+  },
+  "helpDisplayAwake": {
+    "message": "轮换开启时，防止屏幕进入睡眠。"
+  },
+  "helpDisplayFull": {
+    "message": "在你按下“开始”时，或浏览器启动时由“启动时开始”启动轮换时，将窗口设为全屏。 画面暂停时如果退出了全屏，播放会把它恢复。"
+  },
+  "helpDisplayStartup": {
+    "message": "Chrome 打开时，轮换会在当前有焦点的窗口中开始。先应用你最后保存或加载的预设。没有预设时，使用这台电脑上已有的设置开始。适用于因更新而重启的大堂和 NOC 屏幕。"
+  },
+  "helpDisplayCursor": {
+    "message": "轮换期间隐藏页面上的指针，直到你移动鼠标或按下按键。仅在全屏窗口中有效。"
+  },
+  "helpDisplayWhite": {
+    "message": "图片或视频后方的颜色，Flip 和 Cube 切换的空隙也是这个颜色。也可以输入自定义颜色，例如 #3a7d8c。默认是黑色。窗口和全屏使用同一种颜色。"
+  },
+  "helpPopupImageBg": {
+    "message": "图片或视频后方的颜色，Flip 和 Cube 切换的空隙也是这个颜色。"
+  },
+  "helpDisplayMute": {
+    "message": "轮换开启时，将轮换窗口中的所有标签页静音，包括之后打开的标签页。“停止”会取消此设置所静音的标签页。你自己静音的标签页保持静音。"
+  },
+  "helpTabsIntro": {
+    "message": "选择此屏幕显示的页面，以及每个页面显示的时长。"
+  },
+  "helpTabsListTitle": {
+    "message": "列表"
+  },
+  "helpTabsList": {
+    "message": "最初是当前打开的网页。在你更改列表之前，轮换会使用窗口中的所有标签页。之后，它只使用这些页面，并按此顺序进行；轮换开启时，关闭的页面会重新打开。"
+  },
+  "helpTabsOrderTitle": {
+    "message": "顺序"
+  },
+  "helpTabsOrder": {
+    "message": "拖动某一行左侧的圆点，可将该页面上移或下移。选中圆点后，上下方向键也可以移动它。轮换按从上到下的顺序进行，然后重新开始。浏览器中的标签页会同步移动。双击编号，或选中编号后按 Enter，可输入新位置。"
+  },
+  "helpTabsTimeTitle": {
+    "message": "时间"
+  },
+  "helpTabsTime": {
+    "message": "留空的时间使用上面的秒数。输入数字可让该页面显示不同的时长。地址相同的页面共用一行。"
+  },
+  "zoomFor": {
+    "message": "$TITLE$ 的缩放，$PERCENT$",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      },
+      "percent": {
+        "content": "$2"
+      }
+    }
+  },
+  "zoomDefault": {
+    "message": "使用默认"
+  },
+  "zoomNote": {
+    "message": "只在这个窗口正在切换时生效。Chrome 为该网站记住的缩放不会改变。"
+  },
+  "zoomMedia": {
+    "message": "图片和视频会按屏幕大小显示。"
+  },
+  "helpTabsZoomTitle": {
+    "message": "缩放"
+  },
+  "helpTabsZoom": {
+    "message": "选择“为每个页面设置缩放”即可按页面设置缩放。100% 保持 Chrome 自己的缩放。同一网站上的两个页面可以用不同比例。（Chrome 本身做不到这一点）Chrome 为该网站记住的缩放不会改变。"
+  },
+  "guideZoom": {
+    "message": "勾选“为每个页面设置缩放”后，每一行会显示缩放按钮。取消勾选会保留已保存的比例，并在再次勾选之前使用 Chrome 自己的缩放。一行上的缩放按钮决定切换时这个页面显示多大。100% 保持 Chrome 自己的缩放。同一网站上的两个页面可以用不同比例。停止后每个页面都会恢复。图片和视频没有缩放按钮，因为它们会按屏幕大小显示。"
+  },
+  "helpTabsAddTitle": {
+    "message": "添加和移除"
+  },
+  "helpTabsAdd": {
+    "message": "“添加”接受网址。图片按钮可添加图片（JPEG、PNG、GIF 或 WebP，每个最大 30 MB）或视频（MP4、MOV 或 WebM，最长 1 分钟、最大 400 MB、不超过 4K）。副本保存在这台电脑上。同名文件共用一行，显示最后选择的那个。“移除”会删除该行并关闭其标签页。 双击一行上的地址即可更改。 图片或视频那一行上的图片按钮会替换该文件，文件正常时也可以。"
+  },
+  "helpTabsImageTitle": {
+    "message": "图片的显示方式"
+  },
+  "helpTabsImage": {
+    "message": "比窗口大的图片会缩小到能放下为止，无论是否全屏。较小的图片保持原始大小并居中。宽图片上下会显示背景颜色，高图片左右会显示背景颜色。"
+  },
+  "helpTabsSavedTitle": {
+    "message": "保存的内容"
+  },
+  "helpTabsSaved": {
+    "message": "第一次包含网址的更改会先询问，然后才保存该地址。地址和图片文件名只保存在这台电脑上，绝不发送到任何地方。移除扩展程序会删除它们。不会删除图片文件本身。移除扩展程序也会删除图片和视频的副本。"
+  },
+  "helpHoursIntro": {
+    "message": "仅在设定时段内运行，例如大堂屏幕的营业时间。"
+  },
+  "helpHoursOutsideTitle": {
+    "message": "非运行时段"
+  },
+  "helpHoursOutside": {
+    "message": "屏幕会淡出为黑色，轮换停止。Chrome 无法关闭显示器，因此会显示黑屏。"
+  },
+  "helpHoursDayTitle": {
+    "message": "每天"
+  },
+  "helpHoursDay": {
+    "message": "每一天都有自己的开关和时间，例如较短的周六和休息的周日。关闭的那一天保持关闭。"
+  },
+  "helpHoursMidnightTitle": {
+    "message": "跨过午夜"
+  },
+  "helpHoursMidnight": {
+    "message": "结束时间必须晚于开始时间。将结束设为 00:00 表示直到午夜，下一天从 00:00 开始即可继续。两者都是 00:00 表示整天。08:00 到 08:00 不是有效时段。"
+  },
+  "helpHoursWorkTitle": {
+    "message": "操作电脑时"
+  },
+  "helpHoursWork": {
+    "message": "移动鼠标或按下按键，页面就会回来。开启“抵抗鼠标误触”后，需要平稳的移动，而不是一次碰撞。轮换保持关闭。60 秒没有任何输入后，屏幕会再次变黑。"
+  },
+  "helpHoursBeginTitle": {
+    "message": "时段开始时"
+  },
+  "helpHoursBegin": {
+    "message": "所有标签页重新加载，屏幕淡入，轮换恢复。"
+  },
+  "helpPresetsIntro": {
+    "message": "保存此页面每项设置的命名副本。"
+  },
+  "helpPresetsSavedTitle": {
+    "message": "保存的内容"
+  },
+  "helpPresetsSaved": {
+    "message": "秒数、过渡效果及其时长、随机勾选列表、显示、运行时段，以及带时间的已保存标签页列表。不会记住轮换是否开启，或它在哪个窗口中运行。每行的静音和缩放也会保存。"
+  },
+  "helpPresetsActionsTitle": {
+    "message": "保存、加载、删除"
+  },
+  "helpPresetsActions": {
+    "message": "“保存预设”按当前设置保存。使用相同名称保存会替换该预设。“加载”会应用它。“删除”会移除预设，当前设置保持不变。 选择无，然后选择加载，即可清除启动时使用的预设。"
+  },
+  "helpPresetsFileTitle": {
+    "message": "预设文件"
+  },
+  "helpPresetsFile": {
+    "message": "“保存到文件”会把这些设置下载为以你输入或选择的预设名称命名的 YAML 文件。“从文件加载”会读取你选择的文件，应用它，并以文件中的名称将其保存到预设列表，因此重启后仍然存在。没有名称的预设使用文件名。同名预设会被替换。你已保存的文件在移除扩展程序后仍保留在你放置的位置。包含页面地址的文件会在保存第一个地址前先询问。"
+  },
+  "helpPresetsWhereTitle": {
+    "message": "保存位置"
+  },
+  "helpPresetsWhere": {
+    "message": "预设只保存在这台电脑上，绝不发送到任何地方。你最后保存或加载的预设会被“浏览器启动时开始”使用。包含页面地址的预设与“标签页”一样，会在保存第一个地址前先询问。"
+  },
+  "missingTitle": {
+    "message": "有些文件已不在这台电脑上"
+  },
+  "missingIntro": {
+    "message": "预设仍会加载。屏幕会跳过这些文件，直到你重新添加。"
+  },
+  "missingProceed": {
+    "message": "继续"
+  },
+  "tabFileMissing": {
+    "message": "文件缺失。重新添加前会跳过。"
+  },
+  "guideAdvPresetsMissing": {
+    "message": "如果该预设中的图片或视频已不在这台电脑上，加载会列出文件名。继续会加载预设。该行会被标出，屏幕会跳过该文件，直到你重新添加。该行上的图片按钮，或*添加*旁边的那个，会把你选择的文件复制到这个位置。"
+  },
+  "guideLimitsHealTitle": {
+    "message": "自行恢复"
+  },
+  "guideLimitsHealPages": {
+    "message": "打不开的页面会被跳过，并且那一行会被标出。屏幕会再试，页面打开后就会显示。"
+  },
+  "guideLimitsHealFiles": {
+    "message": "图片或视频在添加时会被复制，屏幕一直使用那份副本。放映时删掉原文件不会改变放映。如果缓存的副本不见了，那一页会被跳过，并且那一行会被标出。用该行上的图片按钮，或*添加*旁边的那个，来恢复损坏的图片或视频。"
+  },
+  "guideLimitsUpgradeTitle": {
+    "message": "何时换用别的工具"
+  },
+  "guideLimitsUpgrade": {
+    "message": "这个扩展在一台电脑的一个 Chrome 窗口里运行。它不能在一处管理一组屏幕，不保留日志，也不发送警报。它适合仪表板墙、门厅或休息室，以及简单的图片菜单：页面保持登录在那台机器上，图片留在那台电脑上，营业时间和一个预设就够这一块屏幕使用。需要远程监控和日志记录，或集中管理的屏幕，需要别的工具。"
+  },
+  "replaceFile": {
+    "message": "替换 $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "editAddress": {
+    "message": "双击以更改此地址。"
+  },
+  "addressOnList": {
+    "message": "该地址已在列表中。"
+  },
+  "usingEvery": {
+    "message": "正在使用所有打开的标签页。未保存任何内容。"
+  },
+  "accessTitle": {
+    "message": "还差一步"
+  },
+  "accessWhy": {
+    "message": "要添加切换效果，并在您移动鼠标时暂停，需要您在 Chrome 中同意。请在下一个窗口中点击“允许”。"
+  },
+  "accessPrivate": {
+    "message": "任何内容都不会离开您的电脑。"
+  },
+  "accessContinue": {
+    "message": "继续"
+  },
+  "accessLater": {
+    "message": "暂不"
+  }
+}

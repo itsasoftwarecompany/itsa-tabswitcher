@@ -1,0 +1,1234 @@
+{
+  "extName": {
+    "message": "Itsa Tab Switcher"
+  },
+  "extDesc": {
+    "message": "Menggilir tab satu jendela Chrome dengan timer, dengan transisi dan jam operasi. Untuk dinding NOC, lobi, dan layar kios."
+  },
+  "optionsTitle": {
+    "message": "Opsi lanjutan - Itsa Tab Switcher"
+  },
+  "seconds": {
+    "message": "Detik"
+  },
+  "oneSecondMore": {
+    "message": "Tambah satu detik"
+  },
+  "oneSecondLess": {
+    "message": "Kurangi satu detik"
+  },
+  "transition": {
+    "message": "Transisi"
+  },
+  "transitionLength": {
+    "message": "Lama transisi"
+  },
+  "halfSecondMore": {
+    "message": "Tambah setengah detik"
+  },
+  "halfSecondLess": {
+    "message": "Kurangi setengah detik"
+  },
+  "keepAwake": {
+    "message": "Jaga layar tetap menyala"
+  },
+  "fullscreenOnStart": {
+    "message": "Layar penuh saat mulai"
+  },
+  "hideCursor": {
+    "message": "Sembunyikan kursor"
+  },
+  "whiteImageBg": {
+    "message": "Latar putih di belakang gambar dan video."
+  },
+  "whiteImageBgDefault": {
+    "message": "(bawaan adalah hitam)"
+  },
+  "imageBg": {
+    "message": "Warna latar"
+  },
+  "bgCustom": {
+    "message": "Sendiri"
+  },
+  "bgCustomCode": {
+    "message": "Kode warna"
+  },
+  "bgCustomInvalid": {
+    "message": "Ketik warna seperti #3a7d8c."
+  },
+  "bg_black": {
+    "message": "Hitam"
+  },
+  "bg_charcoal": {
+    "message": "Arang"
+  },
+  "bg_dark_gray": {
+    "message": "Abu-abu tua"
+  },
+  "bg_gray": {
+    "message": "Abu-abu"
+  },
+  "bg_light_gray": {
+    "message": "Abu-abu muda"
+  },
+  "bg_white": {
+    "message": "Putih"
+  },
+  "bg_navy": {
+    "message": "Biru navy"
+  },
+  "bg_dark_blue": {
+    "message": "Biru tua"
+  },
+  "bg_teal": {
+    "message": "Hijau kebiruan"
+  },
+  "bg_forest": {
+    "message": "Hijau hutan"
+  },
+  "bg_olive": {
+    "message": "Zaitun"
+  },
+  "bg_brown": {
+    "message": "Cokelat"
+  },
+  "bg_red": {
+    "message": "Merah"
+  },
+  "bg_maroon": {
+    "message": "Merah marun"
+  },
+  "bg_plum": {
+    "message": "Ungu plum"
+  },
+  "bg_sky": {
+    "message": "Biru langit"
+  },
+  "bg_mint": {
+    "message": "Mint"
+  },
+  "bg_sage": {
+    "message": "Sage"
+  },
+  "bg_sand": {
+    "message": "Pasir"
+  },
+  "bg_cream": {
+    "message": "Krem"
+  },
+  "bg_peach": {
+    "message": "Persik"
+  },
+  "bg_rose": {
+    "message": "Merah muda"
+  },
+  "bg_lavender": {
+    "message": "Lavender"
+  },
+  "bg_steel": {
+    "message": "Biru baja"
+  },
+  "requiresFullscreen": {
+    "message": "(perlu layar penuh)"
+  },
+  "start": {
+    "message": "Mulai"
+  },
+  "stop": {
+    "message": "Berhenti"
+  },
+  "advancedOptions": {
+    "message": "Opsi lanjutan"
+  },
+  "switching": {
+    "message": "Pergantian"
+  },
+  "helpSwitching": {
+    "message": "Bantuan: Pergantian"
+  },
+  "secondsOnEach": {
+    "message": "Detik pada setiap tab"
+  },
+  "defaultSeconds": {
+    "message": "Detik bawaan"
+  },
+  "helpTransition": {
+    "message": "Bantuan: Transisi"
+  },
+  "helpImageBg": {
+    "message": "Bantuan: Warna latar"
+  },
+  "fx_none": {
+    "message": "Tidak ada"
+  },
+  "fx_random": {
+    "message": "Acak"
+  },
+  "fx_barn_doors": {
+    "message": "Pintu ganda"
+  },
+  "fx_blinds": {
+    "message": "Tirai"
+  },
+  "fx_blur_fade": {
+    "message": "Buram dan pudar"
+  },
+  "fx_clock": {
+    "message": "Jam"
+  },
+  "fx_cube": {
+    "message": "Kubus"
+  },
+  "fx_diamonds": {
+    "message": "Belah ketupat"
+  },
+  "fx_dissolve": {
+    "message": "Larut"
+  },
+  "fx_door": {
+    "message": "Pintu"
+  },
+  "fx_fade_black": {
+    "message": "Pudar lewat hitam"
+  },
+  "fx_fade_white": {
+    "message": "Pudar lewat putih"
+  },
+  "fx_fall": {
+    "message": "Jatuh"
+  },
+  "fx_flip": {
+    "message": "Balik"
+  },
+  "fx_iris": {
+    "message": "Iris"
+  },
+  "fx_pinch_whirl": {
+    "message": "Jepit dan pusaran"
+  },
+  "fx_push_left": {
+    "message": "Dorong ke kiri"
+  },
+  "fx_push_right": {
+    "message": "Dorong ke kanan"
+  },
+  "fx_push_up": {
+    "message": "Dorong ke atas"
+  },
+  "fx_shutters": {
+    "message": "Krepyak"
+  },
+  "fx_slide_left": {
+    "message": "Geser dari kiri"
+  },
+  "fx_slide_right": {
+    "message": "Geser dari kanan"
+  },
+  "fx_slide_up": {
+    "message": "Geser dari bawah"
+  },
+  "fx_slow_zoom": {
+    "message": "Zoom perlahan"
+  },
+  "fx_split": {
+    "message": "Belah"
+  },
+  "fx_squares": {
+    "message": "Kotak"
+  },
+  "fx_swipe_down": {
+    "message": "Sapu ke bawah"
+  },
+  "fx_swipe_left": {
+    "message": "Sapu ke kiri"
+  },
+  "fx_swipe_right": {
+    "message": "Sapu ke kanan"
+  },
+  "fx_swipe_up": {
+    "message": "Sapu ke atas"
+  },
+  "fx_zoom_in": {
+    "message": "Perbesar"
+  },
+  "fx_zoom_out": {
+    "message": "Perkecil"
+  },
+  "reloadLeave": {
+    "message": "Muat ulang setiap tab setelah ditinggalkan"
+  },
+  "reloadHintOn": {
+    "message": "(halaman tetap baru)"
+  },
+  "reloadHintOff": {
+    "message": "(aktif secara bawaan bersama transisi)"
+  },
+  "resistMouse": {
+    "message": "Abaikan gerakan mouse yang tidak disengaja"
+  },
+  "helpResist": {
+    "message": "Bantuan: Abaikan gerakan mouse yang tidak disengaja"
+  },
+  "randomHeading": {
+    "message": "Acak memilih dari"
+  },
+  "randomAtLeast": {
+    "message": "(paling sedikit satu)"
+  },
+  "helpRandom": {
+    "message": "Bantuan: Acak memilih dari"
+  },
+  "poolAll": {
+    "message": "Semua"
+  },
+  "poolNone": {
+    "message": "Tidak ada"
+  },
+  "display": {
+    "message": "Layar"
+  },
+  "helpDisplay": {
+    "message": "Bantuan: Layar"
+  },
+  "startOnStartup": {
+    "message": "Mulai saat browser dibuka"
+  },
+  "muteWindow": {
+    "message": "Bisukan jendela"
+  },
+  "tabs": {
+    "message": "Tab"
+  },
+  "helpTabs": {
+    "message": "Bantuan: Tab"
+  },
+  "tabHintOpen": {
+    "message": "Ini halaman web yang terbuka sekarang. Seret titik, atau klik dua kali sebuah angka, untuk mengubah urutan. Waktu yang kosong memakai detik di atas. Mengubah daftar ini menyimpannya, dan pergantian lalu hanya memakai halaman ini. Klik dua kali sebuah alamat untuk mengubahnya."
+  },
+  "tabHintSaved": {
+    "message": "Pergantian hanya memakai halaman ini, dalam urutan ini. Seret titik, atau klik dua kali sebuah angka, untuk mengubah urutan. Menutup tab akan menghapus halaman itu. Waktu yang kosong memakai detik di atas. Klik dua kali sebuah alamat untuk mengubahnya."
+  },
+  "tabPageOf": {
+    "message": "$PAGE$ dari $COUNT$",
+    "placeholders": {
+      "page": {
+        "content": "$1"
+      },
+      "count": {
+        "content": "$2"
+      }
+    }
+  },
+  "tabPagePrev": {
+    "message": "Sebelumnya"
+  },
+  "tabPageNext": {
+    "message": "Berikutnya"
+  },
+  "consentTitle": {
+    "message": "Simpan alamat halaman ini di komputer ini?"
+  },
+  "consentBody": {
+    "message": "Agar halaman ini bisa dibuka lagi setelah Chrome dimulai ulang atau diperbarui, Itsa Tab Switcher menyimpan setiap alamat di daftar ini."
+  },
+  "consentNoQuery": {
+    "message": "Tanpa bagian setelah tanda tanya"
+  },
+  "consentStays": {
+    "message": "Tetap di komputer ini dan tidak pernah dikirim ke mana pun"
+  },
+  "consentClear": {
+    "message": "Gunakan setiap tab yang terbuka menghapus daftar di layar. Hapus, di bagian Preset, menghapus satu konfigurasi tersimpan. Menghapus ekstensi menghapus keduanya"
+  },
+  "consentFile": {
+    "message": "Simpan ke file mengunduh salinan. Ekstensi tidak mengirim file itu, dan menghapus ekstensi tidak menghapusnya"
+  },
+  "allow": {
+    "message": "Izinkan"
+  },
+  "cancel": {
+    "message": "Batal"
+  },
+  "pageAddress": {
+    "message": "Alamat halaman"
+  },
+  "add": {
+    "message": "Tambah"
+  },
+  "addImage": {
+    "message": "Tambah gambar"
+  },
+  "useEveryTab": {
+    "message": "Gunakan setiap tab yang terbuka"
+  },
+  "hoursTitle": {
+    "message": "Jam operasi"
+  },
+  "helpHours": {
+    "message": "Bantuan: Jam operasi"
+  },
+  "hoursOnly": {
+    "message": "Jalankan hanya pada jam yang ditentukan"
+  },
+  "hoursHint": {
+    "message": "Waktu selesai harus lebih lambat dari waktu mulai. Keduanya 00:00 berarti seharian. Untuk melewati tengah malam, akhiri satu hari pada 00:00 dan mulai hari berikutnya pada 00:00."
+  },
+  "hoursOrder": {
+    "message": "Waktu selesai harus lebih lambat dari waktu mulai. Untuk seharian, atur keduanya ke 00:00. Untuk melewati tengah malam, akhiri hari ini pada 00:00 dan mulai hari berikutnya pada 00:00."
+  },
+  "endLater": {
+    "message": "Selesai harus lebih lambat dari mulai. Untuk seharian, atur keduanya ke 00:00."
+  },
+  "allDay": {
+    "message": "Seharian"
+  },
+  "untilMidnight": {
+    "message": "Sampai tengah malam"
+  },
+  "hoursTo": {
+    "message": "sampai"
+  },
+  "dayFrom": {
+    "message": "$NAME$ dari",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "dayTo": {
+    "message": "$NAME$ sampai",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "minutesLater": {
+    "message": "$LABEL$: 15 menit lebih lambat",
+    "placeholders": {
+      "label": {
+        "content": "$1"
+      }
+    }
+  },
+  "minutesEarlier": {
+    "message": "$LABEL$: 15 menit lebih awal",
+    "placeholders": {
+      "label": {
+        "content": "$1"
+      }
+    }
+  },
+  "presets": {
+    "message": "Preset"
+  },
+  "helpPresets": {
+    "message": "Bantuan: Preset"
+  },
+  "presetsHint": {
+    "message": "Simpan setiap pengaturan di halaman ini dengan sebuah nama, lalu muat nanti. Preset tetap di komputer ini. Simpan ke file mengunduh preset yang diberi nama, atau nama yang Anda ketik, sebagai file YAML. Muat dari file menerapkannya dan menambahkannya ke daftar."
+  },
+  "presetNamePh": {
+    "message": "Nama preset"
+  },
+  "presetName": {
+    "message": "Nama preset"
+  },
+  "savePreset": {
+    "message": "Simpan preset"
+  },
+  "savedPresets": {
+    "message": "Preset tersimpan"
+  },
+  "load": {
+    "message": "Muat"
+  },
+  "delete": {
+    "message": "Hapus"
+  },
+  "saveToFile": {
+    "message": "Simpan ke file"
+  },
+  "loadFromFile": {
+    "message": "Muat dari file"
+  },
+  "about": {
+    "message": "Tentang"
+  },
+  "aboutBody": {
+    "message": "Transisi untuk halaman yang diam, seperti dasbor dan papan informasi. Halaman yang bergerak, atau yang tampilannya berubah setelah dimuat ulang, bisa berkedip. Jika transisi dipilih, setiap tab dimuat ulang setelah Anda meninggalkannya. Menggerakkan mouse atau menekan tombol menjeda pergantian selama 3 detik."
+  },
+  "guideTitle": {
+    "message": "Cara memakai Itsa Tab Switcher"
+  },
+  "guideTocTitle": {
+    "message": "Daftar isi"
+  },
+  "guideQuickTitle": {
+    "message": "Panduan cepat"
+  },
+  "guideStartingTitle": {
+    "message": "Saat mulai"
+  },
+  "guideLead": {
+    "message": "Itsa Tab Switcher menampilkan halaman dalam satu jendela Chrome, satu per satu. Pakai untuk dinding dasbor, lobi atau ruang istirahat, atau menu gambar yang sederhana."
+  },
+  "guideStartTitle": {
+    "message": "Jalankan"
+  },
+  "guideStep1": {
+    "message": "Buka halaman yang harus ditampilkan layar ini, dan masuk ke masing-masing."
+  },
+  "guideStep2": {
+    "message": "Klik ikon Itsa Tab Switcher."
+  },
+  "guideStep3": {
+    "message": "Atur *Detik*. 10 adalah awal yang baik."
+  },
+  "guideStep4": {
+    "message": "Nyalakan *Jaga layar tetap menyala* agar layar tidak tidur."
+  },
+  "guideStep5": {
+    "message": "Untuk dinding atau lobi, nyalakan juga *Layar penuh saat mulai* dan *Sembunyikan kursor*."
+  },
+  "guideStep6": {
+    "message": "Klik *Mulai*. Ikon menampilkan ON hijau. Klik ikon lagi, lalu klik *Berhenti* setelah selesai. Saat pertama kali Anda mengklik *Mulai*, catatan singkat menjelaskan akses yang akan diminta Chrome berikutnya. Pilih *Lanjutkan*, lalu *Izinkan* di Chrome."
+  },
+  "guideAccess": {
+    "message": "Tanpa akses ini, Itsa Tab Switcher tidak bisa mengganti tab. Jika Anda memilih *Nanti saja* atau menolak di Chrome, tidak ada yang dimulai, dan *Mulai* berikutnya akan bertanya lagi. Ekstensi hanya memakai akses ini pada halaman di jendela yang bergiliran, dan tidak ada yang dikirim keluar dari komputer ini."
+  },
+  "guidePause": {
+    "message": "Gerakkan mouse atau tekan tombol, dan layar berhenti 3 detik, supaya seseorang dapat memakai komputer. Selama kamu memakai komputer, layar tetap berhenti. Setelah selesai, biarkan mouse dan keyboard, lalu layar lanjut di halaman yang sedang tampil."
+  },
+  "guideControls": {
+    "message": "Selagi layar dijeda, kanan bawah menampilkan Sebelumnya, Berikutnya, Jeda, dan Putar. Jeda menahan halaman ini sampai Putar. Sebelumnya dan Berikutnya meloncat satu halaman, tanpa animasi, dan tetap terjeda."
+  },
+  "guideTransition": {
+    "message": "*Transisi* adalah gerakan di antara halaman. Transisi paling cocok untuk halaman statis, dasbor, gambar, dan video. Jika ada halaman dengan konten dinamis, biarkan pada *Tidak ada* untuk pergantian langsung."
+  },
+  "guidePagesTitle": {
+    "message": "Pilih halamannya"
+  },
+  "guidePagesBody": {
+    "message": "Sampai Anda mengubah daftar, 60 tab pertama di jendela mendapat giliran. Buka *Opsi lanjutan*, tautan di bawah *Mulai*, bila layar harus menampilkan daftar tetap."
+  },
+  "guidePagesEdit": {
+    "message": "Tambah halaman, hapus satu, seret baris, atau klik dua kali angkanya dan ketik tempat baru. Biarkan waktu kosong untuk memakai *Detik*. Ketik angka agar halaman itu tampil dengan waktu lain. Klik dua kali sebuah alamat untuk mengubahnya."
+  },
+  "guidePagesAllow": {
+    "message": "Saat pertama kali Anda menyimpan alamat halaman, pilih *Izinkan*. Daftar tetap di komputer ini."
+  },
+  "guidePictures": {
+    "message": "Tombol gambar di samping *Tambah* menambahkan satu gambar atau lebih (JPEG, PNG, GIF, atau WebP) atau video (MP4, MOV, atau WebM). Setiap file punya barisnya sendiri. Gambar besar mengecil sampai muat di layar. Gambar kecil tetap ukurannya. Video diputar dari awal dan tidak berulang."
+  },
+  "guideReload": {
+    "message": "Untuk dasbor yang harus tetap baru, nyalakan *Muat ulang setiap tab setelah ditinggalkan*."
+  },
+  "guideLeaveTitle": {
+    "message": "Biarkan berjalan"
+  },
+  "guideStartup": {
+    "message": "*Mulai saat browser dibuka*, di *Opsi lanjutan*, menjalankan layar lagi saat Chrome terbuka. Simpan preset setelah layar sesuai keinginan Anda. Itulah yang dipakai saat mulai."
+  },
+  "guideHours": {
+    "message": "*Jalankan hanya pada jam yang ditentukan* menghitamkan layar di luar jam itu dan mengembalikannya saat jam dimulai."
+  },
+  "guideSound": {
+    "message": "*Bisukan jendela* jika suatu halaman bersuara. Speaker pada baris hanya membisukan halaman itu. Gambar tidak punya speaker, karena senyap. Video tetap memilikinya."
+  },
+  "guideResist": {
+    "message": "Jika orang dapat menjangkau layar, nyalakan *Abaikan gerakan mouse yang tidak disengaja* agar sentuhan tidak menghentikannya."
+  },
+  "guideFailed": {
+    "message": "Jika sebuah halaman tidak termuat, misalnya karena jaringan mati, layar melewatinya dan menampilkan halaman berikutnya. Halaman itu dicoba lagi dari waktu ke waktu dan dikembalikan begitu termuat. Halaman yang dilewati ditandai di daftar pada *Opsi lanjutan*."
+  },
+  "guideStartingPass": {
+    "message": "Saat Anda mengklik *Mulai* dengan *Transisi* selain *Tidak ada*, layar menampilkan setiap halaman sekali dan kembali ke halaman tempat Anda mulai. Sudut halaman menampilkan “Bekerja...” selama itu. Setelah itu halaman mulai bergiliran. Dengan *Tidak ada*, halaman langsung bergiliran."
+  },
+  "guideStartingStill": {
+    "message": "*Transisi* untuk halaman yang diam, seperti dasbor dan menu. Halaman yang bergerak, atau yang tampilannya berubah setelah dimuat ulang, bisa berkedip. Transisi apa pun selain *Tidak ada* memuat ulang halaman setelah Anda meninggalkannya. *Tidak ada* membiarkan halaman, kecuali *Muat ulang setiap tab setelah ditinggalkan* menyala."
+  },
+  "guideAdvOwn": {
+    "message": "Halaman *Opsi lanjutan* tidak pernah mendapat giliran, jadi Anda dapat membiarkannya terbuka dan mengubah pengaturan bila perlu."
+  },
+  "guideAdvSwitch": {
+    "message": "*Pergantian* adalah berapa lama setiap halaman tinggal, dan seperti apa pergantian ke halaman berikutnya."
+  },
+  "guideAdvSeconds": {
+    "message": "*Detik pada setiap tab* adalah waktu untuk setiap halaman. Baris di *Tab* dapat memberi satu halaman waktunya sendiri."
+  },
+  "guideAdvTransition": {
+    "message": "*Transisi* adalah gerakan di antara halaman. *Tidak ada* adalah pergantian langsung. *Acak* memakai efek yang Anda centang di *Acak memilih dari*. Centang sedikitnya satu. ? di samping *Transisi* dapat memutar pratinjau."
+  },
+  "guideAdvLength": {
+    "message": "*Lama transisi* adalah berapa lama gerakan itu. Kolom tetap abu-abu selama *Tidak ada* dipilih."
+  },
+  "guideAdvReload": {
+    "message": "*Muat ulang setiap tab setelah ditinggalkan* memuat ulang halaman setelah layar berpindah, agar dasbor tetap baru. Jika transisi dipilih, halaman memang sudah dimuat ulang dengan cara ini."
+  },
+  "guideAdvResist": {
+    "message": "*Abaikan gerakan mouse yang tidak disengaja* untuk layar yang dapat dijangkau orang. Sentuhan tidak menghentikan layar. Menekan tombol tetap menghentikannya."
+  },
+  "guideAdvDisplay": {
+    "message": "*Layar* adalah apa yang dilakukan layar saat berjalan. Kotak yang sama ada di menu ikon, kecuali *Mulai saat browser dibuka* dan *Bisukan jendela*, yang hanya ada di sini."
+  },
+  "guideAdvAwake": {
+    "message": "*Jaga layar tetap menyala* menahan layar agar tidak tidur."
+  },
+  "guideAdvFull": {
+    "message": "*Layar penuh saat mulai* mengisi layar saat Anda menekan *Mulai*, dan saat layar mulai bersama Chrome. Jika Anda keluar dari layar penuh saat layar dijeda, *Putar* mengembalikannya."
+  },
+  "guideAdvStartup": {
+    "message": "*Mulai saat browser dibuka* menjalankan layar saat Chrome terbuka. Ia memakai preset yang terakhir Anda simpan atau muat. Simpan preset lagi setelah Anda mengubah sesuatu."
+  },
+  "guideAdvCursor": {
+    "message": "*Sembunyikan kursor* menyembunyikan penunjuk sampai seseorang menggerakkan mouse atau menekan tombol. Ini hanya bekerja di layar penuh."
+  },
+  "guideAdvWhite": {
+    "message": "*Warna latar* adalah warna di belakang gambar atau video, dan celah transisi Flip dan Cube. Tombol menampilkan warna saat ini; klik tombol itu untuk mengubah warna. Warna sendiri dapat diketik, misalnya #3a7d8c. Hitam adalah bawaan."
+  },
+  "guideAdvMute": {
+    "message": "*Bisukan jendela* membisukan setiap halaman saat layar berjalan. *Berhenti* mengembalikan suara. Halaman yang Anda bisukan sendiri tetap senyap."
+  },
+  "guideAdvTabs": {
+    "message": "*Tab* adalah daftar halaman yang ditampilkan layar."
+  },
+  "guideAdvTabsList": {
+    "message": "Sampai Anda mengubah daftar, 60 tab terbuka pertama mendapat giliran. Tambah halaman, hapus satu, seret baris, atau klik dua kali angkanya dan ketik tempat baru, dan daftar tersimpan. Pertama kali, pilih *Izinkan*. Daftar tetap di komputer ini. Alamat yang tersimpan tidak menyertakan apa pun setelah tanda tanya. Klik dua kali sebuah alamat untuk mengubahnya."
+  },
+  "guideAdvTabsTime": {
+    "message": "Biarkan waktu sebuah baris kosong untuk memakai detik di atas. Ketik angka agar halaman itu tampil dengan waktu lain."
+  },
+  "guideAdvTabsImage": {
+    "message": "Tombol gambar di samping *Tambah* menambahkan satu gambar atau lebih (JPEG, PNG, GIF, atau WebP) atau video (MP4, MOV, atau WebM). Setiap file punya barisnya sendiri. Gambar besar mengecil sampai muat. Gambar kecil tetap ukurannya. Video diputar dari awal dan tidak berulang. Tombol gambar di baris itu, atau yang di samping *Tambah*, menyalin berkas yang Anda pilih ke tempatnya. Tombol gambar pada baris gambar atau video mengganti berkas itu, baik rusak maupun tidak."
+  },
+  "guideAdvTabsSound": {
+    "message": "Speaker pada baris membisukan halaman itu. *Bisukan jendela* menampilkan setiap baris sebagai dibisukan. Menyalakan satu baris lagi mematikan *Bisukan jendela* dan membiarkan baris lain tetap bisu. Gambar tidak punya kontrol audio, karena senyap."
+  },
+  "guideAdvTabsReset": {
+    "message": "*Gunakan setiap tab yang terbuka* menghapus daftar dan kembali ke apa yang terbuka. Ini tidak menghapus preset."
+  },
+  "guideAdvHours": {
+    "message": "Pakai *Jam operasi* bila layar hanya boleh berjalan sebagian hari."
+  },
+  "guideAdvHoursOn": {
+    "message": "Centang *Jalankan hanya pada jam yang ditentukan*. Setiap hari punya sakelar sendiri serta awal dan akhir sendiri. Di luar jam itu layar menjadi hitam sampai jam dimulai. Layar tetap menyala, siap saat jam mulai. Saat jam mulai, setiap tab dimuat ulang dan pergantian dilanjutkan."
+  },
+  "guideAdvHoursWork": {
+    "message": "Gerakkan mouse atau tekan tombol, dan halaman kembali, supaya komputer dapat dipakai. Setelah satu menit tanpa sentuhan, layar menjadi hitam lagi. Dengan *Abaikan gerakan mouse yang tidak disengaja* aktif, satu sentakan tidak cukup."
+  },
+  "guideAdvHoursMidnight": {
+    "message": "Waktu selesai harus lebih lambat dari waktu mulai. Keduanya 00:00 berarti seharian. Untuk melewati tengah malam, akhiri satu hari pada 00:00 dan mulai hari berikutnya pada 00:00."
+  },
+  "guideAdvPresets": {
+    "message": "Preset adalah halaman ini yang disimpan dengan nama: waktu, transisi, kotak layar, jam, dan daftar halaman. Bisukan setiap baris juga disimpan."
+  },
+  "guideAdvPresetsUse": {
+    "message": "Ketik nama dan pilih *Simpan preset*. *Muat* mengembalikan pengaturan itu. *Hapus* menghapusnya dan membiarkan yang ada di layar sebagaimana adanya."
+  },
+  "guideAdvPresetsStartup": {
+    "message": "Preset yang terakhir Anda simpan atau muat adalah yang dipakai *Mulai saat browser dibuka*."
+  },
+  "guideAdvPresetsNone": {
+    "message": "Pilih *Tidak ada* lalu *Muat* untuk menghapus preset yang dipakai saat mulai."
+  },
+  "guideAdvPresetsFile": {
+    "message": "*Simpan ke file* mengunduh salinan yang dapat Anda bawa ke komputer lain. *Muat dari file* mengembalikan salinan itu. Pilih gambar dan video lagi di sana. Masuk akun tidak ikut."
+  },
+  "guideLimitsTitle": {
+    "message": "Batasan"
+  },
+  "guideLimitsImagesTitle": {
+    "message": "Gambar"
+  },
+  "guideLimitsTabs": {
+    "message": "Daftar memuat hingga 60 tab atau halaman. Gambar dan video dihitung dalam 60 itu. Jika penambahan akan melewati 60, tidak ada dari penambahan itu yang masuk ke daftar. Tanpa daftar tersimpan, layar memakai 60 tab pertama di jendela. Waktu pada satu baris bisa dari 1 detik sampai 3600 detik, yaitu satu jam. Waktu untuk setiap halaman memakai rentang yang sama."
+  },
+  "guideLimitsImages": {
+    "message": "Gambar adalah berkas JPEG, PNG, GIF, atau WebP, sampai 30 MB. Berkas yang lebih besar, kosong, atau jenis lain tidak ditambahkan. Dua berkas dengan nama yang sama menjadi satu baris."
+  },
+  "guideLimitsVideo": {
+    "message": "Video adalah berkas MP4, MOV, atau WebM. Durasi paling lama 1 menit, ukuran paling besar 400 MB, dan tidak lebih besar dari 4K. MKV dan AVI tidak diterima, karena Chrome tidak bisa memutarnya."
+  },
+  "guideLimitsVideoTime": {
+    "message": "Detik pada baris video dimulai dari durasi klip, dibulatkan ke atas ke detik berikutnya, dan tidak pernah lebih dari 60. Anda bisa menurunkan angka itu. Anda tidak bisa menaikkannya melebihi durasi klip."
+  },
+  "guideLimitsTransitionsTitle": {
+    "message": "Transisi"
+  },
+  "guideLimitsTransitions": {
+    "message": "Transisi paling cocok untuk dasbor, gambar, video, dan halaman web yang diam. Halaman web yang berat dengan isi yang terus berubah bisa berkedip. Pilih *Tidak ada* untuk halaman-halaman semacam itu."
+  },
+  "guideBackToTop": {
+    "message": "Kembali ke atas"
+  },
+  "preview": {
+    "message": "Pratinjau"
+  },
+  "transitionPreview": {
+    "message": "Pratinjau transisi"
+  },
+  "previewFrame": {
+    "message": "Pratinjau transisi"
+  },
+  "previewSelect": {
+    "message": "Transisi yang dipratinjau"
+  },
+  "play": {
+    "message": "Putar"
+  },
+  "previewLength": {
+    "message": "Diputar dengan lama transisi yang diatur di Pergantian."
+  },
+  "close": {
+    "message": "Tutup"
+  },
+  "page1": {
+    "message": "Halaman 1"
+  },
+  "page2": {
+    "message": "Halaman 2"
+  },
+  "image": {
+    "message": "Gambar"
+  },
+  "video": {
+    "message": "Video"
+  },
+  "secondsOnTitle": {
+    "message": "Detik untuk $TITLE$",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "zoomEach": {
+    "message": "Atur zoom untuk setiap halaman."
+  },
+  "secUnit": {
+    "message": "dtk"
+  },
+  "remove": {
+    "message": "Keluarkan"
+  },
+  "removeName": {
+    "message": "Keluarkan $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "muteName": {
+    "message": "Bisukan $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "unmuteName": {
+    "message": "Nyalakan suara $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "orderPlace": {
+    "message": "Posisi $TITLE$. Klik dua kali untuk mengetik tempat baru.",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "moveTitle": {
+    "message": "Pindahkan $TITLE$. Seret, atau gunakan tombol panah atas dan bawah.",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "noPresets": {
+    "message": "Belum ada preset"
+  },
+  "namePreset": {
+    "message": "Beri nama preset."
+  },
+  "updatedName": {
+    "message": "$NAME$ diperbarui.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "savedName": {
+    "message": "$NAME$ disimpan.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "loadedName": {
+    "message": "$NAME$ dimuat.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "loadedNone": {
+    "message": "Mulai akan memakai pengaturan yang sudah ada di komputer ini."
+  },
+  "savedFile": {
+    "message": "$NAME$ disimpan.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "nameBeforeFile": {
+    "message": "Beri nama preset, atau pilih salah satu, sebelum menyimpan file."
+  },
+  "fileTooLarge": {
+    "message": "File itu terlalu besar."
+  },
+  "fileNotConfig": {
+    "message": "File itu bukan konfigurasi."
+  },
+  "imported": {
+    "message": "Impor"
+  },
+  "loadedReplaced": {
+    "message": "$NAME$ dimuat. Preset dengan nama itu diganti.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "loadedListed": {
+    "message": "$NAME$ dimuat. Preset itu ada di daftar.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "deletedName": {
+    "message": "$NAME$ dihapus.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "tabsListFailed": {
+    "message": "Chrome tidak dapat menampilkan daftar tab di jendela ini."
+  },
+  "tabFailed": {
+    "message": "Halaman rusak. Dicoba lagi pada putaran berikutnya."
+  },
+  "noPagesOpen": {
+    "message": "Tidak ada halaman web yang terbuka di jendela ini."
+  },
+  "noPagesListed": {
+    "message": "Tidak ada halaman di daftar. Tambahkan di bawah."
+  },
+  "pickerFailed": {
+    "message": "Chrome tidak dapat membuka pemilih file."
+  },
+  "fileUnreadable": {
+    "message": "$NAME$ tidak dapat dibaca.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "thatFile": {
+    "message": "File itu"
+  },
+  "imageRejected": {
+    "message": "$NAME$: $PROBLEM$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "problem": {
+        "content": "$2"
+      }
+    }
+  },
+  "imageType": {
+    "message": "Gunakan gambar JPEG, PNG, GIF, atau WebP."
+  },
+  "skippedOne": {
+    "message": "1 lainnya dilewati."
+  },
+  "skippedMany": {
+    "message": "$COUNT$ lainnya dilewati.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "imagesFailed": {
+    "message": "Chrome tidak dapat membuka gambar itu."
+  },
+  "copyFailed": {
+    "message": "Chrome tidak dapat menyimpan salinannya."
+  },
+  "listAddDenied": {
+    "message": "Itu akan melebihi $COUNT$ halaman, jadi tidak ditambahkan.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "listShows": {
+    "message": "Daftar menampilkan $COUNT$ halaman pertama.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "enterAddress": {
+    "message": "Masukkan alamat web, misalnya example.com."
+  },
+  "chooseImage": {
+    "message": "Pilih file gambar."
+  },
+  "fileEmpty": {
+    "message": "File itu kosong."
+  },
+  "imageTooBig": {
+    "message": "Gambar itu melebihi 30 MB."
+  },
+  "addMedia": {
+    "message": "Tambah gambar atau video"
+  },
+  "mediaType": {
+    "message": "Gunakan gambar JPEG, PNG, GIF, atau WebP, atau video MP4, MOV, atau WebM."
+  },
+  "videoTooBig": {
+    "message": "Video itu melebihi 400 MB."
+  },
+  "videoTooLong": {
+    "message": "Video itu lebih panjang dari 1 menit."
+  },
+  "videoTooLarge": {
+    "message": "Video itu lebih besar dari 4K."
+  },
+  "videoCantPlay": {
+    "message": "Chrome tidak bisa memutar video itu. Simpan sebagai MP4 lalu coba lagi."
+  },
+  "slideMissing": {
+    "message": "Slide ini tidak punya gambar."
+  },
+  "slideAgain": {
+    "message": "Tambahkan file ini lagi di Opsi lanjutan."
+  },
+  "paused": {
+    "message": "Dijeda"
+  },
+  "controlPrev": {
+    "message": "Halaman sebelumnya"
+  },
+  "controlNext": {
+    "message": "Halaman berikutnya"
+  },
+  "controlHold": {
+    "message": "Jeda"
+  },
+  "controlPlay": {
+    "message": "Putar"
+  },
+  "working": {
+    "message": "Bekerja..."
+  },
+  "helpSwitchingIntro": {
+    "message": "Berapa lama setiap tab tetap di layar, dan bagaimana pergantian antar tab terlihat."
+  },
+  "helpSwitchingSeconds": {
+    "message": "1 sampai 3600. Menggerakkan mouse atau menekan tombol menjeda pergantian selama 3 detik. Lalu waktu penuh dimulai lagi pada tab yang sedang tampil."
+  },
+  "helpSwitchingTransition": {
+    "message": "Tidak ada adalah potongan seketika. Pilihan lain menganimasikan pergantian. Transisi paling cocok untuk dasbor, gambar, video, dan halaman web yang diam. Halaman web yang berat dengan isi yang terus berubah bisa berkedip. Pilih Tidak ada untuk halaman semacam itu. Pada halaman milik Chrome sendiri, seperti halaman tab baru, pergantian selalu berupa potongan."
+  },
+  "helpSwitchingLength": {
+    "message": "1 sampai 10 detik, dengan langkah 0,5. Menjadi abu-abu selama Tidak ada dipilih."
+  },
+  "helpSwitchingReload": {
+    "message": "Memuat ulang tab yang baru saja ditinggalkan di latar belakang, supaya isinya baru saat kembali. Dengan transisi, ini selalu terjadi, karena tab yang tersembunyi akan menampilkan sekejap bingkai terakhir transisi."
+  },
+  "helpTransitionIntro": {
+    "message": "Bagaimana pergantian dari satu tab ke tab berikutnya terlihat."
+  },
+  "helpTransitionNone": {
+    "message": "Potongan seketika, tanpa animasi. Pratinjau di bawah dimulai pada efek yang Anda pilih, atau pada Pintu ganda jika Tidak ada atau Acak dipilih."
+  },
+  "helpPopupNone": {
+    "message": "Potongan seketika, tanpa animasi."
+  },
+  "helpResistIntro": {
+    "message": "Untuk layar yang bisa dijangkau orang, seperti lobi atau meja kasir."
+  },
+  "helpResistWhatTitle": {
+    "message": "Yang dilakukan"
+  },
+  "helpResistWhat": {
+    "message": "Biasanya gerakan mouse apa pun menjeda pergantian selama 3 detik. Jika ini menyala, perlu beberapa gerakan dalam 2 detik, jadi sentuhan atau tangan yang lewat tidak berpengaruh."
+  },
+  "helpResistChangeTitle": {
+    "message": "Saat mengubah sesuatu"
+  },
+  "helpResistChange": {
+    "message": "Gerakkan mouse dengan stabil sejenak. Pergantian dijeda, dan tetap dijeda selama Anda terus menggerakkannya. Lalu gunakan halaman seperti biasa."
+  },
+  "helpResistCursorTitle": {
+    "message": "Kursor tersembunyi"
+  },
+  "helpResistCursor": {
+    "message": "Jika Sembunyikan kursor menyala, satu sentuhan membiarkan penunjuk tetap tersembunyi. Penunjuk kembali saat jeda dimulai."
+  },
+  "helpRandomIntro": {
+    "message": "Efek yang boleh dipilih Acak. Daftar ini hanya tampil selama Acak dipilih."
+  },
+  "helpRandomHowTitle": {
+    "message": "Cara memilih"
+  },
+  "helpRandomHow": {
+    "message": "Setiap efek yang dicentang bisa diputar hingga dua kali sebelum semua efek yang dicentang pernah diputar satu kali. Lalu babak baru dimulai. Efek yang sama tidak diputar dua kali berturut-turut jika masih ada pilihan lain."
+  },
+  "helpRandomOneTitle": {
+    "message": "Paling sedikit satu"
+  },
+  "helpRandomOne": {
+    "message": "Acak membutuhkan satu efek, jadi kotak terakhir tidak bisa dihapus centangnya. Tidak ada hanya menyisakan Pintu ganda yang dicentang, kecuali satu efek memang sudah menjadi satu-satunya yang dicentang."
+  },
+  "helpDisplayIntro": {
+    "message": "Bagaimana layar berperilaku selama pergantian."
+  },
+  "helpDisplayAwake": {
+    "message": "Mencegah layar tidur selama pergantian menyala."
+  },
+  "helpDisplayFull": {
+    "message": "Menjadikan jendela layar penuh saat Anda menekan Mulai, atau saat Mulai saat browser dibuka menjalankannya. Jika Anda keluar dari layar penuh saat layar dijeda, Putar mengembalikannya."
+  },
+  "helpDisplayStartup": {
+    "message": "Saat Chrome terbuka, pergantian dimulai di jendela yang sedang fokus. Preset yang terakhir disimpan atau dimuat diterapkan lebih dulu. Jika tidak ada preset, pergantian dimulai dengan pengaturan yang sudah ada di komputer ini. Berguna untuk layar lobi dan NOC yang dimulai ulang untuk pembaruan."
+  },
+  "helpDisplayCursor": {
+    "message": "Menyembunyikan penunjuk di halaman selama pergantian, sampai Anda menggerakkan mouse atau menekan tombol. Hanya bekerja di jendela layar penuh."
+  },
+  "helpDisplayWhite": {
+    "message": "Warna di belakang gambar atau video, dan celah transisi Flip dan Cube. Warna sendiri dapat diketik, misalnya #3a7d8c. Hitam adalah bawaan. Jendela dan layar penuh memakai warna yang sama."
+  },
+  "helpPopupImageBg": {
+    "message": "Warna di belakang gambar atau video, dan celah transisi Flip dan Cube."
+  },
+  "helpDisplayMute": {
+    "message": "Membisukan setiap tab di jendela pergantian selama pergantian menyala, termasuk tab yang dibuka kemudian. Berhenti menyalakan suara tab yang dibisukan oleh pengaturan ini. Tab yang Anda bisukan sendiri tetap bisu."
+  },
+  "helpTabsIntro": {
+    "message": "Pilih halaman yang ditampilkan layar ini, dan berapa lama masing-masing tetap tampil."
+  },
+  "helpTabsListTitle": {
+    "message": "Daftar"
+  },
+  "helpTabsList": {
+    "message": "Awalnya ini adalah halaman web yang terbuka sekarang. Pergantian tetap memakai setiap tab di jendela sampai Anda mengubah daftar. Setelah itu, hanya halaman ini yang dipakai, dalam urutan ini, dan halaman yang ditutup selama pergantian menyala dibuka lagi."
+  },
+  "helpTabsOrderTitle": {
+    "message": "Urutan"
+  },
+  "helpTabsOrder": {
+    "message": "Seret titik di kiri baris untuk memindahkan halaman itu ke atas atau ke bawah. Jika titik dipilih, tombol panah atas dan bawah juga memindahkannya. Pergantian mengikuti urutan ini, dari atas ke bawah, lalu mulai lagi. Tab di browser ikut berpindah. Klik dua kali angkanya, atau pilih angka itu dan tekan Enter, untuk mengetik tempat baru."
+  },
+  "helpTabsTimeTitle": {
+    "message": "Waktu"
+  },
+  "helpTabsTime": {
+    "message": "Waktu yang kosong memakai detik di atas. Ketik angka agar halaman itu tampil untuk waktu yang berbeda. Halaman dengan alamat yang sama berbagi satu baris."
+  },
+  "zoomFor": {
+    "message": "Zoom untuk $TITLE$, $PERCENT$",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      },
+      "percent": {
+        "content": "$2"
+      }
+    }
+  },
+  "zoomDefault": {
+    "message": "Gunakan bawaan"
+  },
+  "zoomNote": {
+    "message": "Hanya berlaku selagi jendela ini berganti. Zoom Chrome untuk situs tidak diubah."
+  },
+  "zoomMedia": {
+    "message": "Gambar dan video disesuaikan dengan layar."
+  },
+  "helpTabsZoomTitle": {
+    "message": "Zoom"
+  },
+  "helpTabsZoom": {
+    "message": "Pilih \"Atur zoom untuk setiap halaman\" untuk zoom per halaman. 100% membiarkannya pada zoom Chrome. Dua halaman di situs yang sama bisa berbeda ukuran. (Chrome tidak bisa melakukan ini sendiri) Zoom Chrome untuk situs tidak diubah."
+  },
+  "guideZoom": {
+    "message": "Centang *Atur zoom untuk setiap halaman* untuk menampilkan tombol zoom di setiap baris. Menghapus centang menyimpan ukuran itu dan memakai zoom Chrome sampai Anda mencentangnya lagi. Tombol zoom pada satu baris mengatur seberapa besar halaman terlihat selagi berganti. 100% membiarkan halaman pada zoom Chrome. Dua halaman di situs yang sama bisa berbeda ukuran. Berhenti mengembalikan setiap halaman. Gambar atau video tidak punya tombol zoom, karena keduanya disesuaikan dengan layar."
+  },
+  "helpTabsAddTitle": {
+    "message": "Menambah dan mengeluarkan"
+  },
+  "helpTabsAdd": {
+    "message": "Tambah menerima alamat web. Klik dua kali alamat pada sebuah baris untuk mengubahnya. Tombol gambar menambahkan gambar (JPEG, PNG, GIF, atau WebP, hingga 30 MB) atau video (MP4, MOV, atau WebM, hingga 1 menit, 400 MB, dan 4K). Salinan disimpan di komputer ini. Nama file yang sama adalah satu baris, dan yang terakhir dipilih yang tampil. Keluarkan menghapus baris itu dan menutup tabnya. Tombol gambar pada baris gambar atau video mengganti berkas itu, baik rusak maupun tidak."
+  },
+  "helpTabsImageTitle": {
+    "message": "Cara gambar ditampilkan"
+  },
+  "helpTabsImage": {
+    "message": "Gambar yang lebih besar dari jendela diperkecil sampai muat, baik layar penuh maupun tidak. Gambar yang lebih kecil tetap pada ukurannya sendiri, di tengah. Gambar yang lebar memiliki warna latar di atas dan bawah. Gambar yang tinggi memiliki warna latar di samping."
+  },
+  "helpTabsSavedTitle": {
+    "message": "Yang disimpan"
+  },
+  "helpTabsSaved": {
+    "message": "Perubahan pertama yang menyertakan alamat web bertanya sebelum alamat itu disimpan. Alamat dan nama file gambar tetap di komputer ini dan tidak pernah dikirim ke mana pun. Menghapus ekstensi menghapusnya. File gambar itu sendiri tidak dihapus. Menghapus ekstensi juga menghapus salinan gambar dan video."
+  },
+  "helpHoursIntro": {
+    "message": "Jalankan hanya pada jam yang ditentukan, seperti jam kerja untuk layar lobi."
+  },
+  "helpHoursOutsideTitle": {
+    "message": "Di luar jam"
+  },
+  "helpHoursOutside": {
+    "message": "Layar memudar menjadi hitam dan pergantian berhenti. Chrome tidak dapat mematikan monitor, jadi yang tampil adalah hitam."
+  },
+  "helpHoursDayTitle": {
+    "message": "Setiap hari"
+  },
+  "helpHoursDay": {
+    "message": "Setiap hari punya sakelar dan waktunya sendiri, seperti Sabtu yang pendek dan Minggu yang tutup. Hari yang dimatikan tetap mati."
+  },
+  "helpHoursMidnightTitle": {
+    "message": "Melewati tengah malam"
+  },
+  "helpHoursMidnight": {
+    "message": "Waktu selesai harus lebih lambat dari waktu mulai. 00:00 sebagai selesai berarti sampai tengah malam, dan hari berikutnya dimulai pada 00:00 agar terus berjalan. Kedua waktu pada 00:00 berarti seharian penuh. 08:00 sampai 08:00 bukan rentang waktu."
+  },
+  "helpHoursWorkTitle": {
+    "message": "Saat komputer dipakai"
+  },
+  "helpHoursWork": {
+    "message": "Gerakkan mouse atau tekan tombol dan halaman kembali. Jika Abaikan gerakan mouse yang tidak disengaja menyala, yang dibutuhkan adalah gerakan yang stabil, bukan satu sentuhan. Pergantian tetap mati. Setelah 60 detik tanpa input, layar menjadi hitam lagi."
+  },
+  "helpHoursBeginTitle": {
+    "message": "Saat jam dimulai"
+  },
+  "helpHoursBegin": {
+    "message": "Setiap tab dimuat ulang, layar memudar kembali, dan pergantian dilanjutkan."
+  },
+  "helpPresetsIntro": {
+    "message": "Simpan salinan bernama dari setiap pengaturan di halaman ini."
+  },
+  "helpPresetsSavedTitle": {
+    "message": "Yang disimpan"
+  },
+  "helpPresetsSaved": {
+    "message": "Detik, transisi dan lamanya, daftar centang Acak, Layar, Jam operasi, dan daftar Tab tersimpan beserta waktunya. Yang tidak diingat adalah apakah pergantian menyala, atau di jendela mana pergantian berjalan. Bisukan dan zoom setiap baris juga disimpan."
+  },
+  "helpPresetsActionsTitle": {
+    "message": "Simpan, muat, hapus"
+  },
+  "helpPresetsActions": {
+    "message": "Simpan preset menyimpan pengaturan seperti keadaannya sekarang. Menyimpan nama yang sama mengganti preset itu. Muat menerapkannya. Hapus menghapus preset dan membiarkan pengaturan saat ini seperti adanya. Pilih Tidak ada lalu Muat untuk menghapus preset yang dipakai saat mulai."
+  },
+  "helpPresetsFileTitle": {
+    "message": "File preset"
+  },
+  "helpPresetsFile": {
+    "message": "Simpan ke file mengunduh pengaturan ini sebagai file YAML yang dinamai menurut preset yang Anda ketik atau pilih. Muat dari file membaca file yang Anda pilih, menerapkannya, dan menyimpannya di daftar preset dengan nama di dalam file, sehingga tetap ada setelah dimulai ulang. Preset tanpa nama memakai nama filenya. Preset dengan nama yang sama diganti. File yang sudah Anda simpan tetap di tempat Anda menaruhnya saat ekstensi dihapus. File yang berisi alamat halaman bertanya sebelum alamat pertama disimpan."
+  },
+  "helpPresetsWhereTitle": {
+    "message": "Tempatnya tersimpan"
+  },
+  "helpPresetsWhere": {
+    "message": "Preset tetap di komputer ini dan tidak pernah dikirim ke mana pun. Preset yang terakhir Anda simpan atau muat adalah yang dipakai oleh Mulai saat browser dibuka. Preset yang berisi alamat halaman bertanya sebelum alamat pertama disimpan, sama seperti Tab."
+  },
+  "missingTitle": {
+    "message": "Beberapa file sudah tidak ada di komputer ini"
+  },
+  "missingIntro": {
+    "message": "Preset tetap dimuat. Layar melewati berkas ini sampai Anda menambahkannya lagi."
+  },
+  "missingProceed": {
+    "message": "Lanjutkan"
+  },
+  "tabFileMissing": {
+    "message": "Hilang. Dilewati sampai ditambahkan lagi."
+  },
+  "guideAdvPresetsMissing": {
+    "message": "Jika gambar atau video dalam preset itu tidak lagi ada di komputer ini, Muat menampilkan nama berkasnya. Lanjutkan memuat preset. Barisnya ditandai, dan layar melewati berkas itu sampai Anda menambahkannya lagi. Tombol gambar di baris itu, atau yang di samping *Tambah*, menyalin berkas yang Anda pilih ke tempatnya."
+  },
+  "guideLimitsHealTitle": {
+    "message": "Pemulihan sendiri"
+  },
+  "guideLimitsHealPages": {
+    "message": "Halaman yang tidak termuat dilewati, dan barisnya ditandai. Layar mencoba halaman itu lagi dan menampilkannya setelah termuat."
+  },
+  "guideLimitsHealFiles": {
+    "message": "Gambar atau video disalin saat Anda menambahkannya, dan layar terus memakai salinan itu. Menghapus berkas asli saat pertunjukan berjalan tidak mengubah pertunjukan. Jika salinan cache itu hilang, slide dilewati dan barisnya ditandai. Gunakan tombol gambar di baris itu, atau yang di samping *Tambah*, untuk memulihkan gambar atau video yang rusak."
+  },
+  "guideLimitsUpgradeTitle": {
+    "message": "Kapan beralih alat"
+  },
+  "guideLimitsUpgrade": {
+    "message": "Ekstensi ini menjalankan satu jendela Chrome di satu komputer. Ia tidak mengelola sejumlah layar dari satu tempat, tidak menyimpan catatan, dan tidak mengirim peringatan. Ia cocok untuk dinding dasbor, lobi atau ruang istirahat, dan menu gambar yang sederhana: halaman tetap masuk di mesin itu, gambar tetap di komputer itu, dan jam serta satu preset cukup untuk satu layar itu. Layar yang memerlukan pemantauan jarak jauh dan pencatatan, atau pengelolaan terpusat, membutuhkan alat yang berbeda."
+  },
+  "replaceFile": {
+    "message": "Ganti $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "editAddress": {
+    "message": "Klik dua kali untuk mengubah alamat ini."
+  },
+  "addressOnList": {
+    "message": "Alamat itu sudah ada di daftar."
+  },
+  "usingEvery": {
+    "message": "Memakai setiap tab yang terbuka. Tidak ada yang disimpan."
+  },
+  "accessTitle": {
+    "message": "Satu langkah lagi"
+  },
+  "accessWhy": {
+    "message": "Untuk menambahkan transisi dan berhenti sejenak saat Anda menggerakkan mouse, Chrome perlu persetujuan Anda. Klik Izinkan di layar berikutnya."
+  },
+  "accessPrivate": {
+    "message": "Tidak ada yang keluar dari komputer Anda."
+  },
+  "accessContinue": {
+    "message": "Lanjutkan"
+  },
+  "accessLater": {
+    "message": "Nanti saja"
+  }
+}

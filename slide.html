@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Slide</title>
+  <style>
+    html, body {
+      margin: 0;
+      height: 100%;
+      background: #000;
+      overflow: hidden;
+    }
+    #stage {
+      position: fixed;
+      inset: 0;
+      display: grid;
+      place-items: center;
+    }
+    /* The limit is the window itself, not a percentage of the grid. A percentage height inside a grid with an
+       automatic row is treated as no limit, so a tall picture overflowed and was cut off. 100vw by 100vh is the
+       visible page, in a normal window and in fullscreen alike. */
+    #stage img, #stage video {
+      max-width: 100vw;
+      max-height: 100vh;
+      width: auto;
+      height: auto;
+      object-fit: contain;
+    }
+    #note {
+      color: #fff;
+      font: 16px/1.4 system-ui, sans-serif;
+      text-align: center;
+      padding: 24px;
+    }
+  </style>
+</head>
+<body>
+  <div id="stage"><p id="note"></p></div>
+  <script src="images.js"></script>
+  <script src="blackout.js"></script>
+  <script src="content.js"></script>
+  <script src="slide.js"></script>
+</body>
+</html>

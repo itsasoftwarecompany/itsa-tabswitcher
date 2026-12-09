@@ -1,0 +1,1234 @@
+{
+  "extName": {
+    "message": "Itsa Tab Switcher"
+  },
+  "extDesc": {
+    "message": "Cycle one Chrome window's tabs on a timer, with transitions and hours of operation. For NOC walls, lobbies, and kiosk screens."
+  },
+  "optionsTitle": {
+    "message": "Advanced options - Itsa Tab Switcher"
+  },
+  "seconds": {
+    "message": "Seconds"
+  },
+  "oneSecondMore": {
+    "message": "One second more"
+  },
+  "oneSecondLess": {
+    "message": "One second less"
+  },
+  "transition": {
+    "message": "Transition"
+  },
+  "transitionLength": {
+    "message": "Transition length"
+  },
+  "halfSecondMore": {
+    "message": "Half a second more"
+  },
+  "halfSecondLess": {
+    "message": "Half a second less"
+  },
+  "keepAwake": {
+    "message": "Keep display awake"
+  },
+  "fullscreenOnStart": {
+    "message": "Fullscreen on start"
+  },
+  "hideCursor": {
+    "message": "Hide cursor"
+  },
+  "whiteImageBg": {
+    "message": "White background behind images and video."
+  },
+  "whiteImageBgDefault": {
+    "message": "(default is black)"
+  },
+  "imageBg": {
+    "message": "Background color"
+  },
+  "bgCustom": {
+    "message": "Custom"
+  },
+  "bgCustomCode": {
+    "message": "Custom color code"
+  },
+  "bgCustomInvalid": {
+    "message": "Enter a color like #3a7d8c."
+  },
+  "bg_black": {
+    "message": "Black"
+  },
+  "bg_charcoal": {
+    "message": "Charcoal"
+  },
+  "bg_dark_gray": {
+    "message": "Dark gray"
+  },
+  "bg_gray": {
+    "message": "Gray"
+  },
+  "bg_light_gray": {
+    "message": "Light gray"
+  },
+  "bg_white": {
+    "message": "White"
+  },
+  "bg_navy": {
+    "message": "Navy"
+  },
+  "bg_dark_blue": {
+    "message": "Dark blue"
+  },
+  "bg_teal": {
+    "message": "Teal"
+  },
+  "bg_forest": {
+    "message": "Forest green"
+  },
+  "bg_olive": {
+    "message": "Olive"
+  },
+  "bg_brown": {
+    "message": "Brown"
+  },
+  "bg_red": {
+    "message": "Red"
+  },
+  "bg_maroon": {
+    "message": "Maroon"
+  },
+  "bg_plum": {
+    "message": "Plum"
+  },
+  "bg_sky": {
+    "message": "Sky blue"
+  },
+  "bg_mint": {
+    "message": "Mint"
+  },
+  "bg_sage": {
+    "message": "Sage"
+  },
+  "bg_sand": {
+    "message": "Sand"
+  },
+  "bg_cream": {
+    "message": "Cream"
+  },
+  "bg_peach": {
+    "message": "Peach"
+  },
+  "bg_rose": {
+    "message": "Rose"
+  },
+  "bg_lavender": {
+    "message": "Lavender"
+  },
+  "bg_steel": {
+    "message": "Steel blue"
+  },
+  "requiresFullscreen": {
+    "message": "(requires fullscreen)"
+  },
+  "start": {
+    "message": "Start"
+  },
+  "stop": {
+    "message": "Stop"
+  },
+  "advancedOptions": {
+    "message": "Advanced options"
+  },
+  "switching": {
+    "message": "Switching"
+  },
+  "helpSwitching": {
+    "message": "Help: Switching"
+  },
+  "secondsOnEach": {
+    "message": "Seconds on each tab"
+  },
+  "defaultSeconds": {
+    "message": "Default seconds"
+  },
+  "helpTransition": {
+    "message": "Help: Transition"
+  },
+  "helpImageBg": {
+    "message": "Help: Background color"
+  },
+  "fx_none": {
+    "message": "None"
+  },
+  "fx_random": {
+    "message": "Random"
+  },
+  "fx_barn_doors": {
+    "message": "Barn doors"
+  },
+  "fx_blinds": {
+    "message": "Blinds"
+  },
+  "fx_blur_fade": {
+    "message": "Blur and fade"
+  },
+  "fx_clock": {
+    "message": "Clock"
+  },
+  "fx_cube": {
+    "message": "Cube"
+  },
+  "fx_diamonds": {
+    "message": "Diamonds"
+  },
+  "fx_dissolve": {
+    "message": "Dissolve"
+  },
+  "fx_door": {
+    "message": "Door"
+  },
+  "fx_fade_black": {
+    "message": "Fade through black"
+  },
+  "fx_fade_white": {
+    "message": "Fade through white"
+  },
+  "fx_fall": {
+    "message": "Fall"
+  },
+  "fx_flip": {
+    "message": "Flip"
+  },
+  "fx_iris": {
+    "message": "Iris"
+  },
+  "fx_pinch_whirl": {
+    "message": "Pinch and whirl"
+  },
+  "fx_push_left": {
+    "message": "Push left"
+  },
+  "fx_push_right": {
+    "message": "Push right"
+  },
+  "fx_push_up": {
+    "message": "Push up"
+  },
+  "fx_shutters": {
+    "message": "Shutters"
+  },
+  "fx_slide_left": {
+    "message": "Slide left"
+  },
+  "fx_slide_right": {
+    "message": "Slide right"
+  },
+  "fx_slide_up": {
+    "message": "Slide up"
+  },
+  "fx_slow_zoom": {
+    "message": "Slow zoom"
+  },
+  "fx_split": {
+    "message": "Split"
+  },
+  "fx_squares": {
+    "message": "Squares"
+  },
+  "fx_swipe_down": {
+    "message": "Swipe down"
+  },
+  "fx_swipe_left": {
+    "message": "Swipe left"
+  },
+  "fx_swipe_right": {
+    "message": "Swipe right"
+  },
+  "fx_swipe_up": {
+    "message": "Swipe up"
+  },
+  "fx_zoom_in": {
+    "message": "Zoom in"
+  },
+  "fx_zoom_out": {
+    "message": "Zoom out"
+  },
+  "reloadLeave": {
+    "message": "Reload each tab after leaving it"
+  },
+  "reloadHintOn": {
+    "message": "(keeps pages updated)"
+  },
+  "reloadHintOff": {
+    "message": "(enabled by default with transitions)"
+  },
+  "resistMouse": {
+    "message": "Resist mouse input"
+  },
+  "helpResist": {
+    "message": "Help: Resist mouse input"
+  },
+  "randomHeading": {
+    "message": "Random picks from"
+  },
+  "randomAtLeast": {
+    "message": "(at least one)"
+  },
+  "helpRandom": {
+    "message": "Help: Random picks from"
+  },
+  "poolAll": {
+    "message": "All"
+  },
+  "poolNone": {
+    "message": "None"
+  },
+  "display": {
+    "message": "Display"
+  },
+  "helpDisplay": {
+    "message": "Help: Display"
+  },
+  "startOnStartup": {
+    "message": "Start on browser startup"
+  },
+  "muteWindow": {
+    "message": "Mute the window"
+  },
+  "tabs": {
+    "message": "Tabs"
+  },
+  "helpTabs": {
+    "message": "Help: Tabs"
+  },
+  "tabHintOpen": {
+    "message": "These are the web pages open now. Drag the dots, or double-click a number, to change the order of these pages. Double-click an address to change it. A blank time uses the seconds above. Changing this list saves it, and switching then uses only these pages."
+  },
+  "tabHintSaved": {
+    "message": "Switching uses only these pages, in this order. Drag the dots, or double-click a number, to change the order. Double-click an address to change it. Closing a tab removes that page. A blank time uses the seconds above."
+  },
+  "tabPageOf": {
+    "message": "$PAGE$ of $COUNT$",
+    "placeholders": {
+      "page": {
+        "content": "$1"
+      },
+      "count": {
+        "content": "$2"
+      }
+    }
+  },
+  "tabPagePrev": {
+    "message": "Previous"
+  },
+  "tabPageNext": {
+    "message": "Next"
+  },
+  "consentTitle": {
+    "message": "Save these page addresses on this computer?"
+  },
+  "consentBody": {
+    "message": "To open these pages again after Chrome restarts or updates, Itsa Tab Switcher saves each address on this list."
+  },
+  "consentNoQuery": {
+    "message": "Without the part after the question mark"
+  },
+  "consentStays": {
+    "message": "Stays on this computer and is never sent anywhere"
+  },
+  "consentClear": {
+    "message": "Use every open tab clears the list on screen. Delete, under Presets, removes one saved configuration. Removing the extension deletes both"
+  },
+  "consentFile": {
+    "message": "Save to file downloads a copy. The extension does not send that file, and removing the extension does not delete it"
+  },
+  "allow": {
+    "message": "Allow"
+  },
+  "cancel": {
+    "message": "Cancel"
+  },
+  "pageAddress": {
+    "message": "Page address"
+  },
+  "add": {
+    "message": "Add"
+  },
+  "addImage": {
+    "message": "Add image"
+  },
+  "useEveryTab": {
+    "message": "Use every open tab"
+  },
+  "hoursTitle": {
+    "message": "Hours of operation"
+  },
+  "helpHours": {
+    "message": "Help: Hours of operation"
+  },
+  "hoursOnly": {
+    "message": "Only run during set hours"
+  },
+  "hoursHint": {
+    "message": "An end time has to be later than the start. Both at 12:00 AM means all day. To run past midnight, end one day at 12:00 AM and start the next day at 12:00 AM."
+  },
+  "hoursOrder": {
+    "message": "An end time has to be later than the start. For all day, set both to 12:00 AM. To run past midnight, end this day at 12:00 AM and start the next day at 12:00 AM."
+  },
+  "endLater": {
+    "message": "End has to be later than the start. For all day, set both to 12:00 AM."
+  },
+  "allDay": {
+    "message": "All day"
+  },
+  "untilMidnight": {
+    "message": "Until midnight"
+  },
+  "hoursTo": {
+    "message": "to"
+  },
+  "dayFrom": {
+    "message": "$NAME$ from",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "dayTo": {
+    "message": "$NAME$ to",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "minutesLater": {
+    "message": "$LABEL$: 15 minutes later",
+    "placeholders": {
+      "label": {
+        "content": "$1"
+      }
+    }
+  },
+  "minutesEarlier": {
+    "message": "$LABEL$: 15 minutes earlier",
+    "placeholders": {
+      "label": {
+        "content": "$1"
+      }
+    }
+  },
+  "presets": {
+    "message": "Presets"
+  },
+  "helpPresets": {
+    "message": "Help: Presets"
+  },
+  "presetsHint": {
+    "message": "Save every setting on this page under a name, then load it later. Presets stay on this computer. Save to file downloads the named preset, or the name you typed, as a YAML file. Load from file applies it and adds it to the list."
+  },
+  "presetNamePh": {
+    "message": "Preset name"
+  },
+  "presetName": {
+    "message": "Preset name"
+  },
+  "savePreset": {
+    "message": "Save preset"
+  },
+  "savedPresets": {
+    "message": "Saved presets"
+  },
+  "load": {
+    "message": "Load"
+  },
+  "delete": {
+    "message": "Delete"
+  },
+  "saveToFile": {
+    "message": "Save to file"
+  },
+  "loadFromFile": {
+    "message": "Load from file"
+  },
+  "about": {
+    "message": "About"
+  },
+  "aboutBody": {
+    "message": "Transitions are for pages that sit still, such as dashboards and signage. A page that animates, or that looks different after it reloads, can flicker. With a transition selected, each tab reloads after you leave it. Moving the mouse or pressing a key pauses switching for 3 seconds."
+  },
+  "guideTitle": {
+    "message": "How to use Itsa Tab Switcher"
+  },
+  "guideTocTitle": {
+    "message": "Contents"
+  },
+  "guideQuickTitle": {
+    "message": "Quick start guide"
+  },
+  "guideStartingTitle": {
+    "message": "When it starts"
+  },
+  "guideLead": {
+    "message": "Itsa Tab Switcher shows the pages in one Chrome window, one after another. Use it for a wall of dashboards, a lobby or break room, or a simple menu of pictures."
+  },
+  "guideStartTitle": {
+    "message": "Start it"
+  },
+  "guideStep1": {
+    "message": "Open the pages this screen should show, and sign in to each one."
+  },
+  "guideStep2": {
+    "message": "Click the Itsa Tab Switcher icon."
+  },
+  "guideStep3": {
+    "message": "Set *Seconds*. 10 is a good start."
+  },
+  "guideStep4": {
+    "message": "Turn on *Keep display awake* so the screen does not go to sleep."
+  },
+  "guideStep5": {
+    "message": "For a wall or lobby, also turn on *Fullscreen on start* and *Hide cursor*."
+  },
+  "guideStep6": {
+    "message": "Click *Start*. The icon shows a green ON. Click the icon again and click *Stop* when you are done. The first time you click *Start*, a short note explains the access Chrome asks for next. Choose *Continue*, then *Allow* in Chrome."
+  },
+  "guideAccess": {
+    "message": "Without this access, Itsa Tab Switcher can't switch tabs. If you choose *Not now*, or say no in Chrome, nothing starts, and the next *Start* asks again. The extension uses this access only on the pages in the switching window, and nothing is sent off this computer."
+  },
+  "guidePause": {
+    "message": "Move the mouse or press a key and the screen pauses for 3 seconds, so someone can use the computer. As long as you interact with the computer, it will remain paused. When done, leave the mouse and keyboard alone and it then continues on the page that was up."
+  },
+  "guideControls": {
+    "message": "While the screen is paused, the lower right shows Previous, Next, Pause, and Play. Pause keeps this page up until Play. Previous and Next jump one page, with no animation, and stay paused."
+  },
+  "guideTransition": {
+    "message": "*Transition* is the animation between pages. Transitions are best for static pages, dashboards, images, and videos. If you have pages with dynamic content, leave it on *None* for a straight cut."
+  },
+  "guidePagesTitle": {
+    "message": "Choose the pages"
+  },
+  "guidePagesBody": {
+    "message": "Until you change the list, the first 60 tabs in the window take a turn. Open *Advanced options*, the link under *Start*, when the screen should show a fixed list."
+  },
+  "guidePagesEdit": {
+    "message": "Add a page, remove one, drag a row, or double-click its number and type a new place. Double-click an address to change it. Leave the time blank to use *Seconds*. Type a number to keep that page up for a different time."
+  },
+  "guidePagesAllow": {
+    "message": "The first time you save a page address, choose *Allow*. The list stays on this computer."
+  },
+  "guidePictures": {
+    "message": "The picture button next to *Add* adds one or more pictures (JPEG, PNG, GIF, or WebP) or videos (MP4, MOV, or WebM). Each file is its own row. A large picture shrinks to fit the screen. A small one stays its own size. A video plays from the start and does not loop."
+  },
+  "guideReload": {
+    "message": "For a dashboard that should stay current, turn on *Reload each tab after leaving it*."
+  },
+  "guideLeaveTitle": {
+    "message": "Leave it running"
+  },
+  "guideStartup": {
+    "message": "*Start on browser startup*, in *Advanced options*, starts the screen again when Chrome opens. Save a preset once the screen is the way you want it. That is what startup uses."
+  },
+  "guideHours": {
+    "message": "*Only run during set hours* turns the screen black outside those hours and brings it back when the hours begin."
+  },
+  "guideSound": {
+    "message": "*Mute the window* if a page has sound. The speaker on a row mutes just that page. A picture has no speaker, because it is silent. A video keeps one."
+  },
+  "guideResist": {
+    "message": "If people can reach the screen, turn on *Resist mouse input* so a bump does not pause it."
+  },
+  "guideFailed": {
+    "message": "If a page does not load, for example because the network is down, the screen skips it and shows the next one. It tries that page again from time to time and brings it back once it loads. A skipped page is marked in the list under *Advanced options*."
+  },
+  "guideStartingPass": {
+    "message": "When you click *Start* with a *Transition* other than *None*, the screen shows each page once and returns to the page you started on. The corner of the page says \"Working...\" while it does this. The pages start taking turns after that. With *None*, the pages start taking turns right away."
+  },
+  "guideStartingStill": {
+    "message": "*Transition* is for pages that sit still, such as dashboards and menus. A page that moves, or that looks different after it reloads, can flicker. Any transition other than *None* reloads a page after you leave it. *None* leaves the page alone, unless *Reload each tab after leaving it* is on."
+  },
+  "guideAdvOwn": {
+    "message": "The *Advanced options* page is never included in the slideshow, so you can keep it open and change the settings when you need to."
+  },
+  "guideAdvSwitch": {
+    "message": "*Switching* is how long each page stays up, and what the change to the next page looks like."
+  },
+  "guideAdvSeconds": {
+    "message": "*Seconds on each tab* is the time for every page. A row under *Tabs* can give one page its own time."
+  },
+  "guideAdvTransition": {
+    "message": "*Transition* is the animation between pages. *None* is a straight cut. *Random* uses the effects you check under *Random picks from*. Check at least one. The ? beside *Transition* can play a preview."
+  },
+  "guideAdvLength": {
+    "message": "*Transition length* is how long that animation takes. It stays grey while *None* is selected."
+  },
+  "guideAdvReload": {
+    "message": "*Reload each tab after leaving it* refreshes a page after the screen moves on, so a dashboard stays current. With a transition selected, pages already refresh this way."
+  },
+  "guideAdvResist": {
+    "message": "*Resist mouse input* is for a screen people can reach. A bump does not pause the screen. Pressing a key still does."
+  },
+  "guideAdvDisplay": {
+    "message": "*Display* is what the screen does while it is running. The same boxes are in the popup, except *Start on browser startup* and *Mute the window*, which are only here."
+  },
+  "guideAdvAwake": {
+    "message": "*Keep display awake* stops the screen from going to sleep."
+  },
+  "guideAdvFull": {
+    "message": "*Fullscreen on start* fills the screen when you press *Start*, and when the screen starts with Chrome. If you leave fullscreen while the screen is paused, *Play* puts it back."
+  },
+  "guideAdvStartup": {
+    "message": "*Start on browser startup* starts the screen when Chrome opens. It uses the preset you last saved or loaded. Save the preset again after you change anything."
+  },
+  "guideAdvCursor": {
+    "message": "*Hide cursor* hides the pointer until someone moves the mouse or presses a key. It only works in fullscreen."
+  },
+  "guideAdvWhite": {
+    "message": "*Background color* is the color behind a picture or video, and the gaps in Flip and Cube transitions. The button shows the current color; click on it to change the color. A custom color can be typed, such as #3a7d8c. Black is the default."
+  },
+  "guideAdvMute": {
+    "message": "*Mute the window* quiets every page while the screen is running. *Stop* brings the sound back. A page you muted yourself stays quiet."
+  },
+  "guideAdvTabs": {
+    "message": "*Tabs* is the list of pages the screen shows."
+  },
+  "guideAdvTabsList": {
+    "message": "Until you change the list, the first 60 open tabs take a turn. Add a page, remove one, drag a row, or double-click its number and type a new place, and the list is saved. Double-click an address to change it. The first time, choose *Allow*. The list stays on this computer. The saved address leaves off anything after a question mark."
+  },
+  "guideAdvTabsTime": {
+    "message": "Leave a row's time blank to use the seconds above. Type a number to keep that page up for a different time."
+  },
+  "guideAdvTabsImage": {
+    "message": "The picture button next to *Add* adds one or more pictures (JPEG, PNG, GIF, or WebP) or videos (MP4, MOV, or WebM). Each file is its own row. A large picture shrinks to fit. A small one stays its own size. A video plays from the start and does not loop. The picture button on a picture or video row replaces that file, working or not."
+  },
+  "guideAdvTabsSound": {
+    "message": "The speaker on a row mutes that page. *Mute the window* shows every row as muted. Turning one row back on turns *Mute the window* off and leaves the other rows muted. A picture has no audio control, because it is silent."
+  },
+  "guideAdvTabsReset": {
+    "message": "*Use every open tab* clears the list and goes back to whatever is open. It does not delete presets."
+  },
+  "guideAdvHours": {
+    "message": "Use *Hours of operation* when the screen should run only part of the day."
+  },
+  "guideAdvHoursOn": {
+    "message": "Check *Only run during set hours*. Each day has its own switch and its own start and end. Outside those hours the screen goes black until the hours begin. The display stays awake, so it is ready when the hours start. When the hours begin, every tab reloads and switching resumes."
+  },
+  "guideAdvHoursWork": {
+    "message": "Move the mouse or press a key and the page comes back, so the computer can be used. After a minute with nothing touched, the screen goes black again. With *Resist mouse input* on, one bump is not enough."
+  },
+  "guideAdvHoursMidnight": {
+    "message": "The end time has to be later than the start. Both times at 12:00 AM means that whole day. To run past midnight, end one day at 12:00 AM and start the next day at 12:00 AM."
+  },
+  "guideAdvPresets": {
+    "message": "A preset is this page saved under a name: the times, the transition, the display boxes, the hours, the page list, and whether each page has its own zoom. Each row's mute is kept too."
+  },
+  "guideAdvPresetsUse": {
+    "message": "Type a name and choose *Save preset*. *Load* puts that setup back. *Delete* removes it and leaves what is on screen as it is."
+  },
+  "guideAdvPresetsStartup": {
+    "message": "The preset you last saved or loaded is the one *Start on browser startup* uses."
+  },
+  "guideAdvPresetsNone": {
+    "message": "Choose *None* and then *Load* to clear the preset used at startup."
+  },
+  "guideAdvPresetsFile": {
+    "message": "*Save to file* downloads a copy you can take to another computer. *Load from file* puts that copy back. Choose the pictures and videos again there. Sign-ins do not come along."
+  },
+  "guideLimitsTitle": {
+    "message": "Limitations"
+  },
+  "guideLimitsImagesTitle": {
+    "message": "Images"
+  },
+  "guideLimitsTabs": {
+    "message": "The list holds up to 60 tabs or pages. Pictures and videos count toward that 60. If adding more would go past 60, nothing from that add is put on the list. With no saved list, the screen uses the first 60 tabs in the window. A time on a row can be from 1 second to 3600 seconds, which is one hour. The time for every page uses the same range."
+  },
+  "guideLimitsImages": {
+    "message": "A picture is a JPEG, PNG, GIF, or WebP file, up to 30 MB. A file that is larger, empty, or a different type is not added. Two files with the same name are one row."
+  },
+  "guideLimitsVideo": {
+    "message": "A video is an MP4, MOV, or WebM file. It has to be 1 minute or shorter, 400 MB or smaller, and no larger than 4K. MKV and AVI are not accepted since Chrome cannot play them."
+  },
+  "guideLimitsVideoTime": {
+    "message": "The seconds on a video row start at the length of the clip, rounded up to the next whole second, and never more than 60. You can lower that number. You cannot raise it past the length of the clip."
+  },
+  "guideLimitsTransitionsTitle": {
+    "message": "Transitions"
+  },
+  "guideLimitsTransitions": {
+    "message": "Transitions are best for dashboards, images, video, and static web pages. A heavy web page with content that keeps changing can blink. Choose *None* for those kinds of pages."
+  },
+  "guideBackToTop": {
+    "message": "Back to top"
+  },
+  "preview": {
+    "message": "Preview"
+  },
+  "transitionPreview": {
+    "message": "Transition Preview"
+  },
+  "previewFrame": {
+    "message": "Transition preview"
+  },
+  "previewSelect": {
+    "message": "Transition to preview"
+  },
+  "play": {
+    "message": "Play"
+  },
+  "previewLength": {
+    "message": "Plays at the transition length set under Switching."
+  },
+  "close": {
+    "message": "Close"
+  },
+  "page1": {
+    "message": "Page 1"
+  },
+  "page2": {
+    "message": "Page 2"
+  },
+  "image": {
+    "message": "Image"
+  },
+  "video": {
+    "message": "Video"
+  },
+  "secondsOnTitle": {
+    "message": "Seconds on $TITLE$",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "zoomEach": {
+    "message": "Set a zoom for each page."
+  },
+  "secUnit": {
+    "message": "s"
+  },
+  "remove": {
+    "message": "Remove"
+  },
+  "removeName": {
+    "message": "Remove $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "muteName": {
+    "message": "Mute $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "unmuteName": {
+    "message": "Unmute $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "orderPlace": {
+    "message": "Position of $TITLE$. Double-click to type a new place.",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "moveTitle": {
+    "message": "Move $TITLE$. Drag, or use the up and down arrow keys.",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "noPresets": {
+    "message": "No presets yet"
+  },
+  "namePreset": {
+    "message": "Name the preset."
+  },
+  "updatedName": {
+    "message": "Updated $NAME$.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "savedName": {
+    "message": "Saved $NAME$.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "loadedName": {
+    "message": "Loaded $NAME$.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "loadedNone": {
+    "message": "Startup will use the settings already on this computer."
+  },
+  "savedFile": {
+    "message": "Saved $NAME$.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "nameBeforeFile": {
+    "message": "Name the preset, or choose one, before saving a file."
+  },
+  "fileTooLarge": {
+    "message": "That file is too large."
+  },
+  "fileNotConfig": {
+    "message": "That file is not a configuration."
+  },
+  "imported": {
+    "message": "Imported"
+  },
+  "loadedReplaced": {
+    "message": "Loaded $NAME$. It replaced the preset with that name.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "loadedListed": {
+    "message": "Loaded $NAME$. It is in the preset list.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "deletedName": {
+    "message": "Deleted $NAME$.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "tabsListFailed": {
+    "message": "Chrome could not list the tabs in this window."
+  },
+  "tabFailed": {
+    "message": "Broken page. Trying again on the next pass."
+  },
+  "noPagesOpen": {
+    "message": "No web pages are open in this window."
+  },
+  "noPagesListed": {
+    "message": "No pages on the list. Add one below."
+  },
+  "pickerFailed": {
+    "message": "Chrome could not open the file picker."
+  },
+  "fileUnreadable": {
+    "message": "$NAME$ could not be read.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "thatFile": {
+    "message": "That file"
+  },
+  "imageRejected": {
+    "message": "$NAME$: $PROBLEM$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "problem": {
+        "content": "$2"
+      }
+    }
+  },
+  "imageType": {
+    "message": "Use a JPEG, PNG, GIF, or WebP image."
+  },
+  "skippedOne": {
+    "message": "1 more was skipped."
+  },
+  "skippedMany": {
+    "message": "$COUNT$ more were skipped.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "imagesFailed": {
+    "message": "Chrome could not open those images."
+  },
+  "copyFailed": {
+    "message": "Chrome could not keep a copy of it."
+  },
+  "listAddDenied": {
+    "message": "That would go past $COUNT$ pages, so it was not added.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "listShows": {
+    "message": "The list shows the first $COUNT$ pages.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "enterAddress": {
+    "message": "Enter a web address, such as example.com."
+  },
+  "chooseImage": {
+    "message": "Choose an image file."
+  },
+  "fileEmpty": {
+    "message": "That file is empty."
+  },
+  "imageTooBig": {
+    "message": "That image is over 30 MB."
+  },
+  "addMedia": {
+    "message": "Add image or video"
+  },
+  "mediaType": {
+    "message": "Use a JPEG, PNG, GIF, or WebP image, or an MP4, MOV, or WebM video."
+  },
+  "videoTooBig": {
+    "message": "That video is over 400 MB."
+  },
+  "videoTooLong": {
+    "message": "That video is longer than 1 minute."
+  },
+  "videoTooLarge": {
+    "message": "That video is larger than 4K."
+  },
+  "videoCantPlay": {
+    "message": "Chrome can't play that video. Save it as an MP4 and try again."
+  },
+  "slideMissing": {
+    "message": "This slide has no image."
+  },
+  "slideAgain": {
+    "message": "Add this file again in Advanced options."
+  },
+  "paused": {
+    "message": "Paused"
+  },
+  "controlPrev": {
+    "message": "Previous page"
+  },
+  "controlNext": {
+    "message": "Next page"
+  },
+  "controlHold": {
+    "message": "Pause"
+  },
+  "controlPlay": {
+    "message": "Play"
+  },
+  "working": {
+    "message": "Working..."
+  },
+  "helpSwitchingIntro": {
+    "message": "How long each tab stays on screen, and how the change between tabs looks."
+  },
+  "helpSwitchingSeconds": {
+    "message": "1 to 3600. Moving the mouse or pressing a key pauses switching for 3 seconds. Then the full time starts again on the current tab."
+  },
+  "helpSwitchingTransition": {
+    "message": "None is an instant cut. Every other choice animates the change. Transitions are best for dashboards, images, video, and static web pages. A heavy web page with content that keeps changing can blink. Choose None for that kind of page. On Chrome's own pages, such as the new tab page, the switch is always a cut."
+  },
+  "helpSwitchingLength": {
+    "message": "1 to 10 seconds, in steps of 0.5. Greyed out while None is selected."
+  },
+  "helpSwitchingReload": {
+    "message": "Reloads the tab you just left in the background, so it is up to date when it comes back. With a transition this always happens, because a hidden tab would otherwise flash the last frame of the transition."
+  },
+  "helpTransitionIntro": {
+    "message": "How the change from one tab to the next looks."
+  },
+  "helpTransitionNone": {
+    "message": "An instant cut, with no animation. The preview below starts on the effect you have selected, or on Barn doors when None or Random is selected."
+  },
+  "helpPopupNone": {
+    "message": "An instant cut, with no animation."
+  },
+  "helpResistIntro": {
+    "message": "For screens people can reach, such as a lobby or a counter."
+  },
+  "helpResistWhatTitle": {
+    "message": "What it does"
+  },
+  "helpResistWhat": {
+    "message": "Normally any mouse movement pauses switching for 3 seconds. With this on, it takes several movements within 2 seconds, so a bump or a passing hand does nothing."
+  },
+  "helpResistChangeTitle": {
+    "message": "Changing something"
+  },
+  "helpResistChange": {
+    "message": "Move the mouse steadily for a moment. Switching pauses, and stays paused as long as you keep going. Then use the page as usual."
+  },
+  "helpResistCursorTitle": {
+    "message": "Hidden cursor"
+  },
+  "helpResistCursor": {
+    "message": "With Hide cursor on, a single bump leaves the pointer hidden. It returns when the pause starts."
+  },
+  "helpRandomIntro": {
+    "message": "Which effects Random may choose. This list shows only while Random is selected."
+  },
+  "helpRandomHowTitle": {
+    "message": "How it picks"
+  },
+  "helpRandomHow": {
+    "message": "Each checked effect can play up to two times before every checked effect has played once. Then a new round starts. The same effect does not play twice in a row when there is another choice."
+  },
+  "helpRandomOneTitle": {
+    "message": "At least one"
+  },
+  "helpRandomOne": {
+    "message": "Random needs one effect, so the last box cannot be unchecked. None leaves only Barn doors checked, unless one effect is already the only one checked."
+  },
+  "helpDisplayIntro": {
+    "message": "How the screen behaves while switching."
+  },
+  "helpDisplayAwake": {
+    "message": "Stops the screen from sleeping while switching is on."
+  },
+  "helpDisplayFull": {
+    "message": "Makes the window fullscreen when you press Start, or when Start on browser startup starts it. If you leave fullscreen while the screen is paused, Play puts it back."
+  },
+  "helpDisplayStartup": {
+    "message": "When Chrome opens, switching starts in the window that has focus. The preset you last saved or loaded is applied first. With no preset, it starts with the settings already on this computer. Useful for lobby and NOC screens that restart for updates."
+  },
+  "helpDisplayCursor": {
+    "message": "Hides the pointer on the page while switching, until you move the mouse or press a key. Works only in a fullscreen window."
+  },
+  "helpDisplayWhite": {
+    "message": "The color behind a picture or video, and the gaps in Flip and Cube transitions. A custom color can be typed, such as #3a7d8c. Black is the default. A window and fullscreen use the same color."
+  },
+  "helpPopupImageBg": {
+    "message": "The color behind a picture or video, and the gaps in Flip and Cube transitions."
+  },
+  "helpDisplayMute": {
+    "message": "Mutes every tab in the switching window while switching is on, including tabs opened later. Stop unmutes the tabs this setting muted. A tab you muted yourself stays muted."
+  },
+  "helpTabsIntro": {
+    "message": "Choose the pages this screen shows, and how long each one stays up."
+  },
+  "helpTabsListTitle": {
+    "message": "The list"
+  },
+  "helpTabsList": {
+    "message": "It starts as the web pages open now. Switching keeps using every tab in the window until you change the list. After that, it uses only these pages, in this order, and opens any that are closed while switching is on."
+  },
+  "helpTabsOrderTitle": {
+    "message": "Order"
+  },
+  "helpTabsOrder": {
+    "message": "Drag the dots at the left of a row to move that page up or down. With the dots selected, the up and down arrow keys move it too. Switching follows this order, top to bottom, then starts over. The tabs in the browser move to match. Double-click the number, or select it and press Enter, to type a new place."
+  },
+  "helpTabsTimeTitle": {
+    "message": "Time"
+  },
+  "helpTabsTime": {
+    "message": "A blank time uses the seconds above. Type a number to keep that page up for a different time. Pages with the same address share one row."
+  },
+  "zoomFor": {
+    "message": "Zoom for $TITLE$, $PERCENT$",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      },
+      "percent": {
+        "content": "$2"
+      }
+    }
+  },
+  "zoomDefault": {
+    "message": "Use default"
+  },
+  "zoomNote": {
+    "message": "Applies only while this window is switching. Chrome's own zoom for the site is not changed."
+  },
+  "zoomMedia": {
+    "message": "Pictures and videos are sized to fit the screen."
+  },
+  "helpTabsZoomTitle": {
+    "message": "Zoom"
+  },
+  "helpTabsZoom": {
+    "message": "Select \"Set a zoom for each page\" for per-page zoom settings. 100% leaves it at Chrome's own zoom. Two pages on the same site can use different sizes. (Chrome cannot do this natively) Chrome's own zoom for the site is not changed."
+  },
+  "guideZoom": {
+    "message": "Check *Set a zoom for each page* to show a zoom button on each row. The button sets how big that page looks while switching is on. 100% leaves the page at Chrome's own zoom. Two pages on the same site can use different sizes. Unchecking the box leaves those sizes saved and uses Chrome's own zoom until you check it again. Stop puts each page back. A picture or a video has no zoom button, because those are sized to fit the screen."
+  },
+  "helpTabsAddTitle": {
+    "message": "Adding and removing"
+  },
+  "helpTabsAdd": {
+    "message": "Add takes a web address. Double-click an address on a row to change it. The picture button adds pictures (JPEG, PNG, GIF, or WebP, up to 30 MB) or videos (MP4, MOV, or WebM, up to 1 minute, 400 MB, and 4K). A copy is kept on this computer. The same file name is one row, and the last one picked shows. Remove drops that row and closes its tab. The picture button on a picture or video row replaces that file, working or not."
+  },
+  "helpTabsImageTitle": {
+    "message": "How an image is shown"
+  },
+  "helpTabsImage": {
+    "message": "A picture larger than the window is scaled down until it fits, fullscreen or not. A smaller picture stays its own size, centered. A wide picture has the background color above and below. A tall picture has it on the sides."
+  },
+  "helpTabsSavedTitle": {
+    "message": "What is saved"
+  },
+  "helpTabsSaved": {
+    "message": "The first change that includes a web address asks before that address is saved. Addresses and image file names stay on this computer and are never sent anywhere. Removing the extension deletes them. It does not delete the image file. Removing the extension also deletes the copies of pictures and videos."
+  },
+  "helpHoursIntro": {
+    "message": "Run only during set hours, such as business hours for a lobby screen."
+  },
+  "helpHoursOutsideTitle": {
+    "message": "Outside the hours"
+  },
+  "helpHoursOutside": {
+    "message": "The screen fades to black and switching stops. Chrome cannot turn a monitor off, so it shows black."
+  },
+  "helpHoursDayTitle": {
+    "message": "Each day"
+  },
+  "helpHoursDay": {
+    "message": "Every day has its own switch and times, such as a short Saturday and a closed Sunday. A day that is off stays off."
+  },
+  "helpHoursMidnightTitle": {
+    "message": "Past midnight"
+  },
+  "helpHoursMidnight": {
+    "message": "An end time has to be later than the start. 12:00 AM as the end means until midnight, and the next day starts at 12:00 AM to keep going. Both times at 12:00 AM means that whole day. 8:00 AM to 8:00 AM is not a window."
+  },
+  "helpHoursWorkTitle": {
+    "message": "Working on the machine"
+  },
+  "helpHoursWork": {
+    "message": "Move the mouse or press a key and the page comes back. With Resist mouse input on, it takes steady movement rather than one bump. Switching stays off. After 60 seconds with no input, the screen goes black again."
+  },
+  "helpHoursBeginTitle": {
+    "message": "When the hours begin"
+  },
+  "helpHoursBegin": {
+    "message": "Every tab reloads, the screen fades back up, and switching resumes."
+  },
+  "helpPresetsIntro": {
+    "message": "Keep a named copy of every setting on this page."
+  },
+  "helpPresetsSavedTitle": {
+    "message": "What is saved"
+  },
+  "helpPresetsSaved": {
+    "message": "Seconds, the transition and its length, the Random checklist, Display, Hours of operation, and the saved Tabs list with any times. It does not remember whether switching is on, or which window it runs in. Each row's mute and zoom are kept too."
+  },
+  "helpPresetsActionsTitle": {
+    "message": "Save, load, delete"
+  },
+  "helpPresetsActions": {
+    "message": "Save preset stores the settings as they are now. Saving the same name replaces that preset. Load applies it. Delete removes the preset and leaves the current settings as they are. Choose None and then Load to clear the preset used at startup."
+  },
+  "helpPresetsFileTitle": {
+    "message": "Preset files"
+  },
+  "helpPresetsFile": {
+    "message": "Save to file downloads these settings as a YAML file named after the preset you typed or chose. Load from file reads a file you choose, applies it, and saves it in the preset list under the name in the file, so it is still there after a restart. A preset with no name uses its file name. A preset with the same name is replaced. A file you already saved stays where you put it when the extension is removed. A file with page addresses asks before the first address is saved."
+  },
+  "helpPresetsWhereTitle": {
+    "message": "Where it stays"
+  },
+  "helpPresetsWhere": {
+    "message": "Presets stay on this computer and are never sent anywhere. The one you last saved or loaded is the one Start on browser startup uses. A preset that includes page addresses asks before the first address is saved, the same way Tabs does."
+  },
+  "missingTitle": {
+    "message": "Some files are no longer on this computer"
+  },
+  "missingIntro": {
+    "message": "This preset will still load. The screen skips these until you add them again."
+  },
+  "missingProceed": {
+    "message": "Continue"
+  },
+  "tabFileMissing": {
+    "message": "Missing. Skipped until you add it again."
+  },
+  "guideAdvPresetsMissing": {
+    "message": "If a picture or video in that preset is no longer on this computer, Load lists the file names. Continue loads the preset. The row is marked, and the screen skips that file until you add it again. The picture button on that row, or the one next to *Add*, copies a file you choose into its place."
+  },
+  "guideLimitsHealTitle": {
+    "message": "Self healing"
+  },
+  "guideLimitsHealPages": {
+    "message": "A page that does not load is skipped, and its row is marked. The screen tries that page again and shows it once it loads."
+  },
+  "guideLimitsHealFiles": {
+    "message": "A picture or video is copied when you add it, and the screen keeps using that copy. Deleting the original while a show is running does not change the show. If the cached copy is missing, the slide is skipped and the row is marked. Use the picture button on that row, or the one next to *Add* to restore a broken picture or video."
+  },
+  "guideLimitsUpgradeTitle": {
+    "message": "When to upgrade"
+  },
+  "guideLimitsUpgrade": {
+    "message": "This extension runs one Chrome window on one computer. It does not manage a set of screens from one place, and it does not keep logs or send alerts. It fits a wall of dashboards, a lobby or break room, and a simple menu of pictures: the pages stay signed in on that machine, the pictures stay on that computer, and hours and a preset are enough for that one screen. Screens that need remote monitoring and logging, or centralized managment, need a different tool."
+  },
+  "replaceFile": {
+    "message": "Replace $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "editAddress": {
+    "message": "Double-click to change this address."
+  },
+  "addressOnList": {
+    "message": "That address is already on the list."
+  },
+  "usingEvery": {
+    "message": "Using every open tab. Nothing is saved."
+  },
+  "accessTitle": {
+    "message": "One more step"
+  },
+  "accessWhy": {
+    "message": "To add transitions and pause when you move the mouse, Chrome needs your OK. Click Allow on the next screen."
+  },
+  "accessPrivate": {
+    "message": "Nothing leaves your computer."
+  },
+  "accessContinue": {
+    "message": "Continue"
+  },
+  "accessLater": {
+    "message": "Not now"
+  }
+}

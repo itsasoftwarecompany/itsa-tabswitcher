@@ -1,0 +1,1234 @@
+{
+  "extName": {
+    "message": "Itsa Tab Switcher"
+  },
+  "extDesc": {
+    "message": "Skift mellem fanerne i ét Chrome-vindue med en timer, med overgange og åbningstid. Til NOC-vægge, lobbyer og kioskskærme."
+  },
+  "optionsTitle": {
+    "message": "Avancerede indstillinger - Itsa Tab Switcher"
+  },
+  "seconds": {
+    "message": "Sekunder"
+  },
+  "oneSecondMore": {
+    "message": "Et sekund mere"
+  },
+  "oneSecondLess": {
+    "message": "Et sekund mindre"
+  },
+  "transition": {
+    "message": "Overgang"
+  },
+  "transitionLength": {
+    "message": "Overgangens længde"
+  },
+  "halfSecondMore": {
+    "message": "Et halvt sekund mere"
+  },
+  "halfSecondLess": {
+    "message": "Et halvt sekund mindre"
+  },
+  "keepAwake": {
+    "message": "Hold skærmen vågen"
+  },
+  "fullscreenOnStart": {
+    "message": "Fuld skærm ved start"
+  },
+  "hideCursor": {
+    "message": "Skjul markøren"
+  },
+  "whiteImageBg": {
+    "message": "Hvid baggrund bag billeder og video."
+  },
+  "whiteImageBgDefault": {
+    "message": "(standard er sort)"
+  },
+  "imageBg": {
+    "message": "Baggrundsfarve"
+  },
+  "bgCustom": {
+    "message": "Egen"
+  },
+  "bgCustomCode": {
+    "message": "Egen farvekode"
+  },
+  "bgCustomInvalid": {
+    "message": "Skriv en farve som #3a7d8c."
+  },
+  "bg_black": {
+    "message": "Sort"
+  },
+  "bg_charcoal": {
+    "message": "Trækul"
+  },
+  "bg_dark_gray": {
+    "message": "Mørkegrå"
+  },
+  "bg_gray": {
+    "message": "Grå"
+  },
+  "bg_light_gray": {
+    "message": "Lysegrå"
+  },
+  "bg_white": {
+    "message": "Hvid"
+  },
+  "bg_navy": {
+    "message": "Marineblå"
+  },
+  "bg_dark_blue": {
+    "message": "Mørkeblå"
+  },
+  "bg_teal": {
+    "message": "Blågrøn"
+  },
+  "bg_forest": {
+    "message": "Skovgrøn"
+  },
+  "bg_olive": {
+    "message": "Oliven"
+  },
+  "bg_brown": {
+    "message": "Brun"
+  },
+  "bg_red": {
+    "message": "Rød"
+  },
+  "bg_maroon": {
+    "message": "Bordeaux"
+  },
+  "bg_plum": {
+    "message": "Blomme"
+  },
+  "bg_sky": {
+    "message": "Himmelblå"
+  },
+  "bg_mint": {
+    "message": "Mint"
+  },
+  "bg_sage": {
+    "message": "Salvie"
+  },
+  "bg_sand": {
+    "message": "Sand"
+  },
+  "bg_cream": {
+    "message": "Creme"
+  },
+  "bg_peach": {
+    "message": "Fersken"
+  },
+  "bg_rose": {
+    "message": "Rosa"
+  },
+  "bg_lavender": {
+    "message": "Lavendel"
+  },
+  "bg_steel": {
+    "message": "Stålblå"
+  },
+  "requiresFullscreen": {
+    "message": "(kræver fuld skærm)"
+  },
+  "start": {
+    "message": "Start"
+  },
+  "stop": {
+    "message": "Stop"
+  },
+  "advancedOptions": {
+    "message": "Avancerede indstillinger"
+  },
+  "switching": {
+    "message": "Skift"
+  },
+  "helpSwitching": {
+    "message": "Hjælp: Skift"
+  },
+  "secondsOnEach": {
+    "message": "Sekunder på hver fane"
+  },
+  "defaultSeconds": {
+    "message": "Standardsekunder"
+  },
+  "helpTransition": {
+    "message": "Hjælp: Overgang"
+  },
+  "helpImageBg": {
+    "message": "Hjælp: Baggrundsfarve"
+  },
+  "fx_none": {
+    "message": "Ingen"
+  },
+  "fx_random": {
+    "message": "Tilfældig"
+  },
+  "fx_barn_doors": {
+    "message": "Fløjdøre"
+  },
+  "fx_blinds": {
+    "message": "Persienner"
+  },
+  "fx_blur_fade": {
+    "message": "Sløring og udtoning"
+  },
+  "fx_clock": {
+    "message": "Ur"
+  },
+  "fx_cube": {
+    "message": "Terning"
+  },
+  "fx_diamonds": {
+    "message": "Ruder"
+  },
+  "fx_dissolve": {
+    "message": "Overblænding"
+  },
+  "fx_door": {
+    "message": "Dør"
+  },
+  "fx_fade_black": {
+    "message": "Tone via sort"
+  },
+  "fx_fade_white": {
+    "message": "Tone via hvidt"
+  },
+  "fx_fall": {
+    "message": "Fald"
+  },
+  "fx_flip": {
+    "message": "Vending"
+  },
+  "fx_iris": {
+    "message": "Iris"
+  },
+  "fx_pinch_whirl": {
+    "message": "Knib og hvirvel"
+  },
+  "fx_push_left": {
+    "message": "Skub til venstre"
+  },
+  "fx_push_right": {
+    "message": "Skub til højre"
+  },
+  "fx_push_up": {
+    "message": "Skub op"
+  },
+  "fx_shutters": {
+    "message": "Skodder"
+  },
+  "fx_slide_left": {
+    "message": "Glid til venstre"
+  },
+  "fx_slide_right": {
+    "message": "Glid til højre"
+  },
+  "fx_slide_up": {
+    "message": "Glid op"
+  },
+  "fx_slow_zoom": {
+    "message": "Langsom zoom"
+  },
+  "fx_split": {
+    "message": "Opdeling"
+  },
+  "fx_squares": {
+    "message": "Kvadrater"
+  },
+  "fx_swipe_down": {
+    "message": "Stryg ned"
+  },
+  "fx_swipe_left": {
+    "message": "Stryg til venstre"
+  },
+  "fx_swipe_right": {
+    "message": "Stryg til højre"
+  },
+  "fx_swipe_up": {
+    "message": "Stryg op"
+  },
+  "fx_zoom_in": {
+    "message": "Zoom ind"
+  },
+  "fx_zoom_out": {
+    "message": "Zoom ud"
+  },
+  "reloadLeave": {
+    "message": "Genindlæs hver fane, når du forlader den"
+  },
+  "reloadHintOn": {
+    "message": "(holder siderne opdaterede)"
+  },
+  "reloadHintOff": {
+    "message": "(slået til som standard ved overgange)"
+  },
+  "resistMouse": {
+    "message": "Modstå museinput"
+  },
+  "helpResist": {
+    "message": "Hjælp: Modstå museinput"
+  },
+  "randomHeading": {
+    "message": "Tilfældig vælger fra"
+  },
+  "randomAtLeast": {
+    "message": "(mindst én)"
+  },
+  "helpRandom": {
+    "message": "Hjælp: Tilfældig vælger fra"
+  },
+  "poolAll": {
+    "message": "Alle"
+  },
+  "poolNone": {
+    "message": "Ingen"
+  },
+  "display": {
+    "message": "Skærm"
+  },
+  "helpDisplay": {
+    "message": "Hjælp: Skærm"
+  },
+  "startOnStartup": {
+    "message": "Start når browseren åbnes"
+  },
+  "muteWindow": {
+    "message": "Slå lyden fra i vinduet"
+  },
+  "tabs": {
+    "message": "Faner"
+  },
+  "helpTabs": {
+    "message": "Hjælp: Faner"
+  },
+  "tabHintOpen": {
+    "message": "Dette er de websider, der er åbne nu. Træk prikkerne, eller dobbeltklik på et tal, for at ændre rækkefølgen. En tom tid bruger sekunderne ovenfor. Ændrer du listen, gemmes den, og skiftet bruger kun disse sider. Dobbeltklik på en adresse for at ændre den."
+  },
+  "tabHintSaved": {
+    "message": "Skiftet bruger kun disse sider, i denne rækkefølge. Træk prikkerne, eller dobbeltklik på et tal, for at ændre rækkefølgen. Lukkes en fane, fjernes den side. En tom tid bruger sekunderne ovenfor. Dobbeltklik på en adresse for at ændre den."
+  },
+  "tabPageOf": {
+    "message": "$PAGE$ af $COUNT$",
+    "placeholders": {
+      "page": {
+        "content": "$1"
+      },
+      "count": {
+        "content": "$2"
+      }
+    }
+  },
+  "tabPagePrev": {
+    "message": "Forrige"
+  },
+  "tabPageNext": {
+    "message": "Næste"
+  },
+  "consentTitle": {
+    "message": "Gem disse sideadresser på denne computer?"
+  },
+  "consentBody": {
+    "message": "For at åbne disse sider igen, når Chrome genstarter eller opdateres, gemmer Itsa Tab Switcher hver adresse på listen."
+  },
+  "consentNoQuery": {
+    "message": "Uden delen efter spørgsmålstegnet"
+  },
+  "consentStays": {
+    "message": "Bliver på denne computer og sendes aldrig nogen steder hen"
+  },
+  "consentClear": {
+    "message": "Brug alle åbne faner rydder listen på skærmen. Slet, under Forudindstillinger, fjerner én gemt konfiguration. Fjerner du udvidelsen, slettes begge"
+  },
+  "consentFile": {
+    "message": "Gem til fil henter en kopi. Udvidelsen sender ikke filen, og fjernelse af udvidelsen sletter den ikke"
+  },
+  "allow": {
+    "message": "Tillad"
+  },
+  "cancel": {
+    "message": "Annuller"
+  },
+  "pageAddress": {
+    "message": "Sideadresse"
+  },
+  "add": {
+    "message": "Tilføj"
+  },
+  "addImage": {
+    "message": "Tilføj billede"
+  },
+  "useEveryTab": {
+    "message": "Brug alle åbne faner"
+  },
+  "hoursTitle": {
+    "message": "Åbningstid"
+  },
+  "helpHours": {
+    "message": "Hjælp: Åbningstid"
+  },
+  "hoursOnly": {
+    "message": "Kør kun i de angivne timer"
+  },
+  "hoursHint": {
+    "message": "Sluttidspunktet skal være senere end starten. Begge på 00:00 betyder hele dagen. For at køre forbi midnat slutter du én dag kl. 00:00 og starter den næste kl. 00:00."
+  },
+  "hoursOrder": {
+    "message": "Sluttidspunktet skal være senere end starten. For hele dagen sætter du begge til 00:00. For at køre forbi midnat slutter denne dag kl. 00:00, og den næste starter kl. 00:00."
+  },
+  "endLater": {
+    "message": "Slut skal være senere end start. For hele dagen sætter du begge til 00:00."
+  },
+  "allDay": {
+    "message": "Hele dagen"
+  },
+  "untilMidnight": {
+    "message": "Indtil midnat"
+  },
+  "hoursTo": {
+    "message": "til"
+  },
+  "dayFrom": {
+    "message": "$NAME$ fra",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "dayTo": {
+    "message": "$NAME$ til",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "minutesLater": {
+    "message": "$LABEL$: 15 minutter senere",
+    "placeholders": {
+      "label": {
+        "content": "$1"
+      }
+    }
+  },
+  "minutesEarlier": {
+    "message": "$LABEL$: 15 minutter tidligere",
+    "placeholders": {
+      "label": {
+        "content": "$1"
+      }
+    }
+  },
+  "presets": {
+    "message": "Forudindstillinger"
+  },
+  "helpPresets": {
+    "message": "Hjælp: Forudindstillinger"
+  },
+  "presetsHint": {
+    "message": "Gem alle indstillinger på denne side under et navn, og indlæs dem senere. Forudindstillinger bliver på denne computer. Gem til fil henter den valgte forudindstilling, eller det navn du skrev, som en YAML-fil. Indlæs fra fil anvender den og føjer den til listen."
+  },
+  "presetNamePh": {
+    "message": "Navn på forudindstilling"
+  },
+  "presetName": {
+    "message": "Navn på forudindstilling"
+  },
+  "savePreset": {
+    "message": "Gem forudindstilling"
+  },
+  "savedPresets": {
+    "message": "Gemte forudindstillinger"
+  },
+  "load": {
+    "message": "Indlæs"
+  },
+  "delete": {
+    "message": "Slet"
+  },
+  "saveToFile": {
+    "message": "Gem til fil"
+  },
+  "loadFromFile": {
+    "message": "Indlæs fra fil"
+  },
+  "about": {
+    "message": "Om"
+  },
+  "aboutBody": {
+    "message": "Overgange er til sider, der ligger stille, såsom dashboards og skiltning. En side, der bevæger sig, eller som ser anderledes ud efter genindlæsning, kan flimre. Med en overgang genindlæses hver fane, når du forlader den. Musbevægelse eller et tastetryk sætter skiftet på pause i 3 sekunder."
+  },
+  "guideTitle": {
+    "message": "Sådan bruger du Itsa Tab Switcher"
+  },
+  "guideTocTitle": {
+    "message": "Indhold"
+  },
+  "guideQuickTitle": {
+    "message": "Hurtig start"
+  },
+  "guideStartingTitle": {
+    "message": "Når det starter"
+  },
+  "guideLead": {
+    "message": "Itsa Tab Switcher viser siderne i ét Chrome-vindue, én efter én. Brug det til en væg af dashboards, en foyer eller et pauserum, eller en enkel menu af billeder."
+  },
+  "guideStartTitle": {
+    "message": "Sæt det i gang"
+  },
+  "guideStep1": {
+    "message": "Åbn de sider, denne skærm skal vise, og log ind på hver af dem."
+  },
+  "guideStep2": {
+    "message": "Klik på ikonet for Itsa Tab Switcher."
+  },
+  "guideStep3": {
+    "message": "Indstil *Sekunder*. 10 er et godt sted at starte."
+  },
+  "guideStep4": {
+    "message": "Slå *Hold skærmen vågen* til, så skærmen ikke går i dvale."
+  },
+  "guideStep5": {
+    "message": "Til en væg eller en foyer slår du også *Fuld skærm ved start* og *Skjul markøren* til."
+  },
+  "guideStep6": {
+    "message": "Klik på *Start*. Ikonet viser et grønt ON. Klik på ikonet igen og derefter på *Stop*, når du er færdig. Første gang du klikker på *Start*, forklarer en kort note den adgang, Chrome derefter beder om. Vælg *Fortsæt* og derefter *Tillad* i Chrome."
+  },
+  "guideAccess": {
+    "message": "Uden denne adgang kan Itsa Tab Switcher ikke skifte faner. Hvis du vælger *Ikke nu* eller siger nej i Chrome, starter intet, og næste *Start* spørger igen. Udvidelsen bruger kun adgangen på siderne i det vindue, der skifter, og intet sendes væk fra denne computer."
+  },
+  "guidePause": {
+    "message": "Bevæg musen, eller tryk på en tast, så holder skærmen pause i 3 sekunder, så nogen kan bruge computeren. Så længe du bruger computeren, forbliver den på pause. Når du er færdig, lader du musen og tastaturet være, og så fortsætter den på den side, der var fremme."
+  },
+  "guideControls": {
+    "message": "Mens skærmen er sat på pause, viser nederste højre hjørne Forrige, Næste, Pause og Afspil. Pause holder siden fremme, indtil du vælger Afspil. Forrige og Næste hopper én side, uden animation, og bliver på pause."
+  },
+  "guideTransition": {
+    "message": "*Overgang* er animationen mellem sider. Overgange passer bedst til statiske sider, dashboards, billeder og videoer. Har du sider med dynamisk indhold, så lad den stå på *Ingen* for et rent klip."
+  },
+  "guidePagesTitle": {
+    "message": "Vælg siderne"
+  },
+  "guidePagesBody": {
+    "message": "Indtil du ændrer listen, får de første 60 faner i vinduet en tur. Åbn *Avancerede indstillinger*, linket under *Start*, når skærmen skal vise en fast liste."
+  },
+  "guidePagesEdit": {
+    "message": "Tilføj en side, fjern en, træk en række, eller dobbeltklik på dens tal og skriv en ny plads. Lad tiden stå tom for at bruge *Sekunder*. Skriv et tal, så siden bliver oppe i et andet tidsrum. Dobbeltklik på en adresse for at ændre den."
+  },
+  "guidePagesAllow": {
+    "message": "Første gang du gemmer en sideadresse, skal du vælge *Tillad*. Listen bliver på denne computer."
+  },
+  "guidePictures": {
+    "message": "Billedknappen ved siden af *Tilføj* tilføjer ét eller flere billeder (JPEG, PNG, GIF eller WebP) eller videoer (MP4, MOV eller WebM). Hver fil er sin egen række. Et stort billede bliver mindre, til det passer på skærmen. Et lille beholder sin størrelse. En video afspilles fra starten og gentages ikke."
+  },
+  "guideReload": {
+    "message": "Til et dashboard, der skal holdes ajour, slår du *Genindlæs hver fane, når du forlader den* til."
+  },
+  "guideLeaveTitle": {
+    "message": "Lad det køre"
+  },
+  "guideStartup": {
+    "message": "*Start når browseren åbnes*, under *Avancerede indstillinger*, starter skærmen igen, når Chrome åbner. Gem en forudindstilling, når skærmen er, som du vil have den. Det er den, opstarten bruger."
+  },
+  "guideHours": {
+    "message": "*Kør kun i de angivne timer* gør skærmen sort uden for de tider og henter den tilbage, når tiderne begynder."
+  },
+  "guideSound": {
+    "message": "*Slå lyden fra i vinduet*, hvis en side har lyd. Højttaleren på en række slår kun den side fra. Et billede har ingen højttaler, fordi det er stille. En video beholder én."
+  },
+  "guideResist": {
+    "message": "Hvis nogen kan nå skærmen, slår du *Modstå museinput* til, så et puf ikke sætter den på pause."
+  },
+  "guideFailed": {
+    "message": "Hvis en side ikke kan indlæses, for eksempel fordi netværket er nede, springer skærmen den over og viser den næste. Den prøver siden igen fra tid til anden og tager den med igen, så snart den indlæses. En side, der springes over, er markeret i listen under *Avancerede indstillinger*."
+  },
+  "guideStartingPass": {
+    "message": "Når du klikker på *Start* med en *Overgang* der ikke er *Ingen*, viser skærmen hver side én gang og vender tilbage til den side, du startede på. Sidens hjørne siger “Forbereder...”, mens det sker. Derefter skiftes siderne til at være fremme. Med *Ingen* begynder de med det samme."
+  },
+  "guideStartingStill": {
+    "message": "*Overgang* er til sider, der ligger stille, såsom dashboards og menuer. En side, der bevæger sig, eller som ser anderledes ud efter genindlæsning, kan flimre. Enhver overgang der ikke er *Ingen*, genindlæser en side, når du har forladt den. *Ingen* lader siden være, medmindre *Genindlæs hver fane, når du forlader den* er slået til."
+  },
+  "guideAdvOwn": {
+    "message": "Siden *Avancerede indstillinger* får aldrig en tur, så du kan lade den stå åben og ændre indstillingerne, når du har brug for det."
+  },
+  "guideAdvSwitch": {
+    "message": "*Skift* er, hvor længe hver side bliver, og hvordan skiftet til den næste ser ud."
+  },
+  "guideAdvSeconds": {
+    "message": "*Sekunder på hver fane* er tiden for hver side. En række under *Faner* kan give én side sin egen tid."
+  },
+  "guideAdvTransition": {
+    "message": "*Overgang* er animationen mellem sider. *Ingen* er et rent klip. *Tilfældig* bruger de effekter, du krydser af under *Tilfældig vælger fra*. Kryds mindst én af. ? ved siden af *Overgang* kan afspille en forhåndsvisning."
+  },
+  "guideAdvLength": {
+    "message": "*Overgangens længde* er, hvor længe den animation varer. Feltet er gråt, så længe *Ingen* er valgt."
+  },
+  "guideAdvReload": {
+    "message": "*Genindlæs hver fane, når du forlader den* opdaterer en side, efter skærmen går videre, så et dashboard holdes ajour. Med en valgt overgang opdateres sider allerede sådan."
+  },
+  "guideAdvResist": {
+    "message": "*Modstå museinput* er til en skærm, folk kan nå. Et puf sætter ikke skærmen på pause. Et tastetryk gør det stadig."
+  },
+  "guideAdvDisplay": {
+    "message": "*Skærm* er, hvad skærmen gør, mens den kører. De samme felter er i ikonets menu, undtagen *Start når browseren åbnes* og *Slå lyden fra i vinduet*, som kun er her."
+  },
+  "guideAdvAwake": {
+    "message": "*Hold skærmen vågen* holder skærmen fra at gå i dvale."
+  },
+  "guideAdvFull": {
+    "message": "*Fuld skærm ved start* fylder skærmen, når du trykker på *Start*, og når skærmen starter med Chrome. Forlader du fuld skærm, mens skærmen er sat på pause, sætter *Afspil* den tilbage."
+  },
+  "guideAdvStartup": {
+    "message": "*Start når browseren åbnes* starter skærmen, når Chrome åbner. Den bruger den forudindstilling, du sidst gemte eller indlæste. Gem forudindstillingen igen, når du har ændret noget."
+  },
+  "guideAdvCursor": {
+    "message": "*Skjul markøren* skjuler markøren, indtil nogen bevæger musen eller trykker på en tast. Det virker kun i fuld skærm."
+  },
+  "guideAdvWhite": {
+    "message": "*Baggrundsfarve* er farven bag et billede eller en video og hullerne i Flip- og Cube-overgange. Knappen viser den aktuelle farve; klik på den for at ændre farven. En egen farve kan skrives, f.eks. #3a7d8c. Sort er standarden."
+  },
+  "guideAdvMute": {
+    "message": "*Slå lyden fra i vinduet* slår lyden fra på alle sider, mens skærmen kører. *Stop* tænder lyden igen. En side, du selv har slået fra, bliver ved med at være stille."
+  },
+  "guideAdvTabs": {
+    "message": "*Faner* er listen over sider, skærmen viser."
+  },
+  "guideAdvTabsList": {
+    "message": "Indtil du ændrer listen, får de første 60 åbne faner en tur. Tilføj en side, fjern en, træk en række, eller dobbeltklik på dens tal og skriv en ny plads, og listen gemmes. Første gang vælger du *Tillad*. Listen bliver på denne computer. Den gemte adresse udelader alt efter et spørgsmålstegn. Dobbeltklik på en adresse for at ændre den."
+  },
+  "guideAdvTabsTime": {
+    "message": "Lad tiden i en række stå tom for at bruge sekunderne ovenfor. Skriv et tal, så siden bliver oppe i et andet tidsrum."
+  },
+  "guideAdvTabsImage": {
+    "message": "Billedknappen ved siden af *Tilføj* tilføjer ét eller flere billeder (JPEG, PNG, GIF eller WebP) eller videoer (MP4, MOV eller WebM). Hver fil er sin egen række. Et stort billede bliver mindre, til det passer. Et lille beholder sin størrelse. En video afspilles fra starten og gentages ikke. Billedknappen på rækken, eller den ved siden af *Tilføj*, kopierer en fil, du vælger, ind på pladsen. Billedknappen på en billed- eller videorække erstatter den fil, også når den virker."
+  },
+  "guideAdvTabsSound": {
+    "message": "Højttaleren på en række slår den side fra. *Slå lyden fra i vinduet* viser hver række som slået fra. Tænder du én række igen, slukkes *Slå lyden fra i vinduet*, og de andre rækker bliver stille. Et billede har ingen lydknap, fordi det er stille."
+  },
+  "guideAdvTabsReset": {
+    "message": "*Brug alle åbne faner* rydder listen og går tilbage til det, der er åbent. Forudindstillinger slettes ikke."
+  },
+  "guideAdvHours": {
+    "message": "Brug *Åbningstid*, når skærmen kun skal køre en del af dagen."
+  },
+  "guideAdvHoursOn": {
+    "message": "Sæt kryds ved *Kør kun i de angivne timer*. Hver dag har sin egen kontakt og sin egen start og slutning. Uden for de tider bliver skærmen sort, indtil tiderne begynder. Skærmen holdes vågen, så den er klar, når tiderne starter. Når timerne begynder, genindlæses alle faner, og skiftet starter igen."
+  },
+  "guideAdvHoursWork": {
+    "message": "Bevæg musen, eller tryk på en tast, så kommer siden tilbage, og computeren kan bruges. Efter et minut uden berøring bliver skærmen sort igen. Når *Modstå museinput* er slået til, er ét stød ikke nok."
+  },
+  "guideAdvHoursMidnight": {
+    "message": "Sluttidspunktet skal være senere end starten. Begge på 00:00 betyder hele dagen. For at køre forbi midnat slutter du én dag kl. 00:00 og starter den næste kl. 00:00."
+  },
+  "guideAdvPresets": {
+    "message": "En forudindstilling er denne side gemt under et navn: tiderne, overgangen, skærmfelterne, åbningstiderne og sidelisten. Hver rækkes lyd slået fra gemmes også."
+  },
+  "guideAdvPresetsUse": {
+    "message": "Skriv et navn, og vælg *Gem forudindstilling*. *Indlæs* lægger den opsætning tilbage. *Slet* fjerner den og lader det, der er på skærmen, være, som det er."
+  },
+  "guideAdvPresetsStartup": {
+    "message": "Den forudindstilling, du sidst gemte eller indlæste, er den, *Start når browseren åbnes* bruger."
+  },
+  "guideAdvPresetsNone": {
+    "message": "Vælg *Ingen* og derefter *Indlæs* for at rydde den forudindstilling, der bruges ved opstart."
+  },
+  "guideAdvPresetsFile": {
+    "message": "*Gem til fil* henter en kopi, du kan tage med til en anden computer. *Indlæs fra fil* lægger den kopi tilbage. Vælg billederne og videoerne igen dér. Logins følger ikke med."
+  },
+  "guideLimitsTitle": {
+    "message": "Begrænsninger"
+  },
+  "guideLimitsImagesTitle": {
+    "message": "Billeder"
+  },
+  "guideLimitsTabs": {
+    "message": "Listen rummer op til 60 faner eller sider. Billeder og videoer tæller med i de 60. Hvis en tilføjelse ville gå over 60, bliver intet fra den tilføjelse lagt på listen. Uden en gemt liste bruger skærmen de første 60 faner i vinduet. Tiden på en række kan være fra 1 sekund til 3600 sekunder, som er en time. Tiden for hver side bruger samme interval."
+  },
+  "guideLimitsImages": {
+    "message": "Et billede er en JPEG-, PNG-, GIF- eller WebP-fil på op til 30 MB. En fil der er større, tom eller af en anden type, bliver ikke tilføjet. To filer med samme navn er én række."
+  },
+  "guideLimitsVideo": {
+    "message": "En video er en MP4-, MOV- eller WebM-fil. Den skal være 1 minut eller kortere, 400 MB eller mindre og ikke større end 4K. MKV og AVI accepteres ikke, da Chrome ikke kan afspille dem."
+  },
+  "guideLimitsVideoTime": {
+    "message": "Sekunderne på en videorække starter ved klippets længde, rundet op til næste hele sekund, og aldrig over 60. Du kan sænke tallet. Du kan ikke hæve det over klippets længde."
+  },
+  "guideLimitsTransitionsTitle": {
+    "message": "Overgange"
+  },
+  "guideLimitsTransitions": {
+    "message": "Overgange egner sig bedst til dashboards, billeder, video og statiske websider. En tung webside, hvis indhold bliver ved med at ændre sig, kan blinke. Vælg *Ingen* til den slags sider."
+  },
+  "guideBackToTop": {
+    "message": "Tilbage til toppen"
+  },
+  "preview": {
+    "message": "Forhåndsvisning"
+  },
+  "transitionPreview": {
+    "message": "Forhåndsvisning af overgangen"
+  },
+  "previewFrame": {
+    "message": "Forhåndsvisning af overgangen"
+  },
+  "previewSelect": {
+    "message": "Overgang der skal forhåndsvises"
+  },
+  "play": {
+    "message": "Afspil"
+  },
+  "previewLength": {
+    "message": "Afspilles med den overgangslængde, der er sat under Skift."
+  },
+  "close": {
+    "message": "Luk"
+  },
+  "page1": {
+    "message": "Side 1"
+  },
+  "page2": {
+    "message": "Side 2"
+  },
+  "image": {
+    "message": "Billede"
+  },
+  "video": {
+    "message": "Video"
+  },
+  "secondsOnTitle": {
+    "message": "Sekunder for $TITLE$",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "zoomEach": {
+    "message": "Vælg en zoom for hver side."
+  },
+  "secUnit": {
+    "message": "s"
+  },
+  "remove": {
+    "message": "Fjern"
+  },
+  "removeName": {
+    "message": "Fjern $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "muteName": {
+    "message": "Slå lyden fra for $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "unmuteName": {
+    "message": "Slå lyden til for $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "orderPlace": {
+    "message": "Plads for $TITLE$. Dobbeltklik for at skrive en ny plads.",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "moveTitle": {
+    "message": "Flyt $TITLE$. Træk, eller brug pil op og pil ned.",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "noPresets": {
+    "message": "Ingen forudindstillinger endnu"
+  },
+  "namePreset": {
+    "message": "Navngiv forudindstillingen."
+  },
+  "updatedName": {
+    "message": "Opdateret: $NAME$.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "savedName": {
+    "message": "Gemt: $NAME$.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "loadedName": {
+    "message": "Indlæst: $NAME$.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "loadedNone": {
+    "message": "Opstart bruger indstillingerne, der allerede er på denne computer."
+  },
+  "savedFile": {
+    "message": "Gemt: $NAME$.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "nameBeforeFile": {
+    "message": "Navngiv forudindstillingen, eller vælg en, før du gemmer en fil."
+  },
+  "fileTooLarge": {
+    "message": "Filen er for stor."
+  },
+  "fileNotConfig": {
+    "message": "Filen er ikke en konfiguration."
+  },
+  "imported": {
+    "message": "Importeret"
+  },
+  "loadedReplaced": {
+    "message": "Indlæst: $NAME$. Den erstattede forudindstillingen med det navn.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "loadedListed": {
+    "message": "Indlæst: $NAME$. Den er på listen over forudindstillinger.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "deletedName": {
+    "message": "Slettet: $NAME$.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "tabsListFailed": {
+    "message": "Chrome kunne ikke vise fanerne i dette vindue."
+  },
+  "tabFailed": {
+    "message": "Siden er i stykker. Prøves igen i næste runde."
+  },
+  "noPagesOpen": {
+    "message": "Der er ingen websider åbne i dette vindue."
+  },
+  "noPagesListed": {
+    "message": "Ingen sider på listen. Tilføj en nedenfor."
+  },
+  "pickerFailed": {
+    "message": "Chrome kunne ikke åbne filvælgeren."
+  },
+  "fileUnreadable": {
+    "message": "$NAME$ kunne ikke læses.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "thatFile": {
+    "message": "Filen"
+  },
+  "imageRejected": {
+    "message": "$NAME$: $PROBLEM$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "problem": {
+        "content": "$2"
+      }
+    }
+  },
+  "imageType": {
+    "message": "Brug et JPEG-, PNG-, GIF- eller WebP-billede."
+  },
+  "skippedOne": {
+    "message": "1 mere blev sprunget over."
+  },
+  "skippedMany": {
+    "message": "$COUNT$ mere blev sprunget over.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "imagesFailed": {
+    "message": "Chrome kunne ikke åbne de billeder."
+  },
+  "copyFailed": {
+    "message": "Chrome kunne ikke gemme en kopi af den."
+  },
+  "listAddDenied": {
+    "message": "Det ville gå over $COUNT$ sider, så det blev ikke tilføjet.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "listShows": {
+    "message": "Listen viser de første $COUNT$ sider.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "enterAddress": {
+    "message": "Skriv en webadresse, f.eks. example.com."
+  },
+  "chooseImage": {
+    "message": "Vælg en billedfil."
+  },
+  "fileEmpty": {
+    "message": "Filen er tom."
+  },
+  "imageTooBig": {
+    "message": "Billedet er over 30 MB."
+  },
+  "addMedia": {
+    "message": "Tilføj billede eller video"
+  },
+  "mediaType": {
+    "message": "Brug et JPEG-, PNG-, GIF- eller WebP-billede eller en MP4-, MOV- eller WebM-video."
+  },
+  "videoTooBig": {
+    "message": "Videoen er over 400 MB."
+  },
+  "videoTooLong": {
+    "message": "Videoen er længere end 1 minut."
+  },
+  "videoTooLarge": {
+    "message": "Videoen er større end 4K."
+  },
+  "videoCantPlay": {
+    "message": "Chrome kan ikke afspille den video. Gem den som MP4, og prøv igen."
+  },
+  "slideMissing": {
+    "message": "Dette slide har intet billede."
+  },
+  "slideAgain": {
+    "message": "Tilføj denne fil igen under Avancerede indstillinger."
+  },
+  "paused": {
+    "message": "På pause"
+  },
+  "controlPrev": {
+    "message": "Forrige side"
+  },
+  "controlNext": {
+    "message": "Næste side"
+  },
+  "controlHold": {
+    "message": "Pause"
+  },
+  "controlPlay": {
+    "message": "Afspil"
+  },
+  "working": {
+    "message": "Forbereder..."
+  },
+  "helpSwitchingIntro": {
+    "message": "Hvor længe hver fane bliver på skærmen, og hvordan skiftet mellem faner ser ud."
+  },
+  "helpSwitchingSeconds": {
+    "message": "1 til 3600. Musbevægelse eller et tastetryk sætter skiftet på pause i 3 sekunder. Derefter starter den fulde tid forfra på den aktuelle fane."
+  },
+  "helpSwitchingTransition": {
+    "message": "Ingen er et øjeblikkeligt klip. Alle andre valg animerer skiftet. Overgange egner sig bedst til dashboards, billeder, video og statiske websider. En tung webside, hvis indhold bliver ved med at ændre sig, kan blinke. Vælg Ingen til den slags side. På Chromes egne sider, som den nye fane, er skiftet altid et klip."
+  },
+  "helpSwitchingLength": {
+    "message": "1 til 10 sekunder, i trin på 0,5. Nedtonet så længe Ingen er valgt."
+  },
+  "helpSwitchingReload": {
+    "message": "Genindlæser den fane, du lige forlod, i baggrunden, så den er opdateret, når den kommer tilbage. Med en overgang sker det altid, fordi en skjult fane ellers ville vise det sidste billede af overgangen et øjeblik."
+  },
+  "helpTransitionIntro": {
+    "message": "Hvordan skiftet fra én fane til den næste ser ud."
+  },
+  "helpTransitionNone": {
+    "message": "Et øjeblikkeligt klip uden animation. Forhåndsvisningen nedenfor starter på den valgte effekt, eller på Fløjdøre når Ingen eller Tilfældig er valgt."
+  },
+  "helpPopupNone": {
+    "message": "Et øjeblikkeligt klip uden animation."
+  },
+  "helpResistIntro": {
+    "message": "Til skærme, som folk kan nå, såsom en foyer eller en disk."
+  },
+  "helpResistWhatTitle": {
+    "message": "Hvad det gør"
+  },
+  "helpResistWhat": {
+    "message": "Normalt sætter enhver musebevægelse skiftet på pause i 3 sekunder. Med dette slået til skal der flere bevægelser til inden for 2 sekunder, så et bump eller en hånd, der passerer, gør ingenting."
+  },
+  "helpResistChangeTitle": {
+    "message": "Ændre noget"
+  },
+  "helpResistChange": {
+    "message": "Bevæg musen roligt et øjeblik. Skiftet sættes på pause og bliver der, så længe du fortsætter. Brug derefter siden som sædvanligt."
+  },
+  "helpResistCursorTitle": {
+    "message": "Skjult markør"
+  },
+  "helpResistCursor": {
+    "message": "Med Skjul markøren slået til lader et enkelt bump markøren være skjult. Den kommer tilbage, når pausen begynder."
+  },
+  "helpRandomIntro": {
+    "message": "Hvilke effekter Tilfældig må vælge. Listen vises kun, mens Tilfældig er valgt."
+  },
+  "helpRandomHowTitle": {
+    "message": "Hvordan det vælger"
+  },
+  "helpRandomHow": {
+    "message": "Hver markeret effekt kan afspilles op til to gange, før hver markeret effekt har spillet én gang. Derefter starter en ny runde. Den samme effekt spiller ikke to gange i træk, når der er et andet valg."
+  },
+  "helpRandomOneTitle": {
+    "message": "Mindst én"
+  },
+  "helpRandomOne": {
+    "message": "Tilfældig skal have én effekt, så det sidste felt kan ikke fravælges. Ingen lader kun Fløjdøre være markeret, medmindre én effekt allerede er den eneste."
+  },
+  "helpDisplayIntro": {
+    "message": "Hvordan skærmen opfører sig under skiftet."
+  },
+  "helpDisplayAwake": {
+    "message": "Forhindrer skærmen i at sove, mens skiftet er slået til."
+  },
+  "helpDisplayFull": {
+    "message": "Gør vinduet til fuld skærm, når du trykker Start, eller når Start når browseren åbnes starter det. Forlader du fuld skærm, mens skærmen er sat på pause, sætter Afspil den tilbage."
+  },
+  "helpDisplayStartup": {
+    "message": "Når Chrome åbnes, starter skiftet i det vindue, der har fokus. Den forudindstilling, du sidst gemte eller indlæste, anvendes først. Uden forudindstilling starter det med de indstillinger, der allerede er på denne computer. Nyttigt til foyer- og NOC-skærme, der genstarter på grund af opdateringer."
+  },
+  "helpDisplayCursor": {
+    "message": "Skjuler markøren på siden under skiftet, indtil du bevæger musen eller trykker på en tast. Virker kun i et vindue i fuld skærm."
+  },
+  "helpDisplayWhite": {
+    "message": "Farven bag et billede eller en video og hullerne i Flip- og Cube-overgange. En egen farve kan skrives, f.eks. #3a7d8c. Sort er standarden. Et vindue og fuldskærm bruger samme farve."
+  },
+  "helpPopupImageBg": {
+    "message": "Farven bag et billede eller en video og hullerne i Flip- og Cube-overgange."
+  },
+  "helpDisplayMute": {
+    "message": "Slår lyden fra på hver fane i det vindue, der skifter, mens skiftet er slået til, også faner der åbnes senere. Stop slår lyden til igen på de faner, som denne indstilling slukkede. En fane, du selv har slået fra, forbliver tavs."
+  },
+  "helpTabsIntro": {
+    "message": "Vælg de sider, denne skærm viser, og hvor længe hver bliver."
+  },
+  "helpTabsListTitle": {
+    "message": "Listen"
+  },
+  "helpTabsList": {
+    "message": "Den starter som de websider, der er åbne nu. Skiftet bliver ved med at bruge hver fane i vinduet, indtil du ændrer listen. Derefter bruger det kun disse sider, i denne rækkefølge, og åbner sider, der lukkes, mens skiftet er slået til."
+  },
+  "helpTabsOrderTitle": {
+    "message": "Rækkefølge"
+  },
+  "helpTabsOrder": {
+    "message": "Træk prikkerne til venstre for en række for at flytte den side op eller ned. Når prikkerne er valgt, flytter pil op og pil ned den også. Skiftet følger denne rækkefølge, fra oven og ned, og starter så forfra. Fanerne i browseren flytter sig, så de passer. Dobbeltklik på tallet, eller vælg det og tryk på Enter, for at skrive en ny plads."
+  },
+  "helpTabsTimeTitle": {
+    "message": "Tid"
+  },
+  "helpTabsTime": {
+    "message": "En tom tid bruger sekunderne ovenfor. Skriv et tal for at lade den side blive i en anden tid. Sider med samme adresse deler én række."
+  },
+  "zoomFor": {
+    "message": "Zoom for $TITLE$, $PERCENT$",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      },
+      "percent": {
+        "content": "$2"
+      }
+    }
+  },
+  "zoomDefault": {
+    "message": "Brug standard"
+  },
+  "zoomNote": {
+    "message": "Gælder kun, mens dette vindue skifter. Chromes egen zoom for webstedet ændres ikke."
+  },
+  "zoomMedia": {
+    "message": "Billeder og videoer tilpasses skærmen."
+  },
+  "helpTabsZoomTitle": {
+    "message": "Zoom"
+  },
+  "helpTabsZoom": {
+    "message": "Vælg \"Vælg en zoom for hver side\" for zoom pr. side. 100 % lader den stå ved Chromes egen zoom. To sider på samme websted kan have forskellig størrelse. (Chrome kan ikke dette af sig selv) Chromes egen zoom for webstedet ændres ikke."
+  },
+  "guideZoom": {
+    "message": "Markér *Vælg en zoom for hver side* for at vise en zoomknap på hver række. Fjernes markeringen, bliver størrelserne gemt, og Chromes egen zoom bruges, indtil du markerer igen. Zoom-knappen på en række bestemmer, hvor stor siden ser ud, mens der skiftes. 100 % lader siden stå ved Chromes egen zoom. To sider på samme websted kan have forskellig størrelse. Stop sætter hver side tilbage. Et billede eller en video har ingen zoomknap, fordi de tilpasses skærmen."
+  },
+  "helpTabsAddTitle": {
+    "message": "Tilføje og fjerne"
+  },
+  "helpTabsAdd": {
+    "message": "Tilføj tager en webadresse. Dobbeltklik på en adresse i en række for at ændre den. Billedknappen tilføjer billeder (JPEG, PNG, GIF eller WebP, op til 30 MB) eller videoer (MP4, MOV eller WebM, op til 1 minut, 400 MB og 4K). En kopi gemmes på denne computer. Det samme filnavn er én række, og den sidst valgte vises. Fjern fjerner den række og lukker fanen. Billedknappen på en billed- eller videorække erstatter den fil, også når den virker."
+  },
+  "helpTabsImageTitle": {
+    "message": "Hvordan et billede vises"
+  },
+  "helpTabsImage": {
+    "message": "Et billede, der er større end vinduet, skaleres ned, til det passer, i fuld skærm eller ej. Et mindre billede beholder sin størrelse, centreret. Et bredt billede har baggrundsfarve over og under. Et højt billede har baggrundsfarve i siderne."
+  },
+  "helpTabsSavedTitle": {
+    "message": "Hvad der gemmes"
+  },
+  "helpTabsSaved": {
+    "message": "Den første ændring, der indeholder en webadresse, spørger, før adressen gemmes. Adresser og billedfilnavne bliver på denne computer og sendes aldrig nogen steder hen. Fjerner du udvidelsen, slettes de. Billedfilen slettes ikke. Fjerner du udvidelsen, slettes kopierne af billeder og videoer også."
+  },
+  "helpHoursIntro": {
+    "message": "Kør kun i angivne timer, såsom åbningstid for en foyerskærm."
+  },
+  "helpHoursOutsideTitle": {
+    "message": "Uden for timerne"
+  },
+  "helpHoursOutside": {
+    "message": "Skærmen toner til sort, og skiftet stopper. Chrome kan ikke slukke en skærm, så den viser sort."
+  },
+  "helpHoursDayTitle": {
+    "message": "Hver dag"
+  },
+  "helpHoursDay": {
+    "message": "Hver dag har sin egen kontakt og sine egne tider, såsom en kort lørdag og en lukket søndag. En dag, der er slået fra, bliver slået fra."
+  },
+  "helpHoursMidnightTitle": {
+    "message": "Efter midnat"
+  },
+  "helpHoursMidnight": {
+    "message": "Sluttidspunktet skal være senere end starten. 00:00 som slut betyder indtil midnat, og næste dag starter kl. 00:00 for at fortsætte. Begge tidspunkter på 00:00 betyder hele den dag. 08:00 til 08:00 er ikke et vindue."
+  },
+  "helpHoursWorkTitle": {
+    "message": "Arbejde på computeren"
+  },
+  "helpHoursWork": {
+    "message": "Bevæg musen eller tryk på en tast, så kommer siden tilbage. Med Modstå museinput slået til kræves en rolig bevægelse, ikke et enkelt bump. Skiftet forbliver slået fra. Efter 60 sekunder uden input bliver skærmen sort igen."
+  },
+  "helpHoursBeginTitle": {
+    "message": "Når timerne begynder"
+  },
+  "helpHoursBegin": {
+    "message": "Hver fane genindlæses, skærmen toner tilbage, og skiftet fortsætter."
+  },
+  "helpPresetsIntro": {
+    "message": "Gem en navngivet kopi af alle indstillinger på denne side."
+  },
+  "helpPresetsSavedTitle": {
+    "message": "Hvad der gemmes"
+  },
+  "helpPresetsSaved": {
+    "message": "Sekunderne, overgangen og dens længde, listen for Tilfældig, Skærm, Åbningstid og den gemte liste med Faner med eventuelle tider. Den husker ikke, om skiftet er slået til, eller i hvilket vindue det kører. Hver rækkes lyd og zoom gemmes også."
+  },
+  "helpPresetsActionsTitle": {
+    "message": "Gem, indlæs, slet"
+  },
+  "helpPresetsActions": {
+    "message": "Gem forudindstilling gemmer indstillingerne, som de er nu. At gemme det samme navn erstatter den forudindstilling. Indlæs anvender den. Slet fjerner forudindstillingen og lader de aktuelle indstillinger være, som de er. Vælg Ingen og derefter Indlæs for at rydde den forudindstilling, der bruges ved opstart."
+  },
+  "helpPresetsFileTitle": {
+    "message": "Forudindstillingsfiler"
+  },
+  "helpPresetsFile": {
+    "message": "Gem til fil henter disse indstillinger som en YAML-fil opkaldt efter den forudindstilling, du skrev eller valgte. Indlæs fra fil læser en fil, du vælger, anvender den og gemmer den på listen under navnet i filen, så den stadig er der efter en genstart. En forudindstilling uden navn bruger filnavnet. En forudindstilling med samme navn erstattes. En fil, du allerede har gemt, bliver, hvor du lagde den, når udvidelsen fjernes. En fil med sideadresser spørger, før den første adresse gemmes."
+  },
+  "helpPresetsWhereTitle": {
+    "message": "Hvor det bliver"
+  },
+  "helpPresetsWhere": {
+    "message": "Forudindstillinger bliver på denne computer og sendes aldrig nogen steder hen. Den du sidst gemte eller indlæste, er den som Start når browseren åbnes bruger. En forudindstilling med sideadresser spørger, før den første adresse gemmes, på samme måde som Faner."
+  },
+  "missingTitle": {
+    "message": "Nogle filer er ikke længere på denne computer"
+  },
+  "missingIntro": {
+    "message": "Forudindstillingen indlæses stadig. Skærmen springer disse over, indtil du tilføjer dem igen."
+  },
+  "missingProceed": {
+    "message": "Fortsæt"
+  },
+  "tabFileMissing": {
+    "message": "Mangler. Springes over, indtil du tilføjer den igen."
+  },
+  "guideAdvPresetsMissing": {
+    "message": "Hvis et billede eller en video i den forudindstilling ikke længere er på denne computer, viser Indlæs filnavnene. Fortsæt indlæser forudindstillingen. Rækken markeres, og skærmen springer den fil over, indtil du tilføjer den igen. Billedknappen på rækken, eller den ved siden af *Tilføj*, kopierer en fil, du vælger, ind på pladsen."
+  },
+  "guideLimitsHealTitle": {
+    "message": "Selvhelbredelse"
+  },
+  "guideLimitsHealPages": {
+    "message": "En side, der ikke indlæses, springes over, og rækken markeres. Skærmen prøver siden igen og viser den, når den indlæses."
+  },
+  "guideLimitsHealFiles": {
+    "message": "Et billede eller en video kopieres, når du tilføjer det, og skærmen bliver ved med at bruge den kopi. At slette originalen, mens en fremvisning kører, ændrer ikke fremvisningen. Hvis den mellemlagrede kopi mangler, springes lysbilledet over, og rækken markeres. Brug billedknappen på rækken, eller den ved siden af *Tilføj*, til at gendanne et defekt billede eller en defekt video."
+  },
+  "guideLimitsUpgradeTitle": {
+    "message": "Hvornår du skal skifte"
+  },
+  "guideLimitsUpgrade": {
+    "message": "Denne udvidelse kører ét Chrome-vindue på én computer. Den styrer ikke en gruppe skærme fra ét sted, og den fører ikke en log og sender ikke beskeder. Den passer til en væg af dashboards, en foyer eller et pauserum og en enkel menu af billeder: siderne bliver logget ind på den maskine, billederne bliver på den computer, og åbningstider og en forudindstilling er nok til den ene skærm. Skærme, der kræver fjernovervågning og logning eller central administration, kræver et andet værktøj."
+  },
+  "replaceFile": {
+    "message": "Erstat $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "editAddress": {
+    "message": "Dobbeltklik for at ændre denne adresse."
+  },
+  "addressOnList": {
+    "message": "Den adresse er allerede på listen."
+  },
+  "usingEvery": {
+    "message": "Alle åbne faner bruges. Der gemmes intet."
+  },
+  "accessTitle": {
+    "message": "Ét trin mere"
+  },
+  "accessWhy": {
+    "message": "For at tilføje overgange og holde pause, når du bevæger musen, skal Chrome have dit OK. Klik på Tillad på næste skærm."
+  },
+  "accessPrivate": {
+    "message": "Intet forlader din computer."
+  },
+  "accessContinue": {
+    "message": "Fortsæt"
+  },
+  "accessLater": {
+    "message": "Ikke nu"
+  }
+}

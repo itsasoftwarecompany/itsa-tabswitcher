@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en" data-i18n-doc-title="extName">
+<head>
+  <meta charset="utf-8">
+  <title>Itsa Tab Switcher</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <img class="mark" src="icons/icon128.png" alt="" width="20" height="20">
+      <h1 data-i18n="extName">Itsa Tab Switcher</h1>
+    </div>
+    <a id="help" class="help" href="about.html" data-i18n-aria="guideTitle" aria-label="How to use Itsa Tab Switcher">?</a>
+  </header>
+  <label for="seconds" data-i18n="seconds">Seconds</label>
+  <div class="timefield">
+    <input id="seconds" type="number" min="1" max="3600" step="1" value="10">
+    <span class="spin">
+      <button type="button" class="spin-up" data-for="seconds" data-min="1" data-i18n-aria="oneSecondMore" aria-label="One second more"><svg viewBox="0 0 10 6" aria-hidden="true"><path d="M1 5.2 5 1.2 9 5.2"/></svg></button>
+      <button type="button" class="spin-down" data-for="seconds" data-min="-1" data-i18n-aria="oneSecondLess" aria-label="One second less"><svg viewBox="0 0 10 6" aria-hidden="true"><path d="M1 .8 5 4.8 9 .8"/></svg></button>
+    </span>
+  </div>
+  <div class="field-head">
+    <label for="transition" data-i18n="transition">Transition</label>
+    <button type="button" class="help" id="transitionHelp" data-i18n-aria="helpTransition" aria-label="Help: Transition">?</button>
+  </div>
+  <select id="transition">
+    <option value="none" data-i18n="fx_none">None</option>
+    <option value="random" data-i18n="fx_random">Random</option>
+    <option disabled>────────</option>
+    <option value="barn-doors" data-i18n="fx_barn_doors">Barn doors</option>
+    <option value="blinds" data-i18n="fx_blinds">Blinds</option>
+    <option value="blur-fade" data-i18n="fx_blur_fade">Blur and fade</option>
+    <option value="clock" data-i18n="fx_clock">Clock</option>
+    <option value="cube" data-i18n="fx_cube">Cube</option>
+    <option value="diamonds" data-i18n="fx_diamonds">Diamonds</option>
+    <option value="dissolve" data-i18n="fx_dissolve">Dissolve</option>
+    <option value="door" data-i18n="fx_door">Door</option>
+    <option value="fade-black" data-i18n="fx_fade_black">Fade through black</option>
+    <option value="fade-white" data-i18n="fx_fade_white">Fade through white</option>
+    <option value="fall" data-i18n="fx_fall">Fall</option>
+    <option value="flip" data-i18n="fx_flip">Flip</option>
+    <option value="iris" data-i18n="fx_iris">Iris</option>
+    <option value="pinch-whirl" data-i18n="fx_pinch_whirl">Pinch and whirl</option>
+    <option value="push-left" data-i18n="fx_push_left">Push left</option>
+    <option value="push-right" data-i18n="fx_push_right">Push right</option>
+    <option value="push-up" data-i18n="fx_push_up">Push up</option>
+    <option value="shutters" data-i18n="fx_shutters">Shutters</option>
+    <option value="slide-left" data-i18n="fx_slide_left">Slide left</option>
+    <option value="slide-right" data-i18n="fx_slide_right">Slide right</option>
+    <option value="slide-up" data-i18n="fx_slide_up">Slide up</option>
+    <option value="slow-zoom" data-i18n="fx_slow_zoom">Slow zoom</option>
+    <option value="split" data-i18n="fx_split">Split</option>
+    <option value="squares" data-i18n="fx_squares">Squares</option>
+    <option value="swipe-down" data-i18n="fx_swipe_down">Swipe down</option>
+    <option value="swipe-left" data-i18n="fx_swipe_left">Swipe left</option>
+    <option value="swipe-right" data-i18n="fx_swipe_right">Swipe right</option>
+    <option value="swipe-up" data-i18n="fx_swipe_up">Swipe up</option>
+    <option value="zoom-in" data-i18n="fx_zoom_in">Zoom in</option>
+    <option value="zoom-out" data-i18n="fx_zoom_out">Zoom out</option>
+  </select>
+  <label id="lengthLabel" for="length" data-i18n="transitionLength">Transition length</label>
+  <div class="timefield">
+    <input id="length" type="number" min="1" max="10" step="0.5" value="2">
+    <span class="spin">
+      <button type="button" class="spin-up" data-for="length" data-min="1" data-i18n-aria="halfSecondMore" aria-label="Half a second more"><svg viewBox="0 0 10 6" aria-hidden="true"><path d="M1 5.2 5 1.2 9 5.2"/></svg></button>
+      <button type="button" class="spin-down" data-for="length" data-min="-1" data-i18n-aria="halfSecondLess" aria-label="Half a second less"><svg viewBox="0 0 10 6" aria-hidden="true"><path d="M1 .8 5 4.8 9 .8"/></svg></button>
+    </span>
+  </div>
+  <div class="bgpick" id="imageBgPick">
+    <div class="bgpick-row">
+      <button type="button" class="bgpick-btn" aria-haspopup="listbox" aria-expanded="false"><span class="bgpick-swatch" aria-hidden="true"></span></button>
+      <span data-i18n="imageBg">Background color</span>
+      <button type="button" class="help" id="imageBgHelp" data-i18n-aria="helpImageBg" aria-label="Help: Background color">?</button>
+    </div>
+    <div class="bgpick-menu" role="listbox" hidden></div>
+  </div>
+  <label class="check"><input id="keepAwake" type="checkbox"> <span data-i18n="keepAwake">Keep display awake</span></label>
+  <label class="check"><input id="fullscreenOnStart" type="checkbox"> <span data-i18n="fullscreenOnStart">Fullscreen on start</span></label>
+  <label class="check"><input id="hideCursor" type="checkbox"> <span><span data-i18n="hideCursor">Hide cursor</span> <small><em data-i18n="requiresFullscreen">(requires fullscreen)</em></small></span></label>
+  <button id="toggle" type="button" data-i18n="start">Start</button>
+  <button id="advanced" type="button" class="link" data-i18n="advancedOptions">Advanced options</button>
+  <dialog id="accessDialog" aria-labelledby="accessTitle">
+    <h2 id="accessTitle" data-i18n="accessTitle">One more step</h2>
+    <p data-i18n="accessWhy">To add transitions and pause when you move the mouse, Chrome needs your OK. Click Allow on the next screen.</p>
+    <p class="hint" data-i18n="accessPrivate">Nothing leaves your computer.</p>
+    <div class="actions">
+      <button type="button" id="accessContinue" data-i18n="accessContinue">Continue</button>
+      <button type="button" id="accessLater" data-i18n="accessLater">Not now</button>
+    </div>
+  </dialog>
+  <dialog id="helpDialog" aria-labelledby="helpTitle">
+    <h2 id="helpTitle"></h2>
+    <p id="helpIntro" class="hint"></p>
+    <div id="helpCards"></div>
+    <section id="helpPreview" hidden>
+      <h3 data-i18n="transitionPreview">Transition Preview</h3>
+      <div class="preview-body">
+        <iframe id="previewFrame" data-i18n-title="previewFrame" title="Transition preview" tabindex="-1"></iframe>
+        <div class="preview-controls">
+          <select id="previewEffect" data-i18n-aria="previewSelect" aria-label="Transition to preview"></select>
+          <button type="button" id="previewPlay" data-i18n="play">Play</button>
+        </div>
+        <p class="hint" data-i18n="previewLength">Plays at the transition length set under Switching.</p>
+      </div>
+    </section>
+    <div class="actions">
+      <button type="button" id="helpDone" data-i18n="close">Close</button>
+    </div>
+  </dialog>
+  <script src="i18n.js"></script>
+  <script src="images.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

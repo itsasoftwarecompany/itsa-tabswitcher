@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en" data-i18n-doc-title="optionsTitle">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Advanced options - Itsa Tab Switcher</title>
+  <link rel="stylesheet" href="options.css">
+</head>
+<body>
+  <main>
+    <header>
+      <img class="mark" src="icons/icon128.png" alt="" width="28" height="28">
+      <h1 data-i18n="advancedOptions">Advanced options</h1>
+      <a class="help" href="about.html" target="_blank" rel="noopener" data-i18n-aria="guideTitle" aria-label="How to use Itsa Tab Switcher">?</a>
+    </header>
+
+
+    <section aria-labelledby="sw-h">
+      <div class="head"><h2 id="sw-h" data-i18n="switching">Switching</h2><button type="button" class="help" data-help="switching" data-i18n-aria="helpSwitching" aria-label="Help: Switching">?</button></div>
+      <div class="field">
+        <label id="secondsLabel" for="seconds" data-i18n="secondsOnEach">Seconds on each tab</label>
+        <div class="timefield">
+          <input id="seconds" type="number" min="1" max="3600" step="1" value="10">
+          <span class="spin">
+            <button type="button" class="spin-up" data-for="seconds" data-min="1" data-i18n-aria="oneSecondMore" aria-label="One second more"><svg viewBox="0 0 10 6" aria-hidden="true"><path d="M1 5.2 5 1.2 9 5.2"/></svg></button>
+            <button type="button" class="spin-down" data-for="seconds" data-min="-1" data-i18n-aria="oneSecondLess" aria-label="One second less"><svg viewBox="0 0 10 6" aria-hidden="true"><path d="M1 .8 5 4.8 9 .8"/></svg></button>
+          </span>
+        </div>
+      </div>
+      <div class="field">
+        <div class="head"><label for="transition" data-i18n="transition">Transition</label><button type="button" class="help" data-help="transition" data-i18n-aria="helpTransition" aria-label="Help: Transition">?</button></div>
+        <select id="transition">
+          <option value="none" data-i18n="fx_none">None</option>
+          <option value="random" data-i18n="fx_random">Random</option>
+          <option disabled>────────</option>
+          <option value="barn-doors" data-i18n="fx_barn_doors">Barn doors</option>
+          <option value="blinds" data-i18n="fx_blinds">Blinds</option>
+          <option value="blur-fade" data-i18n="fx_blur_fade">Blur and fade</option>
+          <option value="clock" data-i18n="fx_clock">Clock</option>
+          <option value="cube" data-i18n="fx_cube">Cube</option>
+          <option value="diamonds" data-i18n="fx_diamonds">Diamonds</option>
+          <option value="dissolve" data-i18n="fx_dissolve">Dissolve</option>
+          <option value="door" data-i18n="fx_door">Door</option>
+          <option value="fade-black" data-i18n="fx_fade_black">Fade through black</option>
+          <option value="fade-white" data-i18n="fx_fade_white">Fade through white</option>
+          <option value="fall" data-i18n="fx_fall">Fall</option>
+          <option value="flip" data-i18n="fx_flip">Flip</option>
+          <option value="iris" data-i18n="fx_iris">Iris</option>
+          <option value="pinch-whirl" data-i18n="fx_pinch_whirl">Pinch and whirl</option>
+          <option value="push-left" data-i18n="fx_push_left">Push left</option>
+          <option value="push-right" data-i18n="fx_push_right">Push right</option>
+          <option value="push-up" data-i18n="fx_push_up">Push up</option>
+          <option value="shutters" data-i18n="fx_shutters">Shutters</option>
+          <option value="slide-left" data-i18n="fx_slide_left">Slide left</option>
+          <option value="slide-right" data-i18n="fx_slide_right">Slide right</option>
+          <option value="slide-up" data-i18n="fx_slide_up">Slide up</option>
+          <option value="slow-zoom" data-i18n="fx_slow_zoom">Slow zoom</option>
+          <option value="split" data-i18n="fx_split">Split</option>
+          <option value="squares" data-i18n="fx_squares">Squares</option>
+          <option value="swipe-down" data-i18n="fx_swipe_down">Swipe down</option>
+          <option value="swipe-left" data-i18n="fx_swipe_left">Swipe left</option>
+          <option value="swipe-right" data-i18n="fx_swipe_right">Swipe right</option>
+          <option value="swipe-up" data-i18n="fx_swipe_up">Swipe up</option>
+          <option value="zoom-in" data-i18n="fx_zoom_in">Zoom in</option>
+          <option value="zoom-out" data-i18n="fx_zoom_out">Zoom out</option>
+        </select>
+      </div>
+      <div class="field">
+        <label id="lengthLabel" for="length" data-i18n="transitionLength">Transition length</label>
+        <div class="timefield">
+          <input id="length" type="number" min="1" max="10" step="0.5" value="2">
+          <span class="spin">
+            <button type="button" class="spin-up" data-for="length" data-min="1" data-i18n-aria="halfSecondMore" aria-label="Half a second more"><svg viewBox="0 0 10 6" aria-hidden="true"><path d="M1 5.2 5 1.2 9 5.2"/></svg></button>
+            <button type="button" class="spin-down" data-for="length" data-min="-1" data-i18n-aria="halfSecondLess" aria-label="Half a second less"><svg viewBox="0 0 10 6" aria-hidden="true"><path d="M1 .8 5 4.8 9 .8"/></svg></button>
+          </span>
+        </div>
+      </div>
+      <div class="bgpick" id="imageBgPick">
+        <div class="bgpick-row">
+          <button type="button" class="bgpick-btn" aria-haspopup="listbox" aria-expanded="false"><span class="bgpick-swatch" aria-hidden="true"></span></button>
+          <span data-i18n="imageBg">Background color</span>
+        </div>
+        <div class="bgpick-menu" role="listbox" hidden></div>
+      </div>
+      <label id="reloadLabel" class="check"><input id="reloadOnLeave" type="checkbox"> <span><span data-i18n="reloadLeave">Reload each tab after leaving it</span> <small id="reloadHint" data-i18n="reloadHintOn">(keeps pages updated)</small></span></label>
+      <div class="head"><label class="check"><input id="resistMouse" type="checkbox"> <span data-i18n="resistMouse">Resist mouse input</span></label><button type="button" class="help" data-help="resist" data-i18n-aria="helpResist" aria-label="Help: Resist mouse input">?</button></div>
+    </section>
+
+    <section id="randomSection" aria-labelledby="rp-h" hidden>
+      <div class="split">
+        <div class="head"><h2 id="rp-h"><span data-i18n="randomHeading">Random picks from</span> <em data-i18n="randomAtLeast">(at least one)</em></h2><button type="button" class="help" data-help="random" data-i18n-aria="helpRandom" aria-label="Help: Random picks from">?</button></div>
+        <div class="actions">
+          <button type="button" class="linkish" id="poolAll" data-i18n="poolAll">All</button>
+          <button type="button" class="linkish" id="poolNone" data-i18n="poolNone">None</button>
+        </div>
+      </div>
+      <div id="poolGrid" class="pool"></div>
+    </section>
+
+    <section aria-labelledby="dp-h">
+      <div class="head"><h2 id="dp-h" data-i18n="display">Display</h2><button type="button" class="help" data-help="display" data-i18n-aria="helpDisplay" aria-label="Help: Display">?</button></div>
+      <label class="check"><input id="keepAwake" type="checkbox"> <span data-i18n="keepAwake">Keep display awake</span></label>
+      <label class="check"><input id="fullscreenOnStart" type="checkbox"> <span data-i18n="fullscreenOnStart">Fullscreen on start</span></label>
+      <label class="check"><input id="startOnStartup" type="checkbox"> <span data-i18n="startOnStartup">Start on browser startup</span></label>
+      <label class="check"><input id="hideCursor" type="checkbox"> <span><span data-i18n="hideCursor">Hide cursor</span> <small><em data-i18n="requiresFullscreen">(requires fullscreen)</em></small></span></label>
+      <label class="check"><input id="muteAudio" type="checkbox"> <span data-i18n="muteWindow">Mute the window</span></label>
+    </section>
+
+    <section aria-labelledby="pt-h">
+      <div class="head"><h2 id="pt-h" data-i18n="tabs">Tabs</h2><button type="button" class="help" data-help="tabs" data-i18n-aria="helpTabs" aria-label="Help: Tabs">?</button></div>
+      <div class="tab-lead">
+        <p id="tabHint" class="hint" data-i18n="tabHintOpen">These are the web pages open now. Drag the dots, or double-click a number, to change the order of these pages. Double-click an address to change it. A blank time uses the seconds above. Changing this list saves it, and switching then uses only these pages.</p>
+        <div id="tabPager" class="pager" hidden>
+          <button type="button" id="tabPrev" data-i18n-aria="tabPagePrev" aria-label="Previous"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 6.5 9 12l5.5 5.5"/></svg></button>
+          <span id="tabPageLabel">1 of 1</span>
+          <button type="button" id="tabNext" data-i18n-aria="tabPageNext" aria-label="Next"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 6.5 15 12l-5.5 5.5"/></svg></button>
+        </div>
+      </div>
+      <div id="consentNotice" class="notice" role="region" aria-labelledby="consentTitle" hidden>
+        <p id="consentTitle" class="title" data-i18n="consentTitle">Save these page addresses on this computer?</p>
+        <p data-i18n="consentBody">To open these pages again after Chrome restarts or updates, Itsa Tab Switcher saves each address on this list.</p>
+        <ul>
+          <li data-i18n="consentNoQuery">Without the part after the question mark</li>
+          <li data-i18n="consentStays">Stays on this computer and is never sent anywhere</li>
+          <li data-i18n="consentClear">Use every open tab clears the list on screen. Delete, under Presets, removes one saved configuration. Removing the extension deletes both</li>
+          <li data-i18n="consentFile">Save to file downloads a copy. The extension does not send that file, and removing the extension does not delete it</li>
+        </ul>
+        <div class="actions">
+          <button type="button" id="consentAllow" data-i18n="allow">Allow</button>
+          <button type="button" id="consentCancel" data-i18n="cancel">Cancel</button>
+        </div>
+      </div>
+      <p id="tabNote" class="note" hidden></p>
+      <div id="tabList" class="tabs no-zoom"></div>
+      <form id="addTab" class="addtab">
+        <input id="addUrl" type="text" placeholder="example.com" data-i18n-aria="pageAddress" aria-label="Page address" autocomplete="off" spellcheck="false">
+        <button type="submit" data-i18n="add">Add</button>
+        <button type="button" id="addImage" data-i18n-aria="addMedia" aria-label="Add image or video"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="4.5" width="17" height="15" rx="2"/><circle cx="8.5" cy="9" r="1.5"/><path d="M4.2 16.8 9 12.2l3.2 3 2.4-2.1 5.2 4.5"/></svg></button>
+      </form>
+      <div class="foot-row">
+        <div class="foot-side">
+          <label class="check"><input id="zoomPerPage" type="checkbox"> <span data-i18n="zoomEach">Set a zoom for each page.</span></label>
+        </div>
+        <button type="button" class="linkish" id="resetTabs" data-i18n="useEveryTab">Use every open tab</button>
+      </div>
+      <p id="tabStatus" class="note" aria-live="polite" hidden></p>
+    </section>
+
+    <section aria-labelledby="hr-h">
+      <div class="head"><h2 id="hr-h" data-i18n="hoursTitle">Hours of operation</h2><button type="button" class="help" data-help="hours" data-i18n-aria="helpHours" aria-label="Help: Hours of operation">?</button></div>
+      <label class="check"><input id="hoursOn" type="checkbox"> <span data-i18n="hoursOnly">Only run during set hours</span></label>
+      <div id="hoursBlock" hidden>
+        <div id="weekList" class="week"></div>
+        <p class="hint" data-i18n="hoursHint">An end time has to be later than the start. Both at 12:00 AM means all day. To run past midnight, end one day at 12:00 AM and start the next day at 12:00 AM.</p>
+      </div>
+    </section>
+
+    <section aria-labelledby="pr-h">
+      <div class="head"><h2 id="pr-h" data-i18n="presets">Presets</h2><button type="button" class="help" data-help="presets" data-i18n-aria="helpPresets" aria-label="Help: Presets">?</button></div>
+      <p class="hint" data-i18n="presetsHint">Save every setting on this page under a name, then load it later. Presets stay on this computer. Save to file downloads the named preset, or the name you typed, as a YAML file. Load from file applies it and adds it to the list.</p>
+      <div class="presets">
+        <form id="savePresetForm" class="addtab">
+          <input id="presetName" type="text" maxlength="40" data-i18n-placeholder="presetNamePh" placeholder="Preset name" data-i18n-aria="presetName" aria-label="Preset name" autocomplete="off">
+          <button type="submit" id="savePreset" data-i18n="savePreset">Save preset</button>
+        </form>
+        <div class="addtab">
+          <select id="presetPick" data-i18n-aria="savedPresets" aria-label="Saved presets"></select>
+          <button type="button" id="loadPreset" data-i18n="load">Load</button>
+          <button type="button" id="deletePreset" class="linkish" data-i18n="delete">Delete</button>
+        </div>
+        <div class="fileactions">
+          <button type="button" id="saveFile" data-i18n="saveToFile">Save to file</button>
+          <button type="button" id="loadFile" data-i18n="loadFromFile">Load from file</button>
+          <input id="configFile" type="file" accept=".yaml,.yml,text/yaml,text/x-yaml" hidden>
+        </div>
+      </div>
+      <p id="presetFoot" class="foot" aria-live="polite"></p>
+    </section>
+
+  </main>
+  <dialog id="missingDialog" aria-labelledby="missingTitle">
+    <h2 id="missingTitle" data-i18n="missingTitle">Some files are no longer on this computer</h2>
+    <p class="hint" data-i18n="missingIntro">This preset will still load. The screen skips these until you add them again.</p>
+    <ul id="missingList"></ul>
+    <form method="dialog">
+      <button type="submit" id="missingProceed" value="proceed" data-i18n="missingProceed">Continue</button>
+    </form>
+  </dialog>
+  <dialog id="helpDialog" aria-labelledby="helpTitle">
+    <h2 id="helpTitle"></h2>
+    <p id="helpIntro" class="hint"></p>
+    <div id="helpCards"></div>
+    <details id="helpPreview" hidden>
+      <summary data-i18n="preview">Preview</summary>
+      <div class="preview-body">
+        <iframe id="previewFrame" data-i18n-title="previewFrame" title="Transition preview" tabindex="-1"></iframe>
+        <div class="preview-controls">
+          <select id="previewEffect" data-i18n-aria="previewSelect" aria-label="Transition to preview"></select>
+          <button type="button" id="previewPlay" data-i18n="play">Play</button>
+        </div>
+        <p class="hint" data-i18n="previewLength">Plays at the transition length set under Switching.</p>
+      </div>
+    </details>
+    <div class="actions">
+      <button type="button" id="helpDone" data-i18n="close">Close</button>
+    </div>
+  </dialog>
+  <script src="i18n.js"></script>
+  <script src="config-file.js"></script>
+  <script src="images.js"></script>
+  <script src="options.js"></script>
+</body>
+</html>

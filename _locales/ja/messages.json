@@ -1,0 +1,1234 @@
+{
+  "extName": {
+    "message": "Itsa Tab Switcher"
+  },
+  "extDesc": {
+    "message": "Chrome ウィンドウのタブをタイマーで巡回します。トランジションと稼働時間に対応。NOC の大型画面、ロビー、キオスク向け。"
+  },
+  "optionsTitle": {
+    "message": "詳細設定 - Itsa Tab Switcher"
+  },
+  "seconds": {
+    "message": "秒"
+  },
+  "oneSecondMore": {
+    "message": "1秒増やす"
+  },
+  "oneSecondLess": {
+    "message": "1秒減らす"
+  },
+  "transition": {
+    "message": "トランジション"
+  },
+  "transitionLength": {
+    "message": "トランジションの長さ"
+  },
+  "halfSecondMore": {
+    "message": "0.5秒増やす"
+  },
+  "halfSecondLess": {
+    "message": "0.5秒減らす"
+  },
+  "keepAwake": {
+    "message": "画面をスリープさせない"
+  },
+  "fullscreenOnStart": {
+    "message": "開始時に全画面"
+  },
+  "hideCursor": {
+    "message": "カーソルを隠す"
+  },
+  "whiteImageBg": {
+    "message": "画像と動画の後ろを白背景にする。"
+  },
+  "whiteImageBgDefault": {
+    "message": "（既定は黒）"
+  },
+  "imageBg": {
+    "message": "背景色"
+  },
+  "bgCustom": {
+    "message": "カスタム"
+  },
+  "bgCustomCode": {
+    "message": "カラーコード"
+  },
+  "bgCustomInvalid": {
+    "message": "#3a7d8c のような色を入力してください。"
+  },
+  "bg_black": {
+    "message": "黒"
+  },
+  "bg_charcoal": {
+    "message": "チャコール"
+  },
+  "bg_dark_gray": {
+    "message": "ダークグレー"
+  },
+  "bg_gray": {
+    "message": "グレー"
+  },
+  "bg_light_gray": {
+    "message": "ライトグレー"
+  },
+  "bg_white": {
+    "message": "白"
+  },
+  "bg_navy": {
+    "message": "ネイビー"
+  },
+  "bg_dark_blue": {
+    "message": "ダークブルー"
+  },
+  "bg_teal": {
+    "message": "ティール"
+  },
+  "bg_forest": {
+    "message": "フォレストグリーン"
+  },
+  "bg_olive": {
+    "message": "オリーブ"
+  },
+  "bg_brown": {
+    "message": "ブラウン"
+  },
+  "bg_red": {
+    "message": "赤"
+  },
+  "bg_maroon": {
+    "message": "マルーン"
+  },
+  "bg_plum": {
+    "message": "プラム"
+  },
+  "bg_sky": {
+    "message": "スカイブルー"
+  },
+  "bg_mint": {
+    "message": "ミント"
+  },
+  "bg_sage": {
+    "message": "セージ"
+  },
+  "bg_sand": {
+    "message": "サンド"
+  },
+  "bg_cream": {
+    "message": "クリーム"
+  },
+  "bg_peach": {
+    "message": "ピーチ"
+  },
+  "bg_rose": {
+    "message": "ローズ"
+  },
+  "bg_lavender": {
+    "message": "ラベンダー"
+  },
+  "bg_steel": {
+    "message": "スチールブルー"
+  },
+  "requiresFullscreen": {
+    "message": "(全画面が必要)"
+  },
+  "start": {
+    "message": "開始"
+  },
+  "stop": {
+    "message": "停止"
+  },
+  "advancedOptions": {
+    "message": "詳細設定"
+  },
+  "switching": {
+    "message": "巡回"
+  },
+  "helpSwitching": {
+    "message": "ヘルプ: 巡回"
+  },
+  "secondsOnEach": {
+    "message": "各タブの秒数"
+  },
+  "defaultSeconds": {
+    "message": "既定の秒数"
+  },
+  "helpTransition": {
+    "message": "ヘルプ: トランジション"
+  },
+  "helpImageBg": {
+    "message": "ヘルプ: 背景色"
+  },
+  "fx_none": {
+    "message": "なし"
+  },
+  "fx_random": {
+    "message": "ランダム"
+  },
+  "fx_barn_doors": {
+    "message": "観音開き"
+  },
+  "fx_blinds": {
+    "message": "ブラインド"
+  },
+  "fx_blur_fade": {
+    "message": "ぼかしフェード"
+  },
+  "fx_clock": {
+    "message": "時計"
+  },
+  "fx_cube": {
+    "message": "キューブ"
+  },
+  "fx_diamonds": {
+    "message": "ひし形"
+  },
+  "fx_dissolve": {
+    "message": "ディゾルブ"
+  },
+  "fx_door": {
+    "message": "ドア"
+  },
+  "fx_fade_black": {
+    "message": "黒経由フェード"
+  },
+  "fx_fade_white": {
+    "message": "白経由フェード"
+  },
+  "fx_fall": {
+    "message": "落下"
+  },
+  "fx_flip": {
+    "message": "反転"
+  },
+  "fx_iris": {
+    "message": "アイリス"
+  },
+  "fx_pinch_whirl": {
+    "message": "つまんで回転"
+  },
+  "fx_push_left": {
+    "message": "左へ押す"
+  },
+  "fx_push_right": {
+    "message": "右へ押す"
+  },
+  "fx_push_up": {
+    "message": "上へ押す"
+  },
+  "fx_shutters": {
+    "message": "シャッター"
+  },
+  "fx_slide_left": {
+    "message": "左からスライド"
+  },
+  "fx_slide_right": {
+    "message": "右からスライド"
+  },
+  "fx_slide_up": {
+    "message": "下からスライド"
+  },
+  "fx_slow_zoom": {
+    "message": "ゆっくりズーム"
+  },
+  "fx_split": {
+    "message": "分割"
+  },
+  "fx_squares": {
+    "message": "四角"
+  },
+  "fx_swipe_down": {
+    "message": "下へワイプ"
+  },
+  "fx_swipe_left": {
+    "message": "左へワイプ"
+  },
+  "fx_swipe_right": {
+    "message": "右へワイプ"
+  },
+  "fx_swipe_up": {
+    "message": "上へワイプ"
+  },
+  "fx_zoom_in": {
+    "message": "ズームイン"
+  },
+  "fx_zoom_out": {
+    "message": "ズームアウト"
+  },
+  "reloadLeave": {
+    "message": "離れたタブを再読み込みする"
+  },
+  "reloadHintOn": {
+    "message": "(ページを最新に保つ)"
+  },
+  "reloadHintOff": {
+    "message": "(トランジションでは既定で有効)"
+  },
+  "resistMouse": {
+    "message": "マウスの偶然の動きを無視"
+  },
+  "helpResist": {
+    "message": "ヘルプ: マウスの偶然の動きを無視"
+  },
+  "randomHeading": {
+    "message": "ランダムの候補"
+  },
+  "randomAtLeast": {
+    "message": "(1つ以上)"
+  },
+  "helpRandom": {
+    "message": "ヘルプ: ランダムの候補"
+  },
+  "poolAll": {
+    "message": "すべて"
+  },
+  "poolNone": {
+    "message": "なし"
+  },
+  "display": {
+    "message": "画面"
+  },
+  "helpDisplay": {
+    "message": "ヘルプ: 画面"
+  },
+  "startOnStartup": {
+    "message": "ブラウザ起動時に開始"
+  },
+  "muteWindow": {
+    "message": "ウィンドウを消音"
+  },
+  "tabs": {
+    "message": "タブ"
+  },
+  "helpTabs": {
+    "message": "ヘルプ: タブ"
+  },
+  "tabHintOpen": {
+    "message": "今開いているウェブページです。点をドラッグするか、番号をダブルクリックして、順番を変えます。空の時間は上の秒数を使います。この一覧を変えると保存され、巡回はそのページだけを使います。 アドレスをダブルクリックすると変更できます。"
+  },
+  "tabHintSaved": {
+    "message": "巡回はこのページだけを、この順番で使います。点をドラッグするか、番号をダブルクリックして、順番を変えます。タブを閉じると、そのページは外れます。空の時間は上の秒数を使います。 アドレスをダブルクリックすると変更できます。"
+  },
+  "tabPageOf": {
+    "message": "$PAGE$ / $COUNT$",
+    "placeholders": {
+      "page": {
+        "content": "$1"
+      },
+      "count": {
+        "content": "$2"
+      }
+    }
+  },
+  "tabPagePrev": {
+    "message": "前へ"
+  },
+  "tabPageNext": {
+    "message": "次へ"
+  },
+  "consentTitle": {
+    "message": "これらのページのアドレスをこのパソコンに保存しますか？"
+  },
+  "consentBody": {
+    "message": "Chrome の再起動や更新のあとにもう一度開くため、Itsa Tab Switcher はこの一覧のアドレスを保存します。"
+  },
+  "consentNoQuery": {
+    "message": "疑問符より後ろは除く"
+  },
+  "consentStays": {
+    "message": "このパソコンに残り、どこにも送信されない"
+  },
+  "consentClear": {
+    "message": "開いているすべてのタブを使うと、画面の一覧は消えます。プリセットの削除は、保存した設定を1つ消します。拡張機能を削除すると、その両方が消えます"
+  },
+  "consentFile": {
+    "message": "ファイルに保存するとコピーをダウンロードします。拡張機能はそのファイルを送信せず、拡張機能を削除してもファイルは消えません"
+  },
+  "allow": {
+    "message": "許可"
+  },
+  "cancel": {
+    "message": "キャンセル"
+  },
+  "pageAddress": {
+    "message": "ページのアドレス"
+  },
+  "add": {
+    "message": "追加"
+  },
+  "addImage": {
+    "message": "画像を追加"
+  },
+  "useEveryTab": {
+    "message": "開いているすべてのタブを使う"
+  },
+  "hoursTitle": {
+    "message": "稼働時間"
+  },
+  "helpHours": {
+    "message": "ヘルプ: 稼働時間"
+  },
+  "hoursOnly": {
+    "message": "指定した時間だけ動かす"
+  },
+  "hoursHint": {
+    "message": "終了時刻は開始より後にしてください。両方を 00:00 にすると終日です。深夜をまたぐには、ある日を 00:00 に終わらせ、次の日を 00:00 に始めます。"
+  },
+  "hoursOrder": {
+    "message": "終了時刻は開始より後にしてください。終日にするには両方を 00:00 にします。深夜をまたぐには、この日を 00:00 に終わらせ、次の日を 00:00 に始めます。"
+  },
+  "endLater": {
+    "message": "終了は開始より後にしてください。終日にするには両方を 00:00 にします。"
+  },
+  "allDay": {
+    "message": "終日"
+  },
+  "untilMidnight": {
+    "message": "深夜まで"
+  },
+  "hoursTo": {
+    "message": "から"
+  },
+  "dayFrom": {
+    "message": "$NAME$ の開始",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "dayTo": {
+    "message": "$NAME$ の終了",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "minutesLater": {
+    "message": "$LABEL$: 15分後",
+    "placeholders": {
+      "label": {
+        "content": "$1"
+      }
+    }
+  },
+  "minutesEarlier": {
+    "message": "$LABEL$: 15分前",
+    "placeholders": {
+      "label": {
+        "content": "$1"
+      }
+    }
+  },
+  "presets": {
+    "message": "プリセット"
+  },
+  "helpPresets": {
+    "message": "ヘルプ: プリセット"
+  },
+  "presetsHint": {
+    "message": "このページの設定を名前を付けて保存し、あとで読み込みます。プリセットはこのパソコンに残ります。ファイルに保存すると、選んだプリセットか入力した名前の YAML ファイルをダウンロードします。ファイルから読み込むと、それを適用して一覧に加えます。"
+  },
+  "presetNamePh": {
+    "message": "プリセット名"
+  },
+  "presetName": {
+    "message": "プリセット名"
+  },
+  "savePreset": {
+    "message": "プリセットを保存"
+  },
+  "savedPresets": {
+    "message": "保存したプリセット"
+  },
+  "load": {
+    "message": "読み込む"
+  },
+  "delete": {
+    "message": "削除"
+  },
+  "saveToFile": {
+    "message": "ファイルに保存"
+  },
+  "loadFromFile": {
+    "message": "ファイルから読み込む"
+  },
+  "about": {
+    "message": "この拡張機能について"
+  },
+  "aboutBody": {
+    "message": "トランジションは、ダッシュボードやサイネージのように動かないページ向けです。動くページや、再読み込みで見た目が変わるページはちらつくことがあります。トランジションを選ぶと、離れたタブは再読み込みされます。マウスを動かすかキーを押すと、巡回は3秒間止まります。"
+  },
+  "guideTitle": {
+    "message": "Itsa Tab Switcher の使い方"
+  },
+  "guideTocTitle": {
+    "message": "目次"
+  },
+  "guideQuickTitle": {
+    "message": "はじめに"
+  },
+  "guideStartingTitle": {
+    "message": "始まるとき"
+  },
+  "guideLead": {
+    "message": "Itsa Tab Switcher は、1つの Chrome ウィンドウのページを順番に表示します。ダッシュボードの壁、ロビーや休憩室、または写真だけの簡単なメニューに使います。"
+  },
+  "guideStartTitle": {
+    "message": "動かし始める"
+  },
+  "guideStep1": {
+    "message": "この画面に出すページを開き、それぞれにサインインします。"
+  },
+  "guideStep2": {
+    "message": "Itsa Tab Switcher のアイコンをクリックします。"
+  },
+  "guideStep3": {
+    "message": "*秒* を設定します。10 がよい出発点です。"
+  },
+  "guideStep4": {
+    "message": "*画面をスリープさせない* をオンにして、画面がスリープしないようにします。"
+  },
+  "guideStep5": {
+    "message": "壁やロビーでは、*開始時に全画面* と *カーソルを隠す* もオンにします。"
+  },
+  "guideStep6": {
+    "message": "*開始* をクリックします。アイコンに緑の ON が出ます。終わったら、アイコンをもう一度クリックして *停止* をクリックします。 初めて *開始* をクリックすると、このあと Chrome が求めるアクセスについて短い説明が出ます。*続ける* を選び、Chrome で *許可* を選びます。"
+  },
+  "guideAccess": {
+    "message": "このアクセスがないと、Itsa Tab Switcher はタブを切り替えられません。*今はしない* を選ぶか Chrome で拒否すると何も始まらず、次に *開始* を押したときにもう一度確認します。拡張機能はこのアクセスを巡回中のウィンドウのページでのみ使い、何もこのパソコンの外へ送りません。"
+  },
+  "guidePause": {
+    "message": "マウスを動かすかキーを押すと、画面は 3 秒間止まります。その間にコンピュータを使えます。コンピュータを操作している間は、止まったままです。終わったらマウスとキーボードに触れなければ、出ていたページのまま続きます。"
+  },
+  "guideControls": {
+    "message": "一時停止中は、右下に前へ、次へ、一時停止、再生が出ます。一時停止は再生するまでこのページを出したままにし。前へと次へはアニメーションなしで1ページ飛び、一時停止のままです。"
+  },
+  "guideTransition": {
+    "message": "*トランジション* はページのあいだの動きです。静的なページ、ダッシュボード、画像、動画に向いています。内容が動くページがある場合は、切り替わるだけになるよう *なし* のままにします。"
+  },
+  "guidePagesTitle": {
+    "message": "ページを選ぶ"
+  },
+  "guidePagesBody": {
+    "message": "一覧を変えるまでは、ウィンドウの最初の 60 タブが順番に出ます。決めた一覧だけを出すときは、*開始* の下のリンクから *詳細設定* を開きます。"
+  },
+  "guidePagesEdit": {
+    "message": "ページを足す、外す、行をドラッグするか、その番号をダブルクリックして新しい位置を入力します。時間を空欄にすると *秒* を使います。数字を入れると、そのページだけ別の時間になります。 アドレスをダブルクリックすると変更できます。"
+  },
+  "guidePagesAllow": {
+    "message": "ページのアドレスを初めて保存するときは *許可* を選びます。一覧はこのコンピュータに残ります。"
+  },
+  "guidePictures": {
+    "message": "*追加* の横の画像ボタンは、画像を 1 つ以上足します（JPEG、PNG、GIF、WebP）または動画（MP4、MOV、WebM）。ファイルはそれぞれ 1 行です。大きい画像は画面に収まるまで縮小します。小さい画像はその大きさのままです。動画は最初から再生され、繰り返されません。"
+  },
+  "guideReload": {
+    "message": "最新のままにしたいダッシュボードでは、*離れたタブを再読み込みする* をオンにします。"
+  },
+  "guideLeaveTitle": {
+    "message": "動かしたままにする"
+  },
+  "guideStartup": {
+    "message": "*詳細設定* の *ブラウザ起動時に開始* は、Chrome が開くと画面をまた始めます。画面が望む状態になったらプリセットを保存します。起動時にはそれが使われます。"
+  },
+  "guideHours": {
+    "message": "*指定した時間だけ動かす* は、その時間の外では画面を黒くし、時間が始まると戻します。"
+  },
+  "guideSound": {
+    "message": "ページに音があるときは *ウィンドウを消音* を使います。行のスピーカーは、そのページだけを消音します。 画像にはスピーカーがありません。音が出ないためです。動画には残ります。"
+  },
+  "guideResist": {
+    "message": "人が画面に触れられるときは *マウスの偶然の動きを無視* をオンにします。ぶつかっても止まりません。"
+  },
+  "guideFailed": {
+    "message": "ネットワークが止まっているなどでページが読み込めないときは、そのページを飛ばして次のページを表示します。ときどきそのページをもう一度試し、読み込めたら元に戻します。飛ばしているページは *詳細設定* の一覧に印が付きます。"
+  },
+  "guideStartingPass": {
+    "message": "*なし* 以外の *トランジション* で *開始* をクリックすると、画面は各ページを一度ずつ見せて、始めたページに戻ります。そのあいだ、ページの隅には 「作業中...」 と出ます。そのあとページが順番に出ます。*なし* では、すぐに順番が始まります。"
+  },
+  "guideStartingStill": {
+    "message": "*トランジション* は、ダッシュボードやメニューのように動かないページ向けです。動くページや、再読み込みで見た目が変わるページはちらつくことがあります。*なし* 以外のトランジションは、ページを離れたあとに再読み込みします。*なし* はページをそのままにします。ただし *離れたタブを再読み込みする* がオンのときは別です。"
+  },
+  "guideAdvOwn": {
+    "message": "*詳細設定* のページは順番に出ません。開いたままにして、必要なときに設定を変えられます。"
+  },
+  "guideAdvSwitch": {
+    "message": "*巡回* は、各ページがどれだけ残り、次のページへの変わり方です。"
+  },
+  "guideAdvSeconds": {
+    "message": "*各タブの秒数* は、すべてのページの時間です。*タブ* の行で、1 つのページだけ別の時間にできます。"
+  },
+  "guideAdvTransition": {
+    "message": "*トランジション* はページのあいだの動きです。*なし* は切り替わるだけです。*ランダム* は、*ランダムの候補* でチェックした効果を使います。少なくとも 1 つチェックします。*トランジション* の横の ? でプレビューを再生できます。"
+  },
+  "guideAdvLength": {
+    "message": "*トランジションの長さ* は、その動きにかかる時間です。*なし* を選んでいるあいだ、欄は灰色のままです。"
+  },
+  "guideAdvReload": {
+    "message": "*離れたタブを再読み込みする* は、画面が次へ進んだあとにページを読み直し、ダッシュボードを最新に保ちます。トランジションを選んでいると、ページはすでにこの方法で読み直されます。"
+  },
+  "guideAdvResist": {
+    "message": "*マウスの偶然の動きを無視* は、人が触れられる画面向けです。ぶつかっても画面は止まりません。キーを押すと、まだ止まります。"
+  },
+  "guideAdvDisplay": {
+    "message": "*画面* は、動いているあいだ画面がすることです。同じ欄はアイコンの画面にもあります。*ブラウザ起動時に開始* と *ウィンドウを消音* だけは、ここだけにあります。"
+  },
+  "guideAdvAwake": {
+    "message": "*画面をスリープさせない* は、画面がスリープしないようにします。"
+  },
+  "guideAdvFull": {
+    "message": "*開始時に全画面* は、*開始* を押したときと、Chrome とともに画面が始まるときに、画面いっぱいにします。 一時停止中に全画面を出た場合、*再生*が元に戻します。"
+  },
+  "guideAdvStartup": {
+    "message": "*ブラウザ起動時に開始* は、Chrome が開くと画面を始めます。最後に保存または読み込んだプリセットを使います。何かを変えたあとは、プリセットを保存し直します。"
+  },
+  "guideAdvCursor": {
+    "message": "*カーソルを隠す* は、誰かがマウスを動かすかキーを押すまで、ポインタを隠します。全画面のときだけ働きます。"
+  },
+  "guideAdvWhite": {
+    "message": "*背景色* は、画像や動画の後ろの色です。Flip と Cube の隙間も同じ色です。ボタンは今の色を示します。クリックすると色を変えられます。自分の色も入力できます。例: #3a7d8c。初期値は黒です。"
+  },
+  "guideAdvMute": {
+    "message": "*ウィンドウを消音* は、画面が動いているあいだすべてのページを消音します。*停止* で音が戻ります。自分で消音したページは、静かなままです。"
+  },
+  "guideAdvTabs": {
+    "message": "*タブ* は、画面が出すページの一覧です。"
+  },
+  "guideAdvTabsList": {
+    "message": "一覧を変えるまでは、開いている最初の 60 タブが順番に出ます。ページを足す、外す、行をドラッグするか、その番号をダブルクリックして新しい位置を入力すると、一覧が保存されます。初めてのときは *許可* を選びます。一覧はこのコンピュータに残ります。保存されるアドレスは、疑問符より後ろを除きます。 アドレスをダブルクリックすると変更できます。"
+  },
+  "guideAdvTabsTime": {
+    "message": "行の時間を空欄にすると、上の秒数を使います。数字を入れると、そのページだけ別の時間になります。"
+  },
+  "guideAdvTabsImage": {
+    "message": "*追加* の横の画像ボタンは、画像を 1 つ以上足します（JPEG、PNG、GIF、WebP）または動画（MP4、MOV、WebM）。ファイルはそれぞれ 1 行です。大きい画像は収まるまで縮小します。小さい画像はその大きさのままです。動画は最初から再生され、繰り返されません。その行の画像ボタン、または*追加*の横の画像ボタンで、選んだファイルをその場所にコピーします。 画像または動画の行にある画像ボタンは、そのファイルが正常でも置き換えます。"
+  },
+  "guideAdvTabsSound": {
+    "message": "行のスピーカーは、そのページを消音します。*ウィンドウを消音* は、すべての行を消音として示します。1 つの行の音を戻すと、*ウィンドウを消音* はオフになり、ほかの行は消音のままです。 画像には音声の操作がありません。音が出ないためです。"
+  },
+  "guideAdvTabsReset": {
+    "message": "*開いているすべてのタブを使う* は一覧を消し、開いているものに戻します。プリセットは消しません。"
+  },
+  "guideAdvHours": {
+    "message": "画面を一日の一部だけ動かすときは、*稼働時間* を使います。"
+  },
+  "guideAdvHoursOn": {
+    "message": "*指定した時間だけ動かす* をチェックします。各日に、自分のスイッチと開始と終了があります。その時間の外では、時間が始まるまで画面は黒です。画面は起きたままなので、時間が始まるとすぐに出せます。時間になると、すべてのタブが再読み込みされ、切り替えが再開します。"
+  },
+  "guideAdvHoursWork": {
+    "message": "マウスを動かすかキーを押すとページが戻り、コンピュータを使えます。何も触れずに 1 分たつと、画面はまた黒になります。「*マウスの偶然の動きを無視*」をオンにすると、一度ぶつかっただけでは反応しません。"
+  },
+  "guideAdvHoursMidnight": {
+    "message": "終了時刻は開始より後にしてください。両方を 00:00 にすると終日です。深夜をまたぐには、ある日を 00:00 に終わらせ、次の日を 00:00 に始めます。"
+  },
+  "guideAdvPresets": {
+    "message": "プリセットは、このページを名前をつけて保存したものです。時間、トランジション、画面の欄、稼働時間、ページの一覧が入ります。各行のミュートも保存されます。"
+  },
+  "guideAdvPresetsUse": {
+    "message": "名前を入力して *プリセットを保存* を選びます。*読み込む* はその設定を戻します。*削除* はそれを消し、画面にあるものはそのまま残します。"
+  },
+  "guideAdvPresetsStartup": {
+    "message": "最後に保存または読み込んだプリセットが、*ブラウザ起動時に開始* の使うものです。"
+  },
+  "guideAdvPresetsNone": {
+    "message": "起動時に使うプリセットを消すには、*なし*を選んでから*読み込む*を選びます。"
+  },
+  "guideAdvPresetsFile": {
+    "message": "*ファイルに保存* は、別のコンピュータへ持っていけるコピーをダウンロードします。*ファイルから読み込む* はそのコピーを戻します。画像と動画はそこで選び直します。サインインは一緒に移りません。"
+  },
+  "guideLimitsTitle": {
+    "message": "制限"
+  },
+  "guideLimitsImagesTitle": {
+    "message": "画像"
+  },
+  "guideLimitsTabs": {
+    "message": "リストは最大 60 個のタブまたはページです。画像と動画もその 60 に数えます。追加すると 60 を超える場合、その追加は何もリストに入りません。保存したリストがないときは、画面はウィンドウの先頭 60 タブを使います。行の時間は 1 秒から 3600 秒、つまり 1 時間までです。すべてのページの時間も同じ範囲です。"
+  },
+  "guideLimitsImages": {
+    "message": "画像は JPEG、PNG、GIF、または WebP ファイルで、30 MB までです。それより大きい、空、または別の種類のファイルは追加されません。同じ名前のファイルは 1 行です。"
+  },
+  "guideLimitsVideo": {
+    "message": "動画は MP4、MOV、または WebM ファイルです。1 分以内、400 MB 以下、4K より大きくないことが必要です。MKV と AVI は使えません。Chrome が再生できないためです。"
+  },
+  "guideLimitsVideoTime": {
+    "message": "動画の行の秒数は、クリップの長さを次の整数秒に切り上げた値から始まり、60 を超えません。その数は下げられます。クリップの長さを超えて上げることはできません。"
+  },
+  "guideLimitsTransitionsTitle": {
+    "message": "トランジション"
+  },
+  "guideLimitsTransitions": {
+    "message": "トランジションは、ダッシュボード、画像、動画、動きのないウェブページに向いています。内容が変わり続ける重いウェブページは点滅することがあります。そのようなページには *なし* を選んでください。"
+  },
+  "guideBackToTop": {
+    "message": "先頭に戻る"
+  },
+  "preview": {
+    "message": "プレビュー"
+  },
+  "transitionPreview": {
+    "message": "トランジションのプレビュー"
+  },
+  "previewFrame": {
+    "message": "トランジションのプレビュー"
+  },
+  "previewSelect": {
+    "message": "プレビューするトランジション"
+  },
+  "play": {
+    "message": "再生"
+  },
+  "previewLength": {
+    "message": "巡回で設定したトランジションの長さで再生します。"
+  },
+  "close": {
+    "message": "閉じる"
+  },
+  "page1": {
+    "message": "ページ 1"
+  },
+  "page2": {
+    "message": "ページ 2"
+  },
+  "image": {
+    "message": "画像"
+  },
+  "video": {
+    "message": "動画"
+  },
+  "secondsOnTitle": {
+    "message": "$TITLE$ の秒数",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "zoomEach": {
+    "message": "ページごとにズームを設定"
+  },
+  "secUnit": {
+    "message": "秒"
+  },
+  "remove": {
+    "message": "外す"
+  },
+  "removeName": {
+    "message": "$NAME$ を外す",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "muteName": {
+    "message": "$NAME$ を消音",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "unmuteName": {
+    "message": "$NAME$ の音を戻す",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "orderPlace": {
+    "message": "$TITLE$ の位置。ダブルクリックして新しい位置を入力します。",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "moveTitle": {
+    "message": "$TITLE$ を移動します。ドラッグするか、上下の矢印キーを使います。",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "noPresets": {
+    "message": "プリセットはまだありません"
+  },
+  "namePreset": {
+    "message": "プリセットに名前を付けてください。"
+  },
+  "updatedName": {
+    "message": "$NAME$ を更新しました。",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "savedName": {
+    "message": "$NAME$ を保存しました。",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "loadedName": {
+    "message": "$NAME$ を読み込みました。",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "loadedNone": {
+    "message": "起動時には、このコンピュータにすでにある設定を使います。"
+  },
+  "savedFile": {
+    "message": "$NAME$ を保存しました。",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "nameBeforeFile": {
+    "message": "ファイルを保存する前に、プリセットに名前を付けるか、1つ選んでください。"
+  },
+  "fileTooLarge": {
+    "message": "そのファイルは大きすぎます。"
+  },
+  "fileNotConfig": {
+    "message": "そのファイルは設定ではありません。"
+  },
+  "imported": {
+    "message": "インポート"
+  },
+  "loadedReplaced": {
+    "message": "$NAME$ を読み込みました。同じ名前のプリセットを置き換えました。",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "loadedListed": {
+    "message": "$NAME$ を読み込みました。プリセットの一覧に入りました。",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "deletedName": {
+    "message": "$NAME$ を削除しました。",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "tabsListFailed": {
+    "message": "Chrome はこのウィンドウのタブを一覧できませんでした。"
+  },
+  "tabFailed": {
+    "message": "ページが壊れています。次の一周で再試行します。"
+  },
+  "noPagesOpen": {
+    "message": "このウィンドウに開いているウェブページはありません。"
+  },
+  "noPagesListed": {
+    "message": "一覧にページがありません。下で追加してください。"
+  },
+  "pickerFailed": {
+    "message": "Chrome はファイル選択を開けませんでした。"
+  },
+  "fileUnreadable": {
+    "message": "$NAME$ を読み取れませんでした。",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "thatFile": {
+    "message": "そのファイル"
+  },
+  "imageRejected": {
+    "message": "$NAME$: $PROBLEM$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "problem": {
+        "content": "$2"
+      }
+    }
+  },
+  "imageType": {
+    "message": "JPEG、PNG、GIF、または WebP の画像を使ってください。"
+  },
+  "skippedOne": {
+    "message": "ほかに1件をスキップしました。"
+  },
+  "skippedMany": {
+    "message": "ほかに $COUNT$ 件をスキップしました。",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "imagesFailed": {
+    "message": "Chrome はそれらの画像を開けませんでした。"
+  },
+  "copyFailed": {
+    "message": "Chrome はそのコピーを保存できませんでした。"
+  },
+  "listAddDenied": {
+    "message": "$COUNT$ ページを超えるので、追加しませんでした。",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "listShows": {
+    "message": "一覧は最初の $COUNT$ ページを表示します。",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "enterAddress": {
+    "message": "example.com のようなウェブアドレスを入力してください。"
+  },
+  "chooseImage": {
+    "message": "画像ファイルを選んでください。"
+  },
+  "fileEmpty": {
+    "message": "そのファイルは空です。"
+  },
+  "imageTooBig": {
+    "message": "その画像は 30 MB を超えています。"
+  },
+  "addMedia": {
+    "message": "画像または動画を追加"
+  },
+  "mediaType": {
+    "message": "JPEG、PNG、GIF、WebP の画像、または MP4、MOV、WebM の動画を使ってください。"
+  },
+  "videoTooBig": {
+    "message": "その動画は 400 MB を超えています。"
+  },
+  "videoTooLong": {
+    "message": "その動画は 1 分より長いです。"
+  },
+  "videoTooLarge": {
+    "message": "その動画は 4K より大きいです。"
+  },
+  "videoCantPlay": {
+    "message": "Chrome ではその動画を再生できません。MP4 として保存してからもう一度お試しください。"
+  },
+  "slideMissing": {
+    "message": "このスライドに画像がありません。"
+  },
+  "slideAgain": {
+    "message": "詳細設定でもう一度このファイルを追加してください。"
+  },
+  "paused": {
+    "message": "一時停止"
+  },
+  "controlPrev": {
+    "message": "前のページ"
+  },
+  "controlNext": {
+    "message": "次のページ"
+  },
+  "controlHold": {
+    "message": "一時停止"
+  },
+  "controlPlay": {
+    "message": "再生"
+  },
+  "working": {
+    "message": "作業中..."
+  },
+  "helpSwitchingIntro": {
+    "message": "各タブを画面に出す時間と、タブが変わるときの見え方です。"
+  },
+  "helpSwitchingSeconds": {
+    "message": "1から3600です。マウスを動かすかキーを押すと、巡回は3秒間止まります。そのあと、今のタブで時間を最初から数えます。"
+  },
+  "helpSwitchingTransition": {
+    "message": "なしは瞬時の切り替わりです。ほかは動きを付けます。トランジションは、ダッシュボード、画像、動画、動きのないウェブページに向いています。内容が変わり続ける重いウェブページは点滅することがあります。そのようなページには なし を選んでください。新しいタブのページなど Chrome 自身のページでは、いつも瞬時の切り替わりになります。"
+  },
+  "helpSwitchingLength": {
+    "message": "1から10秒で、0.5秒刻みです。なしを選んでいるあいだは灰色です。"
+  },
+  "helpSwitchingReload": {
+    "message": "離れたタブを背面で再読み込みし、戻ったときに最新にします。トランジションでは必ずそうします。隠れたタブが、トランジションの最後の画面を一瞬出してしまうためです。"
+  },
+  "helpTransitionIntro": {
+    "message": "あるタブから次のタブへの変わり方です。"
+  },
+  "helpTransitionNone": {
+    "message": "動きのない、瞬時の切り替わりです。下のプレビューは、選んでいる効果から始まります。なしまたはランダムのときは観音開きから始まります。"
+  },
+  "helpPopupNone": {
+    "message": "動きのない、瞬時の切り替わりです。"
+  },
+  "helpResistIntro": {
+    "message": "ロビーやカウンターなど、人が手を伸ばせる画面向けです。"
+  },
+  "helpResistWhatTitle": {
+    "message": "動作"
+  },
+  "helpResistWhat": {
+    "message": "通常は、マウスが少し動くだけで巡回が3秒止まります。これをオンにすると、2秒以内に何度か動かす必要があります。ぶつかったり、手が通り過ぎたりしても何も起きません。"
+  },
+  "helpResistChangeTitle": {
+    "message": "何かを変えるとき"
+  },
+  "helpResistChange": {
+    "message": "しばらくマウスを続けて動かします。巡回が止まり、動かしているあいだは止まったままです。そのあと、ページをいつもどおり使います。"
+  },
+  "helpResistCursorTitle": {
+    "message": "隠したカーソル"
+  },
+  "helpResistCursor": {
+    "message": "カーソルを隠すをオンにしていると、一度ぶつかっただけではポインタは隠れたままです。一時停止が始まるときに戻ります。"
+  },
+  "helpRandomIntro": {
+    "message": "ランダムが選べる効果です。この一覧は、ランダムを選んでいるときだけ表示されます。"
+  },
+  "helpRandomHowTitle": {
+    "message": "選び方"
+  },
+  "helpRandomHow": {
+    "message": "チェックした効果は、すべてが1回ずつ出るまでに最大2回まで出ます。そのあと新しい一周が始まります。ほかに選択肢があるとき、同じ効果は続けて出ません。"
+  },
+  "helpRandomOneTitle": {
+    "message": "1つ以上"
+  },
+  "helpRandomOne": {
+    "message": "ランダムには効果が1つ必要です。最後の1つは外せません。なしにすると、観音開きだけがチェックされた状態になります。すでに1つだけなら、そのままです。"
+  },
+  "helpDisplayIntro": {
+    "message": "巡回中の画面の動きです。"
+  },
+  "helpDisplayAwake": {
+    "message": "巡回がオンのあいだ、画面がスリープしないようにします。"
+  },
+  "helpDisplayFull": {
+    "message": "開始を押したとき、またはブラウザ起動時に開始が動き出したときに、ウィンドウを全画面にします。 一時停止中に全画面を出た場合、再生が元に戻します。"
+  },
+  "helpDisplayStartup": {
+    "message": "Chrome が開くと、フォーカスのあるウィンドウで巡回が始まります。最後に保存または読み込んだプリセットを先に適用します。プリセットがなければ、このパソコンにすでにある設定で始まります。更新のために再起動するロビーや NOC の画面に向いています。"
+  },
+  "helpDisplayCursor": {
+    "message": "巡回中、マウスを動かすかキーを押すまで、ページ上のポインタを隠します。全画面のウィンドウだけで働きます。"
+  },
+  "helpDisplayWhite": {
+    "message": "画像や動画の後ろの色です。Flip と Cube の隙間も同じ色です。自分の色も入力できます。例: #3a7d8c。初期値は黒です。ウィンドウでも全画面でも同じ色です。"
+  },
+  "helpPopupImageBg": {
+    "message": "画像や動画の後ろの色です。Flip と Cube の隙間も同じ色です。"
+  },
+  "helpDisplayMute": {
+    "message": "巡回がオンのあいだ、そのウィンドウのすべてのタブを消音します。あとから開いたタブも含みます。停止すると、この設定で消音したタブの音を戻します。自分で消音したタブは消音のままです。"
+  },
+  "helpTabsIntro": {
+    "message": "この画面に出すページと、それぞれの表示時間を選びます。"
+  },
+  "helpTabsListTitle": {
+    "message": "一覧"
+  },
+  "helpTabsList": {
+    "message": "最初は、今開いているウェブページです。一覧を変えるまで、巡回はそのウィンドウのすべてのタブを使います。変えたあとは、このページだけをこの順番で使い、巡回中に閉じたページは開き直します。"
+  },
+  "helpTabsOrderTitle": {
+    "message": "順番"
+  },
+  "helpTabsOrder": {
+    "message": "行の左の点をドラッグして、そのページを上下に動かします。点を選んだ状態では、上下の矢印キーでも動かせます。巡回はこの順番を上から下へ進み、それから最初に戻ります。ブラウザのタブもそれに合わせて動きます。番号をダブルクリックするか、番号を選んで Enter を押すと、新しい位置を入力できます。"
+  },
+  "helpTabsTimeTitle": {
+    "message": "時間"
+  },
+  "helpTabsTime": {
+    "message": "空の時間は上の秒数を使います。数字を入れると、そのページだけ別の時間になります。同じアドレスのページは1行にまとまります。"
+  },
+  "zoomFor": {
+    "message": "$TITLE$ のズーム、$PERCENT$",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      },
+      "percent": {
+        "content": "$2"
+      }
+    }
+  },
+  "zoomDefault": {
+    "message": "標準を使う"
+  },
+  "zoomNote": {
+    "message": "このウィンドウが切り替えている間だけ適用されます。サイトに対する Chrome 自身のズームは変わりません。"
+  },
+  "zoomMedia": {
+    "message": "画像と動画は画面に合わせて表示されます。"
+  },
+  "helpTabsZoomTitle": {
+    "message": "ズーム"
+  },
+  "helpTabsZoom": {
+    "message": "ページごとのズームには「ページごとにズームを設定」を選びます。100% は Chrome 自身のズームのままです。同じサイトの2つのページでも別々の大きさにできます。（Chrome だけではできません）サイトに対する Chrome 自身のズームは変わりません。"
+  },
+  "guideZoom": {
+    "message": "各行にズームボタンを出すには、*ページごとにズームを設定*をオンにします。チェックを外すと、保存したサイズはそのままで、再びオンにするまで Chrome 自体のズームを使います。行のズームボタンは、切り替え中にそのページをどの大きさで見せるかを決めます。100% は Chrome 自身のズームのままです。同じサイトの2つのページでも別々の大きさにできます。停止すると各ページは元に戻ります。画像と動画にはズームボタンがありません。画面に合わせて表示されるためです。"
+  },
+  "helpTabsAddTitle": {
+    "message": "追加と削除"
+  },
+  "helpTabsAdd": {
+    "message": "追加にはウェブアドレスを入れます。画像のボタンは画像（JPEG、PNG、GIF、WebP、30 MB まで）または動画（MP4、MOV、WebM、1分、400 MB、4K まで）を追加します。コピーはこのコンピューターに残ります。同じファイル名は1行で、最後に選んだものが表示されます。外すとその行を消し、タブを閉じます。 行のアドレスをダブルクリックすると変更できます。 画像または動画の行にある画像ボタンは、そのファイルが正常でも置き換えます。"
+  },
+  "helpTabsImageTitle": {
+    "message": "画像の見せ方"
+  },
+  "helpTabsImage": {
+    "message": "ウィンドウより大きい画像は、全画面かどうかに関係なく、収まるまで縮小します。小さい画像は元の大きさのまま、中央に置きます。横長の画像は上下に背景色が入ります。縦長の画像は左右に背景色が入ります。"
+  },
+  "helpTabsSavedTitle": {
+    "message": "保存されるもの"
+  },
+  "helpTabsSaved": {
+    "message": "ウェブアドレスを含む最初の変更では、そのアドレスを保存する前に確認します。アドレスと画像のファイル名はこのパソコンに残り、どこにも送信されません。拡張機能を削除すると消えます。画像ファイル自体は削除しません。拡張機能を削除すると、画像と動画のコピーも削除されます。"
+  },
+  "helpHoursIntro": {
+    "message": "ロビー画面の営業時間のように、指定した時間だけ動かします。"
+  },
+  "helpHoursOutsideTitle": {
+    "message": "時間外"
+  },
+  "helpHoursOutside": {
+    "message": "画面が黒にフェードし、巡回が止まります。Chrome はモニターの電源を切れないので、黒を表示します。"
+  },
+  "helpHoursDayTitle": {
+    "message": "曜日ごと"
+  },
+  "helpHoursDay": {
+    "message": "曜日ごとにスイッチと時刻があります。短い土曜日や、休みの日曜日のようにできます。オフの日はオフのままです。"
+  },
+  "helpHoursMidnightTitle": {
+    "message": "深夜をまたぐ"
+  },
+  "helpHoursMidnight": {
+    "message": "終了時刻は開始より後にしてください。終了を 00:00 にすると深夜までで、続けるには次の日を 00:00 に始めます。両方を 00:00 にするとその日は終日です。08:00 から 08:00 は時間帯になりません。"
+  },
+  "helpHoursWorkTitle": {
+    "message": "パソコンを操作するとき"
+  },
+  "helpHoursWork": {
+    "message": "マウスを動かすかキーを押すと、ページが戻ります。マウスの偶然の動きを無視がオンのときは、一度の接触ではなく、続けた動きが必要です。巡回はオフのままです。60秒間何もなければ、画面はまた黒くなります。"
+  },
+  "helpHoursBeginTitle": {
+    "message": "時間が始まるとき"
+  },
+  "helpHoursBegin": {
+    "message": "すべてのタブを再読み込みし、画面がフェードして戻り、巡回を再開します。"
+  },
+  "helpPresetsIntro": {
+    "message": "このページの設定を、名前を付けて残します。"
+  },
+  "helpPresetsSavedTitle": {
+    "message": "保存されるもの"
+  },
+  "helpPresetsSaved": {
+    "message": "秒数、トランジションとその長さ、ランダムの一覧、画面、稼働時間、そして時間付きの保存したタブ一覧です。巡回がオンかどうかと、どのウィンドウで動くかは覚えません。各行のミュートとズームも保存されます。"
+  },
+  "helpPresetsActionsTitle": {
+    "message": "保存、読み込み、削除"
+  },
+  "helpPresetsActions": {
+    "message": "プリセットを保存は、今の設定を保存します。同じ名前で保存すると、そのプリセットを置き換えます。読み込むはそれを適用します。削除はプリセットを消し、今の設定はそのままです。 起動時に使うプリセットを消すには、なしを選んでから読み込むを選びます。"
+  },
+  "helpPresetsFileTitle": {
+    "message": "プリセットファイル"
+  },
+  "helpPresetsFile": {
+    "message": "ファイルに保存は、入力または選択したプリセットの名前の YAML ファイルとして、この設定をダウンロードします。ファイルから読み込むは、選んだファイルを読み、適用し、ファイル内の名前でプリセット一覧に保存するので、再起動後も残ります。名前のないプリセットはファイル名を使います。同じ名前のプリセットは置き換わります。すでに保存したファイルは、拡張機能を削除しても置いた場所に残ります。ページのアドレスを含むファイルは、最初のアドレスを保存する前に確認します。"
+  },
+  "helpPresetsWhereTitle": {
+    "message": "残る場所"
+  },
+  "helpPresetsWhere": {
+    "message": "プリセットはこのパソコンに残り、どこにも送信されません。最後に保存または読み込んだものが、ブラウザ起動時に開始で使われます。ページのアドレスを含むプリセットは、タブと同じように、最初のアドレスを保存する前に確認します。"
+  },
+  "missingTitle": {
+    "message": "一部のファイルがこのパソコンにありません"
+  },
+  "missingIntro": {
+    "message": "プリセットは読み込まれます。追加し直すまで、画面はこれらを飛ばします。"
+  },
+  "missingProceed": {
+    "message": "続ける"
+  },
+  "tabFileMissing": {
+    "message": "見つかりません。追加し直すまで飛ばします。"
+  },
+  "guideAdvPresetsMissing": {
+    "message": "そのプリセットの画像や動画がこのパソコンにない場合、読み込みはファイル名を一覧表示します。続行するとプリセットが読み込まれます。その行に印が付き、追加し直すまで画面はそのファイルを飛ばします。その行の画像ボタン、または*追加*の横の画像ボタンで、選んだファイルをその場所にコピーします。"
+  },
+  "guideLimitsHealTitle": {
+    "message": "自分で直す"
+  },
+  "guideLimitsHealPages": {
+    "message": "読み込めないページは飛ばされ、その行に印が付きます。画面はあとで試し直し、読み込めたら表示します。"
+  },
+  "guideLimitsHealFiles": {
+    "message": "画像や動画は追加したときにコピーされ、画面はそのコピーを使い続けます。上映中に元のファイルを消しても上映は変わりません。キャッシュされたコピーがない場合、そのスライドは飛ばされ、行に印が付きます。壊れた画像や動画を直すには、その行の画像ボタン、または*追加*の横の画像ボタンを使います。"
+  },
+  "guideLimitsUpgradeTitle": {
+    "message": "別の道具が要るとき"
+  },
+  "guideLimitsUpgrade": {
+    "message": "この拡張機能は、1台のコンピュータのChromeウィンドウ1つで動きます。複数の画面を一か所から管理せず、記録も残さず、通知も送りません。ダッシュボードの壁、ロビーや休憩室、簡単な画像メニューに向いています。ページはその機械にサインインしたまま、画像はそのコンピュータに残り、時間帯とプリセット1つでその1画面を回せます。遠隔監視やログ記録、または一元管理が必要な画面には、別の道具が必要です。"
+  },
+  "replaceFile": {
+    "message": "$NAME$ を差し替える",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "editAddress": {
+    "message": "このアドレスを変えるにはダブルクリックします。"
+  },
+  "addressOnList": {
+    "message": "そのアドレスはすでに一覧にあります。"
+  },
+  "usingEvery": {
+    "message": "開いているすべてのタブを使います。何も保存していません。"
+  },
+  "accessTitle": {
+    "message": "あと少しです"
+  },
+  "accessWhy": {
+    "message": "切り替え効果を付けたり、マウスを動かしたときに一時停止したりするには、Chrome の許可が必要です。次の画面で「許可」をクリックしてください。"
+  },
+  "accessPrivate": {
+    "message": "データがこのパソコンの外に出ることはありません。"
+  },
+  "accessContinue": {
+    "message": "続ける"
+  },
+  "accessLater": {
+    "message": "今はしない"
+  }
+}
