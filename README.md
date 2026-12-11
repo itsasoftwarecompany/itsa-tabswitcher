@@ -10,7 +10,19 @@ The popup, Advanced options, the help, the notes on the page, and the page opene
 
 ## Install
 
-Until the Chrome Web Store listing is published, install it from the files.
+### From the Chrome Web Store
+
+1. Open [Itsa Tab Switcher on the Chrome Web Store](https://chromewebstore.google.com/detail/itsa-tab-switcher/gebhbpbgdccdddbienkjjoclkjgigkfn).
+2. Click **Add to Chrome**, then **Add extension**.
+3. Pin Itsa Tab Switcher from the puzzle-piece menu.
+
+Chrome keeps the extension up to date on its own.
+
+Each computer needs its own install, and its own sign-in to the pages it shows. A setup file does not carry logins.
+
+### From the files
+
+Use this on a computer that does not use the Chrome Web Store.
 
 1. Unzip `dist/itsa-tab-switcher-1.0.0.zip`. The folder must contain `manifest.json` at its top level.
 2. Open `chrome://extensions`.
@@ -18,9 +30,11 @@ Until the Chrome Web Store listing is published, install it from the files.
 4. Click **Load unpacked** and choose that folder.
 5. Pin Itsa Tab Switcher from the puzzle-piece menu.
 
-Leave that folder where it is. Chrome reads the extension from it. Moving or deleting the folder turns the extension off until you load it again.
+Leave that folder where it is. Chrome reads the extension from it. Moving or deleting the folder turns the extension off until you load it again. An extension loaded this way does not update itself. Load a newer release the same way to update it.
 
-Each computer needs its own copy of the folder, and its own sign-in to the pages it shows. A setup file does not carry logins.
+Each computer needs its own copy of the folder.
+
+### Chromebox
 
 To leave a Chromebox running a screen on its own, see [Set up a Chromebox](docs/HOWTO_CHROMEBOX.md).
 
