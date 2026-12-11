@@ -6,7 +6,7 @@ Itsa Tab Switcher cycles the tabs of one Chrome window. It is meant for a NOC wa
 
 The ? on Advanced options explains each section in the page. The ? at the upper right of the popup, and the ? at the right of the Advanced options title, open that longer explanation inside the extension. This file is the full version, including how to install it.
 
-The popup, Advanced options, the help, the notes on the page, and the page opened from the title ? follow Chrome's language. That covers English, Spanish, French, Portuguese as used in Brazil and in Portugal, Italian, Romanian, German, German as used in Switzerland, Dutch, Swedish, Danish, Norwegian Bokmål, Greek, Serbian, Polish, Japanese, Korean, Indonesian, Simplified Chinese, Hindi, Vietnamese, Thai, and Swahili. In every other language the interface stays English. The name Itsa Tab Switcher does not change. The green ON badge stays as it is.
+The popup, Advanced options, the help, the notes on the page, and the page opened from the title ? follow Chrome's language. The Advanced options section supports English, Spanish, French, Portuguese as used in Brazil and in Portugal, Italian, Romanian, German, German as used in Switzerland, Dutch, Swedish, Danish, Norwegian Bokmål, Greek, Serbian, Polish, Japanese, Korean, Indonesian, Simplified Chinese, Hindi, Vietnamese, Thai, and Swahili. In every other language the interface stays English. The name Itsa Tab Switcher does not change.
 
 ## Install
 
